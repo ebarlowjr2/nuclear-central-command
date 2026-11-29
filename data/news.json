@@ -1,5 +1,23 @@
 [
   {
+    "id": "e4187bf2fb95ed21abda4807",
+    "title": "Tax Equity and the New Nuclear Build-Out",
+    "summary": "The next generation of U.S. nuclear plants will not be financed the way the last one was. Small modular reactors (SMRs) are being developed by growth-stage companies and utilities facing unprecedented load. The post Tax Equity and the New Nuclear Build-Out appeared first on POWER Magazine.",
+    "url": "https://www.powermag.com/tax-equity-and-the-new-nuclear-build-out",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-11-29T15:12:04.000Z",
+    "tags": []
+  },
+  {
+    "id": "bef2feebd792eac5361f774c",
+    "title": "Data Centers Should Pay for Grid Upgrades, But Who Owns the Benefit?",
+    "summary": "The principle that data centers should pay for the grid upgrades their projects cause is increasingly settled. But cost causation answers only who writes the first check. I The post Data Centers Should Pay for Grid Upgrades, But Who Owns the Benefit? appeared first on POWER Magazine.",
+    "url": "https://www.powermag.com/data-centers-should-pay-for-grid-upgrades-but-who-owns-the-benefit",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-11-29T15:09:37.000Z",
+    "tags": []
+  },
+  {
     "id": "e28bbb296b04afcdef1b1a5d",
     "title": "Wolf Creek 1 - 100% power",
     "summary": "",
@@ -11813,27 +11831,5 @@
     "source": "World Nuclear News",
     "publishedAt": "2026-06-26T09:51:54.000Z",
     "tags": []
-  },
-  {
-    "id": "282bd3264cb3ad238b835c65",
-    "title": "NRC Proposes Major Update to Radioactive Waste Disposal Rules",
-    "summary": "",
-    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-069.pdf",
-    "source": "NRC News Releases",
-    "publishedAt": "2026-06-25T23:45:00.000Z",
-    "tags": []
-  },
-  {
-    "id": "23728846a93a970f669c62a7",
-    "title": "Ormat Bets on Standardization to Win the Geothermal Race",
-    "summary": "Electricity demand is climbing at a pace the power industry hasn’t seen in a generation, and the companies trying to feed it with geothermal energy are mostly racing in one direction: drill faster. Ormat Technologies is making a different bet. The company that has built and run geothermal plants for six decades thinks the constraint […] The post Ormat Bets…",
-    "url": "https://www.powermag.com/ormat-bets-on-standardization-to-win-the-geothermal-race",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-06-25T21:58:33.000Z",
-    "tags": [
-      "company:westinghouse",
-      "company:x-energy",
-      "company:bwxt"
-    ]
   }
 ]
