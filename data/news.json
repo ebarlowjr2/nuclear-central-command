@@ -1,5 +1,110 @@
 [
   {
+    "id": "a0d22aad4b56dcf0494743c6",
+    "title": "Oil Leak Detection in Wind Turbines",
+    "summary": "Wind energy operators face a unique maintenance challenge. Unlike many industrial assets, wind turbines are often located in remote or difficult-to-access areas, where routine inspections require significant time and expense. While major mechanical failures receive most of the attention, seemingly minor issues such as small oil leaks can gradually develop…",
+    "url": "https://www.powermag.com/oil-leak-detection-in-wind-turbines",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-11-30T21:25:30.000Z",
+    "tags": [
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "870873e705fd191171dd6ec4",
+    "title": "Three Genset PM Tips to Keep Mission-Critical Standby Power Available",
+    "summary": "Essential infrastructures, like hospitals or data centers, can’t afford to let severe weather, peak demand, or voltage fluctuations disrupt normal operations for even a moment. Unfortunately, increasing electricity demand and aging grids are making interruptions more likely—spurring facilities to invest in gensets to secure nonstop access to…",
+    "url": "https://www.powermag.com/three-genset-pm-tips-to-keep-mission-critical-standby-power-available",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-11-30T18:54:56.000Z",
+    "tags": []
+  },
+  {
+    "id": "029cbe89d6f64d26d89978f7",
+    "title": "Kit Carson Electric Cooperative Turns to Hydrogen to Extend Its Solar Success",
+    "summary": "Kit Carson Electric Cooperative (KCEC) reached its goal of 100% daytime solar in 2022, well ahead of most utilities. Now the New Mexico co-op is working on the harder half of the challenge: keeping the lights on after sundown. Part of its answer is a 25-MW hydrogen plant on a former Superfund mine site in […] The post Kit Carson Electric Cooperative Turns…",
+    "url": "https://www.powermag.com/kit-carson-electric-cooperative-turns-to-hydrogen-to-extend-its-solar-success",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-11-30T17:39:14.000Z",
+    "tags": [
+      "country:Mexico",
+      "plant:COOPER",
+      "type:BWR"
+    ]
+  },
+  {
+    "id": "0b7fd860df0ebb07abc2e6c8",
+    "title": "Why Lubrication Engineers Matter to Industrial Performance",
+    "summary": "Machines lose energy to friction and wear every day, and the waste adds up to a significant amount of money. Lubrication engineers balance efficiency against durability to recover some of it. The global demand The post Why Lubrication Engineers Matter to Industrial Performance appeared first on POWER Magazine.",
+    "url": "https://www.powermag.com/why-lubrication-engineers-matter-to-industrial-performance",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-11-30T17:24:21.000Z",
+    "tags": [
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "06742a4b1c56c43e31336831",
+    "title": "Taiwan votes in favour of return to nuclear energy",
+    "summary": "Taiwanese voters have backed the use of nuclear power and an end to the government's nuclear phase-out policy, preliminary results of a national referendum indicate.",
+    "url": "https://www.world-nuclear-news.org/articles/taiwan-votes-in-favour-of-return-to-nuclear-energy",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-11-30T16:27:06.000Z",
+    "tags": [
+      "company:ge-hitachi",
+      "company:x-energy",
+      "company:nei"
+    ]
+  },
+  {
+    "id": "05d3523a5c82312407b5d606",
+    "title": "Palisades enters cold shutdown on road to restart",
+    "summary": "With fuel loading completed and the reactor head reassembled, the Palisades Nuclear Power Plant is now in Cold Shutdown, Holtec International has announced.",
+    "url": "https://www.world-nuclear-news.org/articles/palisades-enters-cold-shutdown-on-road-to-restart",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-11-30T15:51:43.000Z",
+    "tags": []
+  },
+  {
+    "id": "5d08a88ecbaa4dc4e662d7c9",
+    "title": "Milestone submissions for Bruce C project",
+    "summary": "Bruce Power has submitted a Project Impact Statement and Licence to Prepare Site Application for the Bruce C project, the next step in the federally integrated Impact Assessment process to build up to 4,800 MW of new nuclear capacity at the site in Ontario.",
+    "url": "https://www.world-nuclear-news.org/articles/milestone-submissions-for-bruce-c-project",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-11-30T15:18:35.000Z",
+    "tags": [
+      "plant:BRUCE-1",
+      "type:PHWR",
+      "plant:BRUCE-2",
+      "plant:BRUCE-3"
+    ]
+  },
+  {
+    "id": "ff2c4152f483b9a8d904a20e",
+    "title": "Polish city of Łódź to consider SMR deployment",
+    "summary": "The City of Łódź has signed a letter of intent with Orlen Synthos Green Energy to assess the potential deployment of up to four BWRX-300 small modular reactors in the city in central Poland.",
+    "url": "https://www.world-nuclear-news.org/articles/polish-city-of-lodz-to-consider-smr-deployment",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-11-30T14:54:47.000Z",
+    "tags": [
+      "plant:CENTRAL-1",
+      "type:PWR",
+      "plant:CENTRAL-2",
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "cf78a37891f94952e706583a",
+    "title": "Temelín's first unit switching to Westinghouse fuel",
+    "summary": "Sixty-six Westinghouse fuel assemblies have been included in the refuelling of the first unit at the Czech Republic's Temelín Nuclear Power Plant.",
+    "url": "https://www.world-nuclear-news.org/articles/temelins-first-unit-switching-to-westinghouse-fuel",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-11-30T09:52:58.000Z",
+    "tags": [
+      "country:Czech Rep."
+    ]
+  },
+  {
     "id": "e4187bf2fb95ed21abda4807",
     "title": "Tax Equity and the New Nuclear Build-Out",
     "summary": "The next generation of U.S. nuclear plants will not be financed the way the last one was. Small modular reactors (SMRs) are being developed by growth-stage companies and utilities facing unprecedented load. The post Tax Equity and the New Nuclear Build-Out appeared first on POWER Magazine.",
@@ -11729,107 +11834,5 @@
       "company:ge-hitachi",
       "company:x-energy"
     ]
-  },
-  {
-    "id": "3bedf6d0a618393086da8090",
-    "title": "India inaugurates nuclear-powered hydrogen production facility",
-    "summary": "The facility uses process heat from the Fast Breeder Test Reactor to produce hydrogen through the copper-chlorine thermochemical process developed by Indian researchers.",
-    "url": "https://www.world-nuclear-news.org//articles/india-inaugurates-nuclear-powered-hydrogen-production-facility",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-06-29T14:32:50.000Z",
-    "tags": [
-      "country:India"
-    ]
-  },
-  {
-    "id": "54586f02bf8bdf6a1a104a6e",
-    "title": "Public Power’s Affordability Edge Faces Its Hardest Test in Years",
-    "summary": "For decades, the pitch for community-owned electric utilities has been simple enough to fit on a bill insert: lower rates, reliable service, and decisions made close to home. The numbers still back that up. What has changed, according to Scott Corwin, president and CEO of the American Public Power Association (APPA), is the difficulty of […] The post Public…",
-    "url": "https://www.powermag.com/public-powers-affordability-edge-faces-its-hardest-test-in-years",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-06-29T13:28:51.000Z",
-    "tags": []
-  },
-  {
-    "id": "c7e8dbf7d7f5c8da341e539a",
-    "title": "Rolls-Royce SMR plans manufacturing development centre in Derby",
-    "summary": "Rolls-Royce SMR has announced plans to open its Pioneer Works facility in Derby, in the East Midlands region of England. It will be its first manufacturing development centre where it will establish the build processes, precision assembly and advanced testing needed to de-risk the delivery of its small modular reactor fleet in the UK, Czech Republic and…",
-    "url": "https://www.world-nuclear-news.org//articles/rolls-royce-smr-plans-manufacturing-development-centre-in-derby",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-06-29T13:12:15.000Z",
-    "tags": [
-      "country:Czech Rep.",
-      "company:rolls-royce-smr"
-    ]
-  },
-  {
-    "id": "92431399c72595336308f2d7",
-    "title": "Oil and mining giants among firms exploring nuclear's industrial use potential",
-    "summary": "The Industrial Advanced Nuclear Consortium, whose members include ExxonMobil, Shell, Chevron and Rio Tinto, has published a report outlining the potential for nuclear energy as \"a practical, low‐carbon alternative that can be co-located with industrial facilities to provide dependable baseload heat and power, with the grid and renewables serving…",
-    "url": "https://www.world-nuclear-news.org//articles/oil-and-mining-giants-among-firms-exploring-nuclears-industrial-use-potential",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-06-29T09:53:23.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "26f0428a2fde07cd33a99dcd",
-    "title": "Second Taipingling unit starts up",
-    "summary": "Unit 2 at the Taipingling nuclear power plant has attained a sustained chain reaction for the first time, China General Nuclear announced. The unit is the second of six Hualong One (HPR1000) reactors planned for the site in Guangdong province.",
-    "url": "https://www.world-nuclear-news.org//articles/second-taipingling-unit-starts-up",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-06-26T16:31:01.000Z",
-    "tags": [
-      "country:China",
-      "plant:TAIPINGLING-1",
-      "type:PWR",
-      "plant:TAIPINGLING-2",
-      "plant:TAIPINGLING-3"
-    ]
-  },
-  {
-    "id": "9e6e6972723fcb8a2da740f4",
-    "title": "US uranium production up again",
-    "summary": "Production of uranium from mines in the USA last year was more than double 2024's figure, and the highest in nine years, according to the latest report of annual data from the Energy Information Administration.",
-    "url": "https://www.world-nuclear-news.org//articles/us-uranium-production-up-again",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-06-26T14:23:53.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "7d515d199175b713b7aa22b5",
-    "title": "Sogin begins re-encapsulation of uranium-thorium fuel",
-    "summary": "Italy's Societa Gestione Impianti Nucleari SpA has begun operations to re-encapsulate 64 uranium-thorium fuel elements currently held in the storage pool at the Itrec facility on the Rotondella site in the province of Matera, in the southern Italian region of Basilicata.",
-    "url": "https://www.world-nuclear-news.org//articles/sogin-begins-re-encapsulation-of-uranium-thorium-fuel",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-06-26T14:21:05.000Z",
-    "tags": []
-  },
-  {
-    "id": "ec0c54c49bb612e539db6439",
-    "title": "Substation damage delaying operation of repaired Zaporizhzhia power line, says IAEA",
-    "summary": "After months of ceasefire negotiations, planning and complex repairs, the main external power line to Zaporizhzhia Nuclear Power Plant has been fixed - but it can’t be put back into operation because of damage to a substation 100 kilometres away, the International Atomic Energy Agency has said.",
-    "url": "https://www.world-nuclear-news.org//articles/substation-damage-stopping-zaporizhzhia-power-line-reconnection-says-iaea",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-06-26T13:24:01.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "9f4e7481f6194e345a195920",
-    "title": "UK completes return of high-level waste to Germany",
-    "summary": "The third and final return of high-level waste, in the form of vitrified residue, from the UK to Germany has been completed. The waste being returned is a legacy of Sellafield's overseas fuel reprocessing programme.",
-    "url": "https://www.world-nuclear-news.org//articles/uk-completes-return-of-high-level-waste-to-germany",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-06-26T09:51:54.000Z",
-    "tags": []
   }
 ]
