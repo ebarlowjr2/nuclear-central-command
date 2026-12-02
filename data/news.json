@@ -1,5 +1,1437 @@
 [
   {
+    "id": "e28bbb296b04afcdef1b1a5d",
+    "title": "Wolf Creek 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/wc.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.035Z",
+    "tags": [
+      "plant:HOPE CREEK-1",
+      "type:BWR",
+      "plant:WOLF CREEK",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "6bb654ec4ff688f1f4aa1d47",
+    "title": "Watts Bar 2 - 0% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/wb2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.035Z",
+    "tags": [
+      "plant:WATTS BAR-1",
+      "type:PWR",
+      "plant:WATTS BAR-2"
+    ]
+  },
+  {
+    "id": "09396f2466624ab27a055d84",
+    "title": "Watts Bar 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/wb1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.035Z",
+    "tags": [
+      "plant:WATTS BAR-1",
+      "type:PWR",
+      "plant:WATTS BAR-2"
+    ]
+  },
+  {
+    "id": "6b0d5ddb923740e68730ac9d",
+    "title": "Waterford 3 - 0% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/wat3.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.034Z",
+    "tags": [
+      "plant:WATERFORD-3",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "66b01cdb0a8fbfd8bd8b387d",
+    "title": "Vogtle 4 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/new-reactors/large-lwr/col-holder/vog4.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.034Z",
+    "tags": [
+      "plant:VOGTLE-1",
+      "type:PWR",
+      "plant:VOGTLE-2",
+      "plant:VOGTLE-3"
+    ]
+  },
+  {
+    "id": "6d7add67dd0b63ebfd11ec05",
+    "title": "Vogtle 3 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/new-reactors/large-lwr/col-holder/vog3.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.033Z",
+    "tags": [
+      "plant:VOGTLE-1",
+      "type:PWR",
+      "plant:VOGTLE-2",
+      "plant:VOGTLE-3"
+    ]
+  },
+  {
+    "id": "2df84bd4f7a1e82dfbaf47c8",
+    "title": "Vogtle 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/vog2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.033Z",
+    "tags": [
+      "plant:VOGTLE-1",
+      "type:PWR",
+      "plant:VOGTLE-2",
+      "plant:VOGTLE-3"
+    ]
+  },
+  {
+    "id": "3bb223450d3efbf1dcfa4257",
+    "title": "Vogtle 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/vog1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.033Z",
+    "tags": [
+      "plant:VOGTLE-1",
+      "type:PWR",
+      "plant:VOGTLE-2",
+      "plant:VOGTLE-3"
+    ]
+  },
+  {
+    "id": "972daa2096633a8fe4551354",
+    "title": "Turkey Point 4 - 95% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/tp4.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.032Z",
+    "tags": [
+      "plant:NINE MILE POINT-1",
+      "type:BWR",
+      "plant:NINE MILE POINT-2",
+      "plant:TURKEY POINT-3",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "5e7c3dd694638b2e5a69f9ae",
+    "title": "Turkey Point 3 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/tp3.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.032Z",
+    "tags": [
+      "plant:NINE MILE POINT-1",
+      "type:BWR",
+      "plant:NINE MILE POINT-2",
+      "plant:TURKEY POINT-3",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "1828b27bf963208c56b63526",
+    "title": "Three Mile Island 1 - 0% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/tmi1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.032Z",
+    "tags": []
+  },
+  {
+    "id": "dbee4a1167099565052c8bc6",
+    "title": "Susquehanna 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/susq2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.031Z",
+    "tags": [
+      "plant:SUSQUEHANNA-1",
+      "type:BWR",
+      "plant:SUSQUEHANNA-2"
+    ]
+  },
+  {
+    "id": "bbcbc0324736b914d5706ace",
+    "title": "Susquehanna 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/susq1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.031Z",
+    "tags": [
+      "plant:SUSQUEHANNA-1",
+      "type:BWR",
+      "plant:SUSQUEHANNA-2"
+    ]
+  },
+  {
+    "id": "89ca7cee49eba3e4ecdffdbf",
+    "title": "Surry 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/sur2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.031Z",
+    "tags": [
+      "plant:SURRY-1",
+      "type:PWR",
+      "plant:SURRY-2"
+    ]
+  },
+  {
+    "id": "1752b0bfeaeb7f1622c3fcda",
+    "title": "Surry 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/sur1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.030Z",
+    "tags": [
+      "plant:SURRY-1",
+      "type:PWR",
+      "plant:SURRY-2"
+    ]
+  },
+  {
+    "id": "10463735d0d29a06b593f697",
+    "title": "Summer - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/sum.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.030Z",
+    "tags": [
+      "plant:SUMMER-1",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "2360a6df005f1fa9e4edeb87",
+    "title": "South Texas 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/stp2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.030Z",
+    "tags": [
+      "plant:SOUTH TEXAS-1",
+      "type:PWR",
+      "plant:SOUTH TEXAS-2"
+    ]
+  },
+  {
+    "id": "6ce2a48ba088d1e291585754",
+    "title": "South Texas 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/stp1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.029Z",
+    "tags": [
+      "plant:SOUTH TEXAS-1",
+      "type:PWR",
+      "plant:SOUTH TEXAS-2"
+    ]
+  },
+  {
+    "id": "6d7b059ae209a4de7ea21908",
+    "title": "Sequoyah 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/seq2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.029Z",
+    "tags": [
+      "plant:SEQUOYAH-1",
+      "type:PWR",
+      "plant:SEQUOYAH-2"
+    ]
+  },
+  {
+    "id": "f75f9ed596f2c612e8b73a2a",
+    "title": "Sequoyah 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/seq1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.029Z",
+    "tags": [
+      "plant:SEQUOYAH-1",
+      "type:PWR",
+      "plant:SEQUOYAH-2"
+    ]
+  },
+  {
+    "id": "b203a95d6028e08eccb0641e",
+    "title": "Seabrook 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/seab1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.028Z",
+    "tags": [
+      "plant:SEABROOK-1",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "13c693b155ef3255ac561f38",
+    "title": "Salem 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/salm2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.028Z",
+    "tags": [
+      "plant:SALEM-1",
+      "type:PWR",
+      "plant:SALEM-2"
+    ]
+  },
+  {
+    "id": "7cf2c3c186e2d1046b30f019",
+    "title": "Salem 1 - 0% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/salm1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.028Z",
+    "tags": [
+      "plant:SALEM-1",
+      "type:PWR",
+      "plant:SALEM-2"
+    ]
+  },
+  {
+    "id": "eb13c2bd519abcb8fdf2b3ed",
+    "title": "Saint Lucie 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/stl2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.027Z",
+    "tags": [
+      "plant:ST. LUCIE-1",
+      "type:PWR",
+      "plant:ST. LUCIE-2"
+    ]
+  },
+  {
+    "id": "6e76f1bbe20f097ad366166d",
+    "title": "Saint Lucie 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/stl1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.027Z",
+    "tags": [
+      "plant:ST. LUCIE-1",
+      "type:PWR",
+      "plant:ST. LUCIE-2"
+    ]
+  },
+  {
+    "id": "90c44176fd9fd9ab491056f9",
+    "title": "Robinson 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/rob2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.027Z",
+    "tags": [
+      "plant:ROBINSON-2",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "c1d29ed0846eaaef1d28c0b9",
+    "title": "River Bend Station 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/rbs1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.026Z",
+    "tags": [
+      "plant:RIVER BEND-1",
+      "type:BWR"
+    ]
+  },
+  {
+    "id": "064a6f8b58a5cc50648fb938",
+    "title": "Quad Cities 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/quad2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.026Z",
+    "tags": [
+      "plant:QUAD CITIES-1",
+      "type:BWR",
+      "plant:QUAD CITIES-2"
+    ]
+  },
+  {
+    "id": "f5e226263c40c5f64254eb28",
+    "title": "Quad Cities 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/quad1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.026Z",
+    "tags": [
+      "plant:QUAD CITIES-1",
+      "type:BWR",
+      "plant:QUAD CITIES-2"
+    ]
+  },
+  {
+    "id": "416412aa6e9cff2551a326a8",
+    "title": "Prairie Island 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/prai2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.025Z",
+    "tags": [
+      "plant:PRAIRIE ISLAND-1",
+      "type:PWR",
+      "plant:PRAIRIE ISLAND-2"
+    ]
+  },
+  {
+    "id": "d4e6ab674193cebf07a252f2",
+    "title": "Prairie Island 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/prai1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.025Z",
+    "tags": [
+      "plant:PRAIRIE ISLAND-1",
+      "type:PWR",
+      "plant:PRAIRIE ISLAND-2"
+    ]
+  },
+  {
+    "id": "c2e0bb6b23357c095fb8fad6",
+    "title": "Point Beach 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/poin2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.025Z",
+    "tags": [
+      "plant:NINE MILE POINT-1",
+      "type:BWR",
+      "plant:NINE MILE POINT-2",
+      "plant:POINT BEACH-1",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "a75fa25367dacda67d13855d",
+    "title": "Point Beach 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/poin1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.024Z",
+    "tags": [
+      "plant:NINE MILE POINT-1",
+      "type:BWR",
+      "plant:NINE MILE POINT-2",
+      "plant:POINT BEACH-1",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "b1c405af8c0acf61d24adc48",
+    "title": "Perry 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/perr1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.024Z",
+    "tags": [
+      "plant:PERRY-1",
+      "type:BWR"
+    ]
+  },
+  {
+    "id": "cf997b73a570b080989877d9",
+    "title": "Peach Bottom 3 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/pb3.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.024Z",
+    "tags": [
+      "plant:PEACH BOTTOM-2",
+      "type:BWR",
+      "plant:PEACH BOTTOM-3"
+    ]
+  },
+  {
+    "id": "4afa1fab26d5b6f21e3ef519",
+    "title": "Peach Bottom 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/pb2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.023Z",
+    "tags": [
+      "plant:PEACH BOTTOM-2",
+      "type:BWR",
+      "plant:PEACH BOTTOM-3"
+    ]
+  },
+  {
+    "id": "3737bebc223a209bab6ae31b",
+    "title": "Palo Verde 3 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/palo3.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.023Z",
+    "tags": [
+      "plant:PALO VERDE-1",
+      "type:PWR",
+      "plant:PALO VERDE-2",
+      "plant:PALO VERDE-3"
+    ]
+  },
+  {
+    "id": "6eea422c93669fe37f963017",
+    "title": "Palo Verde 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/palo2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.023Z",
+    "tags": [
+      "plant:PALO VERDE-1",
+      "type:PWR",
+      "plant:PALO VERDE-2",
+      "plant:PALO VERDE-3"
+    ]
+  },
+  {
+    "id": "5102eebd81a4e264d220b9ff",
+    "title": "Palo Verde 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/palo1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.022Z",
+    "tags": [
+      "plant:PALO VERDE-1",
+      "type:PWR",
+      "plant:PALO VERDE-2",
+      "plant:PALO VERDE-3"
+    ]
+  },
+  {
+    "id": "eb732bb58208b370582c6c83",
+    "title": "Palisades - 0% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/pali.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.022Z",
+    "tags": []
+  },
+  {
+    "id": "0511506c68862a58a1fb6010",
+    "title": "Oconee 3 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/oco3.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.022Z",
+    "tags": [
+      "plant:OCONEE-1",
+      "type:PWR",
+      "plant:OCONEE-2",
+      "plant:OCONEE-3"
+    ]
+  },
+  {
+    "id": "1fb395a3b30cb33df22311d6",
+    "title": "Oconee 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/oco2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.021Z",
+    "tags": [
+      "plant:OCONEE-1",
+      "type:PWR",
+      "plant:OCONEE-2",
+      "plant:OCONEE-3"
+    ]
+  },
+  {
+    "id": "65f3e78d68dcc5480f1be2b0",
+    "title": "Oconee 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/oco1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.021Z",
+    "tags": [
+      "plant:OCONEE-1",
+      "type:PWR",
+      "plant:OCONEE-2",
+      "plant:OCONEE-3"
+    ]
+  },
+  {
+    "id": "630ce5f86503304e0c6eb658",
+    "title": "North Anna 2 - 0% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/na2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.021Z",
+    "tags": [
+      "plant:NORTH ANNA-1",
+      "type:PWR",
+      "plant:NORTH ANNA-2"
+    ]
+  },
+  {
+    "id": "63c4a746c7a91cac0af6c68d",
+    "title": "North Anna 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/na1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.020Z",
+    "tags": [
+      "plant:NORTH ANNA-1",
+      "type:PWR",
+      "plant:NORTH ANNA-2"
+    ]
+  },
+  {
+    "id": "e11530984f9bf83e1f5c0197",
+    "title": "Nine Mile Point 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/nmp2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.020Z",
+    "tags": [
+      "plant:NINE MILE POINT-1",
+      "type:BWR",
+      "plant:NINE MILE POINT-2"
+    ]
+  },
+  {
+    "id": "336b88d310bcd011312910b2",
+    "title": "Nine Mile Point 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/nmp1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.020Z",
+    "tags": [
+      "plant:NINE MILE POINT-1",
+      "type:BWR",
+      "plant:NINE MILE POINT-2"
+    ]
+  },
+  {
+    "id": "93f618573e784ec4c734cd06",
+    "title": "Monticello - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/mont.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.019Z",
+    "tags": [
+      "plant:MONTICELLO",
+      "type:BWR"
+    ]
+  },
+  {
+    "id": "377b8e908400023fea1c3ac6",
+    "title": "Millstone 3 - 90% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/mill3.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.019Z",
+    "tags": [
+      "plant:MILLSTONE-2",
+      "type:PWR",
+      "plant:MILLSTONE-3"
+    ]
+  },
+  {
+    "id": "701341d01ac9c14eded84263",
+    "title": "Millstone 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/mill2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.019Z",
+    "tags": [
+      "plant:MILLSTONE-2",
+      "type:PWR",
+      "plant:MILLSTONE-3"
+    ]
+  },
+  {
+    "id": "0113f5a17678621e6d096b75",
+    "title": "McGuire 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/mcg2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.018Z",
+    "tags": [
+      "plant:MCGUIRE-1",
+      "type:PWR",
+      "plant:MCGUIRE-2"
+    ]
+  },
+  {
+    "id": "977cb6087961c27bb2cd39d4",
+    "title": "McGuire 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/mcg1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.018Z",
+    "tags": [
+      "plant:MCGUIRE-1",
+      "type:PWR",
+      "plant:MCGUIRE-2"
+    ]
+  },
+  {
+    "id": "0b85aafbc79b761389b56935",
+    "title": "Limerick 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/lim2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.017Z",
+    "tags": [
+      "plant:LIMERICK-1",
+      "type:BWR",
+      "plant:LIMERICK-2"
+    ]
+  },
+  {
+    "id": "4b2dc39155af7fd9b909021a",
+    "title": "Limerick 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/lim1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.017Z",
+    "tags": [
+      "plant:LIMERICK-1",
+      "type:BWR",
+      "plant:LIMERICK-2"
+    ]
+  },
+  {
+    "id": "284bc4a2aa891f2ef5149dfc",
+    "title": "LaSalle 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/lasa2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.017Z",
+    "tags": [
+      "plant:LASALLE-1",
+      "type:BWR",
+      "plant:LASALLE-2"
+    ]
+  },
+  {
+    "id": "b8287186d8930a4762418193",
+    "title": "LaSalle 1 - 85% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/lasa1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.016Z",
+    "tags": [
+      "plant:LASALLE-1",
+      "type:BWR",
+      "plant:LASALLE-2"
+    ]
+  },
+  {
+    "id": "c76b30cb386c883fced00545",
+    "title": "Indian Point 3 - 79% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/ip3.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.016Z",
+    "tags": [
+      "country:India",
+      "plant:NINE MILE POINT-1",
+      "type:BWR",
+      "plant:NINE MILE POINT-2"
+    ]
+  },
+  {
+    "id": "1c7e4b28bda0daad4bf73a4f",
+    "title": "Indian Point 2 - 0% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/ip2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.016Z",
+    "tags": [
+      "country:India",
+      "plant:NINE MILE POINT-1",
+      "type:BWR",
+      "plant:NINE MILE POINT-2"
+    ]
+  },
+  {
+    "id": "4ea0138ea3e5ef66a935afe9",
+    "title": "Hope Creek 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/hope.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.015Z",
+    "tags": [
+      "plant:HOPE CREEK-1",
+      "type:BWR",
+      "plant:WOLF CREEK",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "d4751a8fc406481d1bf026ce",
+    "title": "Hatch 2 - 99% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/hat2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.015Z",
+    "tags": [
+      "plant:HATCH-1",
+      "type:BWR",
+      "plant:HATCH-2"
+    ]
+  },
+  {
+    "id": "e3f6d9ce1cfdb50ab7b68764",
+    "title": "Hatch 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/hat1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.015Z",
+    "tags": [
+      "plant:HATCH-1",
+      "type:BWR",
+      "plant:HATCH-2"
+    ]
+  },
+  {
+    "id": "699c99cb9f30196ac1fc5467",
+    "title": "Harris 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/har1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.014Z",
+    "tags": [
+      "plant:HARRIS-1",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "62e49a967c80fbef468c1a2c",
+    "title": "Grand Gulf 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/gg1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.014Z",
+    "tags": [
+      "plant:GRAND GULF-1",
+      "type:BWR"
+    ]
+  },
+  {
+    "id": "239009f76f0ece2e849da2ed",
+    "title": "Ginna - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/ginn.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.013Z",
+    "tags": [
+      "plant:GINNA",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "a5083c1a0cf89a4f317606a8",
+    "title": "FitzPatrick - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/fitz.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.013Z",
+    "tags": [
+      "plant:FITZPATRICK",
+      "type:BWR"
+    ]
+  },
+  {
+    "id": "08e96e3b0b800bef3108d26a",
+    "title": "Fermi 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/ferm2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.013Z",
+    "tags": [
+      "plant:FERMI-2",
+      "type:BWR"
+    ]
+  },
+  {
+    "id": "efc6b58962998ecdb674c557",
+    "title": "Farley 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/far2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.012Z",
+    "tags": [
+      "plant:FARLEY-1",
+      "type:PWR",
+      "plant:FARLEY-2"
+    ]
+  },
+  {
+    "id": "826c12f792edee66e9cafe3b",
+    "title": "Farley 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/far1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.012Z",
+    "tags": [
+      "plant:FARLEY-1",
+      "type:PWR",
+      "plant:FARLEY-2"
+    ]
+  },
+  {
+    "id": "cfadc0bdbd6cbb9b8557685d",
+    "title": "Duane Arnold - 0% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/duan.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.012Z",
+    "tags": []
+  },
+  {
+    "id": "16c4fff94d4c03b84ca71deb",
+    "title": "Dresden 3 - 0% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/dres3.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.011Z",
+    "tags": [
+      "plant:DRESDEN-2",
+      "type:BWR",
+      "plant:DRESDEN-3"
+    ]
+  },
+  {
+    "id": "17f82594b7bbd19629a76547",
+    "title": "Dresden 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/dres2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.011Z",
+    "tags": [
+      "plant:DRESDEN-2",
+      "type:BWR",
+      "plant:DRESDEN-3"
+    ]
+  },
+  {
+    "id": "701a3f61cf7203b06e1e75bf",
+    "title": "Diablo Canyon 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/diab2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.011Z",
+    "tags": [
+      "plant:DIABLO CANYON-1",
+      "type:PWR",
+      "plant:DIABLO CANYON-2"
+    ]
+  },
+  {
+    "id": "c4b1e2036757d97674abb641",
+    "title": "Diablo Canyon 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/diab1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.010Z",
+    "tags": [
+      "plant:DIABLO CANYON-1",
+      "type:PWR",
+      "plant:DIABLO CANYON-2"
+    ]
+  },
+  {
+    "id": "f6b4955ece5dac8335201b2a",
+    "title": "Davis-Besse - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/davi.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.010Z",
+    "tags": [
+      "plant:DAVIS BESSE-1",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "afc47d9f6379b6c3c58ce04e",
+    "title": "D.C. Cook 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/cook2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.010Z",
+    "tags": []
+  },
+  {
+    "id": "a7f9e3efff4a71bc5b846141",
+    "title": "D.C. Cook 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/cook1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.009Z",
+    "tags": []
+  },
+  {
+    "id": "a86934aae9ff163f9a153a62",
+    "title": "Cooper - 0% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/cns.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.009Z",
+    "tags": [
+      "plant:COOPER",
+      "type:BWR"
+    ]
+  },
+  {
+    "id": "f974df2d2b950728259d6ea9",
+    "title": "Comanche Peak 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/cp2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.008Z",
+    "tags": [
+      "plant:COMANCHE PEAK-1",
+      "type:PWR",
+      "plant:COMANCHE PEAK-2"
+    ]
+  },
+  {
+    "id": "e981ff9b0da2f1120d02fce0",
+    "title": "Comanche Peak 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/cp1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.008Z",
+    "tags": [
+      "plant:COMANCHE PEAK-1",
+      "type:PWR",
+      "plant:COMANCHE PEAK-2"
+    ]
+  },
+  {
+    "id": "4a0412c62114e893f0a72079",
+    "title": "Columbia Generating Station - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/wash2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.008Z",
+    "tags": [
+      "plant:COLUMBIA",
+      "type:BWR"
+    ]
+  },
+  {
+    "id": "7b4731a5e1f225b0f2e83324",
+    "title": "Clinton - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/clin.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.007Z",
+    "tags": [
+      "plant:CLINTON-1",
+      "type:BWR"
+    ]
+  },
+  {
+    "id": "6bcf79433d295e7ec2645261",
+    "title": "Catawba 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/cat2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.007Z",
+    "tags": [
+      "plant:CATAWBA-1",
+      "type:PWR",
+      "plant:CATAWBA-2"
+    ]
+  },
+  {
+    "id": "7ff73a0b6abe009c37d2a4b4",
+    "title": "Catawba 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/cat1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.006Z",
+    "tags": [
+      "plant:CATAWBA-1",
+      "type:PWR",
+      "plant:CATAWBA-2"
+    ]
+  },
+  {
+    "id": "fa4795e0ab3673e0f87a9ae2",
+    "title": "Calvert Cliffs 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/calv2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.006Z",
+    "tags": [
+      "plant:CALVERT CLIFFS-1",
+      "type:PWR",
+      "plant:CALVERT CLIFFS-2"
+    ]
+  },
+  {
+    "id": "e178ff0246a049638e1fbc3a",
+    "title": "Calvert Cliffs 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/calv1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.006Z",
+    "tags": [
+      "plant:CALVERT CLIFFS-1",
+      "type:PWR",
+      "plant:CALVERT CLIFFS-2"
+    ]
+  },
+  {
+    "id": "05788823d30011fbdc453706",
+    "title": "Callaway - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/call.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.005Z",
+    "tags": [
+      "plant:CALLAWAY-1",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "c1334008d67ce3018583fef9",
+    "title": "Byron 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/byro2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.005Z",
+    "tags": [
+      "plant:BYRON-1",
+      "type:PWR",
+      "plant:BYRON-2"
+    ]
+  },
+  {
+    "id": "c3b7e70bc9175a1d8b6e2afb",
+    "title": "Byron 1 - 95% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/byro1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.005Z",
+    "tags": [
+      "plant:BYRON-1",
+      "type:PWR",
+      "plant:BYRON-2"
+    ]
+  },
+  {
+    "id": "2e20c5f8f060b57f1bc1df08",
+    "title": "Brunswick 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/bru2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.004Z",
+    "tags": [
+      "plant:BRUNSWICK-1",
+      "type:BWR",
+      "plant:BRUNSWICK-2"
+    ]
+  },
+  {
+    "id": "27f9a0938b1b69604667ef68",
+    "title": "Brunswick 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/bru1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.004Z",
+    "tags": [
+      "plant:BRUNSWICK-1",
+      "type:BWR",
+      "plant:BRUNSWICK-2"
+    ]
+  },
+  {
+    "id": "09c3900edf72a1e51f8c74fc",
+    "title": "Browns Ferry 3 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/bf3.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.004Z",
+    "tags": [
+      "plant:BROWNS FERRY-1",
+      "type:BWR",
+      "plant:BROWNS FERRY-2",
+      "plant:BROWNS FERRY-3"
+    ]
+  },
+  {
+    "id": "181f6672c8c4fa21c03815fb",
+    "title": "Browns Ferry 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/bf2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.004Z",
+    "tags": [
+      "plant:BROWNS FERRY-1",
+      "type:BWR",
+      "plant:BROWNS FERRY-2",
+      "plant:BROWNS FERRY-3"
+    ]
+  },
+  {
+    "id": "421a3c6468b906d72757d4a9",
+    "title": "Browns Ferry 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/bf1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.003Z",
+    "tags": [
+      "plant:BROWNS FERRY-1",
+      "type:BWR",
+      "plant:BROWNS FERRY-2",
+      "plant:BROWNS FERRY-3"
+    ]
+  },
+  {
+    "id": "fbde2bc54dec52cfa37dd0c9",
+    "title": "Braidwood 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/brai2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.003Z",
+    "tags": [
+      "plant:BRAIDWOOD-1",
+      "type:PWR",
+      "plant:BRAIDWOOD-2"
+    ]
+  },
+  {
+    "id": "2a2c13dd8782060aaacc6171",
+    "title": "Braidwood 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/brai1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.003Z",
+    "tags": [
+      "plant:BRAIDWOOD-1",
+      "type:PWR",
+      "plant:BRAIDWOOD-2"
+    ]
+  },
+  {
+    "id": "5ebe29b33a3593dc06e39e8e",
+    "title": "Beaver Valley 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/bv2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.002Z",
+    "tags": [
+      "plant:BEAVER VALLEY-1",
+      "type:PWR",
+      "plant:BEAVER VALLEY-2"
+    ]
+  },
+  {
+    "id": "6eaa22d0cd09666a3e63fd53",
+    "title": "Beaver Valley 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/bv1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.002Z",
+    "tags": [
+      "plant:BEAVER VALLEY-1",
+      "type:PWR",
+      "plant:BEAVER VALLEY-2"
+    ]
+  },
+  {
+    "id": "2edfce6e087db6993e763d03",
+    "title": "Arkansas Nuclear 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/ano2.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.002Z",
+    "tags": []
+  },
+  {
+    "id": "d8d2626d90fa713a8c42b875",
+    "title": "Arkansas Nuclear 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/ano1.html",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-02T01:39:01.001Z",
+    "tags": []
+  },
+  {
+    "id": "3158fa9fb0e1370d34c0f8e6",
+    "title": "SpaceX Seeks Texas Air Permit for Fuel Cells to Power Planned Starbase Supercomputing Center",
+    "summary": "Rocket designer and satellite launch firm SpaceX is seeking Texas regulatory approval to possibly install more than 4 GW of Bloom Energy fuel-cell capacity to power its planned $24 billion Starbase artificial intelligence (AI)-enabled supercomputing data center facility along the Gulf of Mexico coastline. Bloomberg and numerous other news reports are citing…",
+    "url": "https://www.powermag.com/spacex-seeks-texas-air-permit-for-fuel-cells-to-power-planned-starbase-supercomputing-center",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-01T21:08:40.000Z",
+    "tags": [
+      "country:Mexico",
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "94da046154ec16fb894fd311",
+    "title": "Beyond the Alert: Why Asset Performance Management Alone Isn’t Enough for Comprehensive O&M",
+    "summary": "Clean energy, especially solar and storage, has become some of the most cost-competitive sources of new generation. And while that achievement brings opportunity, it also means added pressure. As the leveled cost of energy (LCOE) of solar and storage falls, the margins of projects get tighter, including operating margins. At the same time, the growing […]…",
+    "url": "https://www.powermag.com/beyond-the-alert-why-asset-performance-management-alone-isnt-enough-for-comprehensive-om",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-01T19:46:30.000Z",
+    "tags": [
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "3da29e7e46cf3f97d3728107",
+    "title": "Renewable Properties Signs PPAs For PG&E Solar Projects in California",
+    "summary": "A California-based group that specializes in developing and investing in distributed electrical infrastructure projects said it has signed power purchase agreements (PPAs) aligned with four new solar power installations in that state. Renewable Properties on December 1 said the PPAs are with Pacific Gas and Electric Co. (PG&E), California’s largest…",
+    "url": "https://www.powermag.com/renewable-properties-signs-ppas-for-pge-solar-projects-in-california",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-01T19:21:45.000Z",
+    "tags": []
+  },
+  {
+    "id": "4ef9922856390d6e6290afff",
+    "title": "Bloom Energy and Equinix: A Decade of Distributed Fuel Cell Power",
+    "summary": "Equinix’s decade-long deployment of Bloom Energy fuel cells offers an unusually detailed record of how onsite generation has been scaled across operating data centers, supported by long-term financing The post Bloom Energy and Equinix: A Decade of Distributed Fuel Cell Power appeared first on POWER Magazine.",
+    "url": "https://www.powermag.com/bloom-energy-equinix-data-center-fuel-cells",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-01T16:32:54.000Z",
+    "tags": [
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "83c55ba752d24b93948571a1",
+    "title": "First criticality for Indian plant",
+    "summary": "Rajasthan Atomic Power Project unit 8 has achieved first criticality and is expected to be in commercial operation within the next few months.",
+    "url": "https://www.world-nuclear-news.org/articles/first-criticality-for-indian-plant",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-01T15:35:29.000Z",
+    "tags": [
+      "country:India",
+      "plant:RAJASTHAN-2",
+      "type:PHWR",
+      "plant:RAJASTHAN-3",
+      "plant:RAJASTHAN-4"
+    ]
+  },
+  {
+    "id": "7276783af071cec4f33dace7",
+    "title": "Seventh unit at Tianwan site commissioned",
+    "summary": "Unit 7 at the Tianwan nuclear power plant in China's Jiangsu province has entered commercial operation, having successfully completed a 100-hour test run at full power, China National Nuclear Corporation announced.",
+    "url": "https://www.world-nuclear-news.org/articles/seventh-unit-at-tianwan-site-commissioned",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-01T14:46:52.000Z",
+    "tags": [
+      "country:China",
+      "plant:TIANWAN-1",
+      "type:PWR",
+      "plant:TIANWAN-2",
+      "plant:TIANWAN-3"
+    ]
+  },
+  {
+    "id": "7009ed4591765f94823a08f5",
+    "title": "Australia Bets on Batteries to Advance Energy Transition",
+    "summary": "An energy storage project, located at the site of a massive soon-to-be-closed coal-fired power plant, is an award-winning example of how one country is modernizing its power grid. Australia over the past 25 The post Australia Bets on Batteries to Advance Energy Transition appeared first on POWER Magazine.",
+    "url": "https://www.powermag.com/australia-bets-on-batteries-to-advance-energy-transition",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-01T14:34:57.000Z",
+    "tags": [
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "25529c39613919a6603baf6f",
+    "title": "Transmission Upgrade Project Navigates Challenges to Cross California River",
+    "summary": "Pacific Gas & Electric’s modernization of a critical transmission corridor in Northern California is a towering example of an award-winning transmission and distribution installation. A power The post Transmission Upgrade Project Navigates Challenges to Cross California River appeared first on POWER Magazine.",
+    "url": "https://www.powermag.com/transmission-upgrade-project-navigates-challenges-to-cross-california-river",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-01T14:33:28.000Z",
+    "tags": [
+      "plant:NORTH ANNA-1",
+      "type:PWR",
+      "plant:NORTH ANNA-2",
+      "plant:RIVER BEND-1",
+      "type:BWR"
+    ]
+  },
+  {
+    "id": "c08bb69751574f9d78a68dea",
+    "title": "INL to support Bluecore reactor testing and development",
+    "summary": "California-based maritime nuclear energy system developer Bluecore Energy has announced a partnership with the US Department of Energy's Idaho National Laboratory to test its reactor and work toward a criticality demonstration.",
+    "url": "https://www.world-nuclear-news.org/articles/inl-to-support-bluecore-reactor-testing-development",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-01T14:16:14.000Z",
+    "tags": [
+      "company:ge-hitachi",
+      "company:x-energy",
+      "company:nei"
+    ]
+  },
+  {
+    "id": "47a3f362d6ef633cb5810a73",
+    "title": "Hydro-Québec Takes a Zone-by-Zone Approach to Cutting Distribution Outages",
+    "summary": "Hydro-Québec’s Reliability Plan aims to cut normalized distribution outages 35% by 2033 by using data analysis to match each of 1,800 priority grid zones with the fix it needs. The approach won POWER’s The post Hydro-Québec Takes a Zone-by-Zone Approach to Cutting Distribution Outages appeared first on POWER Magazine.",
+    "url": "https://www.powermag.com/hydro-quebec-takes-a-zone-by-zone-approach-to-cutting-distribution-outages",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-01T11:35:58.000Z",
+    "tags": []
+  },
+  {
+    "id": "7b602fd687127879537bf813",
+    "title": "Powering Potash at the Dead Sea",
+    "summary": "Arab Potash Company built a captive power plant on the Dead Sea shore to secure its own power and steam. Completed in two phases, with the second handed over in June 2025, the project is POWER’s 2026 The post Powering Potash at the Dead Sea appeared first on POWER Magazine.",
+    "url": "https://www.powermag.com/powering-potash-at-the-dead-sea",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-01T11:30:09.000Z",
+    "tags": []
+  },
+  {
+    "id": "053b59df923d3e7ea5efad91",
+    "title": "Korea to supply more nuclear fuel for Barakah",
+    "summary": "South Korea's KEPCO Nuclear Fuel has confirmed the supply of an additional six cycles of nuclear fuel to the Barakah nuclear power plant in the UAE.",
+    "url": "https://www.world-nuclear-news.org/articles/korea-to-supply-more-nuclear-fuel-for-barakah",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-01T09:45:19.000Z",
+    "tags": [
+      "country:Korea,rep.of",
+      "plant:BARAKAH-1",
+      "type:PWR",
+      "plant:BARAKAH-2",
+      "plant:BARAKAH-3"
+    ]
+  },
+  {
+    "id": "e074f2383838ef7e47433717",
+    "title": "NRC issues licence for world's first commercial laser enrichment plant",
+    "summary": "The US regulator has issued a special nuclear material licence authorising the construction and operation of Global Laser Enrichment's planned Paducah Laser Enrichment Facility in Paducah, Kentucky.",
+    "url": "https://www.world-nuclear-news.org/articles/nrc-issues-licence-for-worlds-first-commercial-laser-enrichment-plant",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-01T08:33:55.000Z",
+    "tags": []
+  },
+  {
+    "id": "da1d73da277374884dbb31a3",
+    "title": "Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone",
+    "summary": "Fervo Energy’s Cape Station project in Utah began commercial operations on Sept. 30, 2026, marking a significant milestone for enhanced geothermal systems (EGS)—a technology whose development dates to the The post Fervo’s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone appeared first on POWER Magazine.",
+    "url": "https://www.powermag.com/fervos-cape-station-starts-commercial-operations-marking-major-enhanced-geothermal-milestone",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-01T05:11:52.000Z",
+    "tags": [
+      "company:x-energy"
+    ]
+  },
+  {
     "id": "a0d22aad4b56dcf0494743c6",
     "title": "Oil Leak Detection in Wind Turbines",
     "summary": "Wind energy operators face a unique maintenance challenge. Unlike many industrial assets, wind turbines are often located in remote or difficult-to-access areas, where routine inspections require significant time and expense. While major mechanical failures receive most of the attention, seemingly minor issues such as small oil leaks can gradually develop…",
@@ -94,6 +1526,15 @@
     ]
   },
   {
+    "id": "d7a890a9dd4a508e2c4de32b",
+    "title": "NRC Licenses World’s First Commercial Laser Uranium Enrichment Plant",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-085.pdf",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-11-30T10:00:00.000Z",
+    "tags": []
+  },
+  {
     "id": "cf78a37891f94952e706583a",
     "title": "Temelín's first unit switching to Westinghouse fuel",
     "summary": "Sixty-six Westinghouse fuel assemblies have been included in the refuelling of the first unit at the Czech Republic's Temelín Nuclear Power Plant.",
@@ -120,1273 +1561,6 @@
     "url": "https://www.powermag.com/data-centers-should-pay-for-grid-upgrades-but-who-owns-the-benefit",
     "source": "POWER Magazine",
     "publishedAt": "2026-11-29T15:09:37.000Z",
-    "tags": []
-  },
-  {
-    "id": "e28bbb296b04afcdef1b1a5d",
-    "title": "Wolf Creek 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/wc.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.519Z",
-    "tags": [
-      "plant:HOPE CREEK-1",
-      "type:BWR",
-      "plant:WOLF CREEK",
-      "type:PWR"
-    ]
-  },
-  {
-    "id": "6bb654ec4ff688f1f4aa1d47",
-    "title": "Watts Bar 2 - 0% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/wb2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.519Z",
-    "tags": [
-      "plant:WATTS BAR-1",
-      "type:PWR",
-      "plant:WATTS BAR-2"
-    ]
-  },
-  {
-    "id": "09396f2466624ab27a055d84",
-    "title": "Watts Bar 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/wb1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.518Z",
-    "tags": [
-      "plant:WATTS BAR-1",
-      "type:PWR",
-      "plant:WATTS BAR-2"
-    ]
-  },
-  {
-    "id": "6b0d5ddb923740e68730ac9d",
-    "title": "Waterford 3 - 0% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/wat3.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.518Z",
-    "tags": [
-      "plant:WATERFORD-3",
-      "type:PWR"
-    ]
-  },
-  {
-    "id": "66b01cdb0a8fbfd8bd8b387d",
-    "title": "Vogtle 4 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/new-reactors/large-lwr/col-holder/vog4.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.518Z",
-    "tags": [
-      "plant:VOGTLE-1",
-      "type:PWR",
-      "plant:VOGTLE-2",
-      "plant:VOGTLE-3"
-    ]
-  },
-  {
-    "id": "6d7add67dd0b63ebfd11ec05",
-    "title": "Vogtle 3 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/new-reactors/large-lwr/col-holder/vog3.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.517Z",
-    "tags": [
-      "plant:VOGTLE-1",
-      "type:PWR",
-      "plant:VOGTLE-2",
-      "plant:VOGTLE-3"
-    ]
-  },
-  {
-    "id": "2df84bd4f7a1e82dfbaf47c8",
-    "title": "Vogtle 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/vog2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.517Z",
-    "tags": [
-      "plant:VOGTLE-1",
-      "type:PWR",
-      "plant:VOGTLE-2",
-      "plant:VOGTLE-3"
-    ]
-  },
-  {
-    "id": "3bb223450d3efbf1dcfa4257",
-    "title": "Vogtle 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/vog1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.517Z",
-    "tags": [
-      "plant:VOGTLE-1",
-      "type:PWR",
-      "plant:VOGTLE-2",
-      "plant:VOGTLE-3"
-    ]
-  },
-  {
-    "id": "972daa2096633a8fe4551354",
-    "title": "Turkey Point 4 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/tp4.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.516Z",
-    "tags": [
-      "plant:NINE MILE POINT-1",
-      "type:BWR",
-      "plant:NINE MILE POINT-2",
-      "plant:TURKEY POINT-3",
-      "type:PWR"
-    ]
-  },
-  {
-    "id": "5e7c3dd694638b2e5a69f9ae",
-    "title": "Turkey Point 3 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/tp3.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.516Z",
-    "tags": [
-      "plant:NINE MILE POINT-1",
-      "type:BWR",
-      "plant:NINE MILE POINT-2",
-      "plant:TURKEY POINT-3",
-      "type:PWR"
-    ]
-  },
-  {
-    "id": "1828b27bf963208c56b63526",
-    "title": "Three Mile Island 1 - 0% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/tmi1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.515Z",
-    "tags": []
-  },
-  {
-    "id": "dbee4a1167099565052c8bc6",
-    "title": "Susquehanna 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/susq2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.515Z",
-    "tags": [
-      "plant:SUSQUEHANNA-1",
-      "type:BWR",
-      "plant:SUSQUEHANNA-2"
-    ]
-  },
-  {
-    "id": "bbcbc0324736b914d5706ace",
-    "title": "Susquehanna 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/susq1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.515Z",
-    "tags": [
-      "plant:SUSQUEHANNA-1",
-      "type:BWR",
-      "plant:SUSQUEHANNA-2"
-    ]
-  },
-  {
-    "id": "89ca7cee49eba3e4ecdffdbf",
-    "title": "Surry 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/sur2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.514Z",
-    "tags": [
-      "plant:SURRY-1",
-      "type:PWR",
-      "plant:SURRY-2"
-    ]
-  },
-  {
-    "id": "1752b0bfeaeb7f1622c3fcda",
-    "title": "Surry 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/sur1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.514Z",
-    "tags": [
-      "plant:SURRY-1",
-      "type:PWR",
-      "plant:SURRY-2"
-    ]
-  },
-  {
-    "id": "10463735d0d29a06b593f697",
-    "title": "Summer - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/sum.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.514Z",
-    "tags": [
-      "plant:SUMMER-1",
-      "type:PWR"
-    ]
-  },
-  {
-    "id": "2360a6df005f1fa9e4edeb87",
-    "title": "South Texas 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/stp2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.513Z",
-    "tags": [
-      "plant:SOUTH TEXAS-1",
-      "type:PWR",
-      "plant:SOUTH TEXAS-2"
-    ]
-  },
-  {
-    "id": "6ce2a48ba088d1e291585754",
-    "title": "South Texas 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/stp1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.513Z",
-    "tags": [
-      "plant:SOUTH TEXAS-1",
-      "type:PWR",
-      "plant:SOUTH TEXAS-2"
-    ]
-  },
-  {
-    "id": "6d7b059ae209a4de7ea21908",
-    "title": "Sequoyah 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/seq2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.513Z",
-    "tags": [
-      "plant:SEQUOYAH-1",
-      "type:PWR",
-      "plant:SEQUOYAH-2"
-    ]
-  },
-  {
-    "id": "f75f9ed596f2c612e8b73a2a",
-    "title": "Sequoyah 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/seq1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.512Z",
-    "tags": [
-      "plant:SEQUOYAH-1",
-      "type:PWR",
-      "plant:SEQUOYAH-2"
-    ]
-  },
-  {
-    "id": "b203a95d6028e08eccb0641e",
-    "title": "Seabrook 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/seab1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.512Z",
-    "tags": [
-      "plant:SEABROOK-1",
-      "type:PWR"
-    ]
-  },
-  {
-    "id": "13c693b155ef3255ac561f38",
-    "title": "Salem 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/salm2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.511Z",
-    "tags": [
-      "plant:SALEM-1",
-      "type:PWR",
-      "plant:SALEM-2"
-    ]
-  },
-  {
-    "id": "7cf2c3c186e2d1046b30f019",
-    "title": "Salem 1 - 0% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/salm1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.511Z",
-    "tags": [
-      "plant:SALEM-1",
-      "type:PWR",
-      "plant:SALEM-2"
-    ]
-  },
-  {
-    "id": "eb13c2bd519abcb8fdf2b3ed",
-    "title": "Saint Lucie 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/stl2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.511Z",
-    "tags": [
-      "plant:ST. LUCIE-1",
-      "type:PWR",
-      "plant:ST. LUCIE-2"
-    ]
-  },
-  {
-    "id": "6e76f1bbe20f097ad366166d",
-    "title": "Saint Lucie 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/stl1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.510Z",
-    "tags": [
-      "plant:ST. LUCIE-1",
-      "type:PWR",
-      "plant:ST. LUCIE-2"
-    ]
-  },
-  {
-    "id": "90c44176fd9fd9ab491056f9",
-    "title": "Robinson 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/rob2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.510Z",
-    "tags": [
-      "plant:ROBINSON-2",
-      "type:PWR"
-    ]
-  },
-  {
-    "id": "c1d29ed0846eaaef1d28c0b9",
-    "title": "River Bend Station 1 - 10% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/rbs1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.510Z",
-    "tags": [
-      "plant:RIVER BEND-1",
-      "type:BWR"
-    ]
-  },
-  {
-    "id": "064a6f8b58a5cc50648fb938",
-    "title": "Quad Cities 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/quad2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.509Z",
-    "tags": [
-      "plant:QUAD CITIES-1",
-      "type:BWR",
-      "plant:QUAD CITIES-2"
-    ]
-  },
-  {
-    "id": "f5e226263c40c5f64254eb28",
-    "title": "Quad Cities 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/quad1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.509Z",
-    "tags": [
-      "plant:QUAD CITIES-1",
-      "type:BWR",
-      "plant:QUAD CITIES-2"
-    ]
-  },
-  {
-    "id": "416412aa6e9cff2551a326a8",
-    "title": "Prairie Island 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/prai2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.508Z",
-    "tags": [
-      "plant:PRAIRIE ISLAND-1",
-      "type:PWR",
-      "plant:PRAIRIE ISLAND-2"
-    ]
-  },
-  {
-    "id": "d4e6ab674193cebf07a252f2",
-    "title": "Prairie Island 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/prai1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.508Z",
-    "tags": [
-      "plant:PRAIRIE ISLAND-1",
-      "type:PWR",
-      "plant:PRAIRIE ISLAND-2"
-    ]
-  },
-  {
-    "id": "c2e0bb6b23357c095fb8fad6",
-    "title": "Point Beach 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/poin2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.508Z",
-    "tags": [
-      "plant:NINE MILE POINT-1",
-      "type:BWR",
-      "plant:NINE MILE POINT-2",
-      "plant:POINT BEACH-1",
-      "type:PWR"
-    ]
-  },
-  {
-    "id": "a75fa25367dacda67d13855d",
-    "title": "Point Beach 1 - 10% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/poin1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.507Z",
-    "tags": [
-      "plant:NINE MILE POINT-1",
-      "type:BWR",
-      "plant:NINE MILE POINT-2",
-      "plant:POINT BEACH-1",
-      "type:PWR"
-    ]
-  },
-  {
-    "id": "b1c405af8c0acf61d24adc48",
-    "title": "Perry 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/perr1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.507Z",
-    "tags": [
-      "plant:PERRY-1",
-      "type:BWR"
-    ]
-  },
-  {
-    "id": "cf997b73a570b080989877d9",
-    "title": "Peach Bottom 3 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/pb3.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.507Z",
-    "tags": [
-      "plant:PEACH BOTTOM-2",
-      "type:BWR",
-      "plant:PEACH BOTTOM-3"
-    ]
-  },
-  {
-    "id": "4afa1fab26d5b6f21e3ef519",
-    "title": "Peach Bottom 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/pb2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.506Z",
-    "tags": [
-      "plant:PEACH BOTTOM-2",
-      "type:BWR",
-      "plant:PEACH BOTTOM-3"
-    ]
-  },
-  {
-    "id": "3737bebc223a209bab6ae31b",
-    "title": "Palo Verde 3 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/palo3.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.506Z",
-    "tags": [
-      "plant:PALO VERDE-1",
-      "type:PWR",
-      "plant:PALO VERDE-2",
-      "plant:PALO VERDE-3"
-    ]
-  },
-  {
-    "id": "6eea422c93669fe37f963017",
-    "title": "Palo Verde 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/palo2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.505Z",
-    "tags": [
-      "plant:PALO VERDE-1",
-      "type:PWR",
-      "plant:PALO VERDE-2",
-      "plant:PALO VERDE-3"
-    ]
-  },
-  {
-    "id": "5102eebd81a4e264d220b9ff",
-    "title": "Palo Verde 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/palo1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.505Z",
-    "tags": [
-      "plant:PALO VERDE-1",
-      "type:PWR",
-      "plant:PALO VERDE-2",
-      "plant:PALO VERDE-3"
-    ]
-  },
-  {
-    "id": "eb732bb58208b370582c6c83",
-    "title": "Palisades - 0% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/pali.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.505Z",
-    "tags": []
-  },
-  {
-    "id": "0511506c68862a58a1fb6010",
-    "title": "Oconee 3 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/oco3.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.504Z",
-    "tags": [
-      "plant:OCONEE-1",
-      "type:PWR",
-      "plant:OCONEE-2",
-      "plant:OCONEE-3"
-    ]
-  },
-  {
-    "id": "1fb395a3b30cb33df22311d6",
-    "title": "Oconee 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/oco2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.504Z",
-    "tags": [
-      "plant:OCONEE-1",
-      "type:PWR",
-      "plant:OCONEE-2",
-      "plant:OCONEE-3"
-    ]
-  },
-  {
-    "id": "65f3e78d68dcc5480f1be2b0",
-    "title": "Oconee 1 - 50% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/oco1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.504Z",
-    "tags": [
-      "plant:OCONEE-1",
-      "type:PWR",
-      "plant:OCONEE-2",
-      "plant:OCONEE-3"
-    ]
-  },
-  {
-    "id": "630ce5f86503304e0c6eb658",
-    "title": "North Anna 2 - 0% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/na2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.503Z",
-    "tags": [
-      "plant:NORTH ANNA-1",
-      "type:PWR",
-      "plant:NORTH ANNA-2"
-    ]
-  },
-  {
-    "id": "63c4a746c7a91cac0af6c68d",
-    "title": "North Anna 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/na1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.503Z",
-    "tags": [
-      "plant:NORTH ANNA-1",
-      "type:PWR",
-      "plant:NORTH ANNA-2"
-    ]
-  },
-  {
-    "id": "e11530984f9bf83e1f5c0197",
-    "title": "Nine Mile Point 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/nmp2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.503Z",
-    "tags": [
-      "plant:NINE MILE POINT-1",
-      "type:BWR",
-      "plant:NINE MILE POINT-2"
-    ]
-  },
-  {
-    "id": "336b88d310bcd011312910b2",
-    "title": "Nine Mile Point 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/nmp1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.502Z",
-    "tags": [
-      "plant:NINE MILE POINT-1",
-      "type:BWR",
-      "plant:NINE MILE POINT-2"
-    ]
-  },
-  {
-    "id": "93f618573e784ec4c734cd06",
-    "title": "Monticello - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/mont.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.501Z",
-    "tags": [
-      "plant:MONTICELLO",
-      "type:BWR"
-    ]
-  },
-  {
-    "id": "377b8e908400023fea1c3ac6",
-    "title": "Millstone 3 - 0% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/mill3.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.501Z",
-    "tags": [
-      "plant:MILLSTONE-2",
-      "type:PWR",
-      "plant:MILLSTONE-3"
-    ]
-  },
-  {
-    "id": "701341d01ac9c14eded84263",
-    "title": "Millstone 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/mill2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.501Z",
-    "tags": [
-      "plant:MILLSTONE-2",
-      "type:PWR",
-      "plant:MILLSTONE-3"
-    ]
-  },
-  {
-    "id": "0113f5a17678621e6d096b75",
-    "title": "McGuire 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/mcg2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.500Z",
-    "tags": [
-      "plant:MCGUIRE-1",
-      "type:PWR",
-      "plant:MCGUIRE-2"
-    ]
-  },
-  {
-    "id": "977cb6087961c27bb2cd39d4",
-    "title": "McGuire 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/mcg1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.500Z",
-    "tags": [
-      "plant:MCGUIRE-1",
-      "type:PWR",
-      "plant:MCGUIRE-2"
-    ]
-  },
-  {
-    "id": "0b85aafbc79b761389b56935",
-    "title": "Limerick 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/lim2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.500Z",
-    "tags": [
-      "plant:LIMERICK-1",
-      "type:BWR",
-      "plant:LIMERICK-2"
-    ]
-  },
-  {
-    "id": "4b2dc39155af7fd9b909021a",
-    "title": "Limerick 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/lim1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.499Z",
-    "tags": [
-      "plant:LIMERICK-1",
-      "type:BWR",
-      "plant:LIMERICK-2"
-    ]
-  },
-  {
-    "id": "284bc4a2aa891f2ef5149dfc",
-    "title": "LaSalle 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/lasa2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.499Z",
-    "tags": [
-      "plant:LASALLE-1",
-      "type:BWR",
-      "plant:LASALLE-2"
-    ]
-  },
-  {
-    "id": "b8287186d8930a4762418193",
-    "title": "LaSalle 1 - 85% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/lasa1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.498Z",
-    "tags": [
-      "plant:LASALLE-1",
-      "type:BWR",
-      "plant:LASALLE-2"
-    ]
-  },
-  {
-    "id": "c76b30cb386c883fced00545",
-    "title": "Indian Point 3 - 79% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/ip3.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.498Z",
-    "tags": [
-      "country:India",
-      "plant:NINE MILE POINT-1",
-      "type:BWR",
-      "plant:NINE MILE POINT-2"
-    ]
-  },
-  {
-    "id": "1c7e4b28bda0daad4bf73a4f",
-    "title": "Indian Point 2 - 0% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/ip2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.498Z",
-    "tags": [
-      "country:India",
-      "plant:NINE MILE POINT-1",
-      "type:BWR",
-      "plant:NINE MILE POINT-2"
-    ]
-  },
-  {
-    "id": "4ea0138ea3e5ef66a935afe9",
-    "title": "Hope Creek 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/hope.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.497Z",
-    "tags": [
-      "plant:HOPE CREEK-1",
-      "type:BWR",
-      "plant:WOLF CREEK",
-      "type:PWR"
-    ]
-  },
-  {
-    "id": "d4751a8fc406481d1bf026ce",
-    "title": "Hatch 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/hat2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.497Z",
-    "tags": [
-      "plant:HATCH-1",
-      "type:BWR",
-      "plant:HATCH-2"
-    ]
-  },
-  {
-    "id": "e3f6d9ce1cfdb50ab7b68764",
-    "title": "Hatch 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/hat1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.497Z",
-    "tags": [
-      "plant:HATCH-1",
-      "type:BWR",
-      "plant:HATCH-2"
-    ]
-  },
-  {
-    "id": "699c99cb9f30196ac1fc5467",
-    "title": "Harris 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/har1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.496Z",
-    "tags": [
-      "plant:HARRIS-1",
-      "type:PWR"
-    ]
-  },
-  {
-    "id": "62e49a967c80fbef468c1a2c",
-    "title": "Grand Gulf 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/gg1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.496Z",
-    "tags": [
-      "plant:GRAND GULF-1",
-      "type:BWR"
-    ]
-  },
-  {
-    "id": "239009f76f0ece2e849da2ed",
-    "title": "Ginna - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/ginn.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.495Z",
-    "tags": [
-      "plant:GINNA",
-      "type:PWR"
-    ]
-  },
-  {
-    "id": "a5083c1a0cf89a4f317606a8",
-    "title": "FitzPatrick - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/fitz.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.495Z",
-    "tags": [
-      "plant:FITZPATRICK",
-      "type:BWR"
-    ]
-  },
-  {
-    "id": "08e96e3b0b800bef3108d26a",
-    "title": "Fermi 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/ferm2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.495Z",
-    "tags": [
-      "plant:FERMI-2",
-      "type:BWR"
-    ]
-  },
-  {
-    "id": "efc6b58962998ecdb674c557",
-    "title": "Farley 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/far2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.494Z",
-    "tags": [
-      "plant:FARLEY-1",
-      "type:PWR",
-      "plant:FARLEY-2"
-    ]
-  },
-  {
-    "id": "826c12f792edee66e9cafe3b",
-    "title": "Farley 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/far1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.494Z",
-    "tags": [
-      "plant:FARLEY-1",
-      "type:PWR",
-      "plant:FARLEY-2"
-    ]
-  },
-  {
-    "id": "cfadc0bdbd6cbb9b8557685d",
-    "title": "Duane Arnold - 0% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/duan.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.493Z",
-    "tags": []
-  },
-  {
-    "id": "16c4fff94d4c03b84ca71deb",
-    "title": "Dresden 3 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/dres3.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.493Z",
-    "tags": [
-      "plant:DRESDEN-2",
-      "type:BWR",
-      "plant:DRESDEN-3"
-    ]
-  },
-  {
-    "id": "17f82594b7bbd19629a76547",
-    "title": "Dresden 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/dres2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.493Z",
-    "tags": [
-      "plant:DRESDEN-2",
-      "type:BWR",
-      "plant:DRESDEN-3"
-    ]
-  },
-  {
-    "id": "701a3f61cf7203b06e1e75bf",
-    "title": "Diablo Canyon 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/diab2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.492Z",
-    "tags": [
-      "plant:DIABLO CANYON-1",
-      "type:PWR",
-      "plant:DIABLO CANYON-2"
-    ]
-  },
-  {
-    "id": "c4b1e2036757d97674abb641",
-    "title": "Diablo Canyon 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/diab1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.492Z",
-    "tags": [
-      "plant:DIABLO CANYON-1",
-      "type:PWR",
-      "plant:DIABLO CANYON-2"
-    ]
-  },
-  {
-    "id": "f6b4955ece5dac8335201b2a",
-    "title": "Davis-Besse - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/davi.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.492Z",
-    "tags": [
-      "plant:DAVIS BESSE-1",
-      "type:PWR"
-    ]
-  },
-  {
-    "id": "afc47d9f6379b6c3c58ce04e",
-    "title": "D.C. Cook 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/cook2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.491Z",
-    "tags": []
-  },
-  {
-    "id": "a7f9e3efff4a71bc5b846141",
-    "title": "D.C. Cook 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/cook1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.491Z",
-    "tags": []
-  },
-  {
-    "id": "a86934aae9ff163f9a153a62",
-    "title": "Cooper - 0% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/cns.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.490Z",
-    "tags": [
-      "plant:COOPER",
-      "type:BWR"
-    ]
-  },
-  {
-    "id": "f974df2d2b950728259d6ea9",
-    "title": "Comanche Peak 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/cp2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.490Z",
-    "tags": [
-      "plant:COMANCHE PEAK-1",
-      "type:PWR",
-      "plant:COMANCHE PEAK-2"
-    ]
-  },
-  {
-    "id": "e981ff9b0da2f1120d02fce0",
-    "title": "Comanche Peak 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/cp1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.489Z",
-    "tags": [
-      "plant:COMANCHE PEAK-1",
-      "type:PWR",
-      "plant:COMANCHE PEAK-2"
-    ]
-  },
-  {
-    "id": "4a0412c62114e893f0a72079",
-    "title": "Columbia Generating Station - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/wash2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.489Z",
-    "tags": [
-      "plant:COLUMBIA",
-      "type:BWR"
-    ]
-  },
-  {
-    "id": "7b4731a5e1f225b0f2e83324",
-    "title": "Clinton - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/clin.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.488Z",
-    "tags": [
-      "plant:CLINTON-1",
-      "type:BWR"
-    ]
-  },
-  {
-    "id": "6bcf79433d295e7ec2645261",
-    "title": "Catawba 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/cat2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.487Z",
-    "tags": [
-      "plant:CATAWBA-1",
-      "type:PWR",
-      "plant:CATAWBA-2"
-    ]
-  },
-  {
-    "id": "7ff73a0b6abe009c37d2a4b4",
-    "title": "Catawba 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/cat1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.487Z",
-    "tags": [
-      "plant:CATAWBA-1",
-      "type:PWR",
-      "plant:CATAWBA-2"
-    ]
-  },
-  {
-    "id": "fa4795e0ab3673e0f87a9ae2",
-    "title": "Calvert Cliffs 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/calv2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.486Z",
-    "tags": [
-      "plant:CALVERT CLIFFS-1",
-      "type:PWR",
-      "plant:CALVERT CLIFFS-2"
-    ]
-  },
-  {
-    "id": "e178ff0246a049638e1fbc3a",
-    "title": "Calvert Cliffs 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/calv1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.485Z",
-    "tags": [
-      "plant:CALVERT CLIFFS-1",
-      "type:PWR",
-      "plant:CALVERT CLIFFS-2"
-    ]
-  },
-  {
-    "id": "05788823d30011fbdc453706",
-    "title": "Callaway - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/call.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.484Z",
-    "tags": [
-      "plant:CALLAWAY-1",
-      "type:PWR"
-    ]
-  },
-  {
-    "id": "c1334008d67ce3018583fef9",
-    "title": "Byron 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/byro2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.483Z",
-    "tags": [
-      "plant:BYRON-1",
-      "type:PWR",
-      "plant:BYRON-2"
-    ]
-  },
-  {
-    "id": "c3b7e70bc9175a1d8b6e2afb",
-    "title": "Byron 1 - 95% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/byro1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.482Z",
-    "tags": [
-      "plant:BYRON-1",
-      "type:PWR",
-      "plant:BYRON-2"
-    ]
-  },
-  {
-    "id": "2e20c5f8f060b57f1bc1df08",
-    "title": "Brunswick 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/bru2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.481Z",
-    "tags": [
-      "plant:BRUNSWICK-1",
-      "type:BWR",
-      "plant:BRUNSWICK-2"
-    ]
-  },
-  {
-    "id": "27f9a0938b1b69604667ef68",
-    "title": "Brunswick 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/bru1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.480Z",
-    "tags": [
-      "plant:BRUNSWICK-1",
-      "type:BWR",
-      "plant:BRUNSWICK-2"
-    ]
-  },
-  {
-    "id": "09c3900edf72a1e51f8c74fc",
-    "title": "Browns Ferry 3 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/bf3.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.480Z",
-    "tags": [
-      "plant:BROWNS FERRY-1",
-      "type:BWR",
-      "plant:BROWNS FERRY-2",
-      "plant:BROWNS FERRY-3"
-    ]
-  },
-  {
-    "id": "181f6672c8c4fa21c03815fb",
-    "title": "Browns Ferry 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/bf2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.479Z",
-    "tags": [
-      "plant:BROWNS FERRY-1",
-      "type:BWR",
-      "plant:BROWNS FERRY-2",
-      "plant:BROWNS FERRY-3"
-    ]
-  },
-  {
-    "id": "421a3c6468b906d72757d4a9",
-    "title": "Browns Ferry 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/bf1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.478Z",
-    "tags": [
-      "plant:BROWNS FERRY-1",
-      "type:BWR",
-      "plant:BROWNS FERRY-2",
-      "plant:BROWNS FERRY-3"
-    ]
-  },
-  {
-    "id": "fbde2bc54dec52cfa37dd0c9",
-    "title": "Braidwood 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/brai2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.477Z",
-    "tags": [
-      "plant:BRAIDWOOD-1",
-      "type:PWR",
-      "plant:BRAIDWOOD-2"
-    ]
-  },
-  {
-    "id": "2a2c13dd8782060aaacc6171",
-    "title": "Braidwood 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/brai1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.477Z",
-    "tags": [
-      "plant:BRAIDWOOD-1",
-      "type:PWR",
-      "plant:BRAIDWOOD-2"
-    ]
-  },
-  {
-    "id": "5ebe29b33a3593dc06e39e8e",
-    "title": "Beaver Valley 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/bv2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.476Z",
-    "tags": [
-      "plant:BEAVER VALLEY-1",
-      "type:PWR",
-      "plant:BEAVER VALLEY-2"
-    ]
-  },
-  {
-    "id": "6eaa22d0cd09666a3e63fd53",
-    "title": "Beaver Valley 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/bv1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.475Z",
-    "tags": [
-      "plant:BEAVER VALLEY-1",
-      "type:PWR",
-      "plant:BEAVER VALLEY-2"
-    ]
-  },
-  {
-    "id": "2edfce6e087db6993e763d03",
-    "title": "Arkansas Nuclear 2 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/ano2.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.475Z",
-    "tags": []
-  },
-  {
-    "id": "d8d2626d90fa713a8c42b875",
-    "title": "Arkansas Nuclear 1 - 100% power",
-    "summary": "",
-    "url": "https://www.nrc.gov/reactors/ano1.html",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-11-29T06:23:17.474Z",
     "tags": []
   },
   {
@@ -11657,181 +11831,6 @@
     "source": "POWER Magazine",
     "publishedAt": "2026-07-01T08:37:23.000Z",
     "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "b4c524c725646b8afec902eb",
-    "title": "A Model for a Clean Energy Future: Arevon’s Eland Solar-Plus-Storage Project",
-    "summary": "Arevon’s Eland solar-plus-storage project in California provides power for the Los Angeles region and is helping the state progress toward its goal of providing more renewable energy. The post A Model for a Clean Energy Future: Arevon’s Eland Solar-Plus-Storage Project appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/a-model-for-a-clean-energy-future-arevons-eland-solar-plus-storage-project",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-01T08:37:05.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "a4b52bbee762d8971b9c5b9b",
-    "title": "A Water Plant That Happens to Make Power: Inside the Moccasin Rewind",
-    "summary": "At a 57-year-old hydro plant where the real product is drinking water for 2.7 million people, GE Vernova replaced two original generators on a four-month outage window—proving that reliability, not output The post A Water Plant That Happens to Make Power: Inside the Moccasin Rewind appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/a-water-plant-that-happens-to-make-power-inside-the-moccasin-rewind",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-01T08:36:51.000Z",
-    "tags": []
-  },
-  {
-    "id": "7df735fcd17f15a1f97dbe9e",
-    "title": "Why a Calmer Summer Outlook Hasn’t Settled the Capacity Question",
-    "summary": "A milder reliability assessment, 58 GW of new resources, and softening load forecasts have eased the near-term mood. Analysts and executives warn the breathing room is borrowed time. For the first time in The post Why a Calmer Summer Outlook Hasn’t Settled the Capacity Question appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/why-a-calmer-summer-outlook-hasnt-settled-the-capacity-question",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-01T08:36:37.000Z",
-    "tags": [
-      "plant:SUMMER-1",
-      "type:PWR"
-    ]
-  },
-  {
-    "id": "6aa877a2eeb71d58eb12eb8d",
-    "title": "A Republican and a Democrat Walk Into EEI—and Agree on Data Centers",
-    "summary": "Brian Kemp is a Republican. Katie Hobbs is a Democrat. The governor of Georgia campaigns on tax cuts and a growth agenda; the governor of Arizona calls herself a social worker who came to the job from a The post A Republican and a Democrat Walk Into EEI—and Agree on Data Centers appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/a-republican-and-a-democrat-walk-into-eei-and-agree-on-data-centers",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-01T08:35:38.000Z",
-    "tags": []
-  },
-  {
-    "id": "d004044781350cc258e4ae11",
-    "title": "Blue Energy, GE Vernova Advance ‘Gas Bridge’ Model to Unlock Nuclear Finance",
-    "summary": "At a recent energy conference, power sector stakeholders agreed the looming fleet of hyperscale data centers will require vast amounts of clean, firm capacity. But while nuclear looks like the most plausible The post Blue Energy, GE Vernova Advance ‘Gas Bridge’ Model to Unlock Nuclear Finance appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/blue-energy-ge-vernova-advance-gas-bridge-model-to-unlock-nuclear-finance",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-01T08:35:18.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "5ff9549e4e8f77a8b8973b88",
-    "title": "Battery Energy Storage, Grid Investments Surge Across Europe",
-    "summary": "A major renewable energy developer and a leading independent asset manager have joined to support a portfolio of battery energy storage systems in Poland, part of the continuing buildout of new power infrastructure across Europe. The post Battery Energy Storage, Grid Investments Surge Across Europe appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/battery-energy-storage-grid-investments-surge-across-europe",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-01T08:35:04.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "aa2c2825eb9cd45a66e71a12",
-    "title": "POWER Digest [July 2026]",
-    "summary": "X-energy Advances 6-GW Nuclear Partnership With UK’s Centrica. Advanced nuclear reactor developer X-energy on June 2 said it submitted an application for the UK’s Generic Design Assessment (GDA)—the The post POWER Digest [July 2026] appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/power-digest-july-2026",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-01T08:34:44.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "f21d447e228ba5ba551178d9",
-    "title": "NRC Charts a Disposal Path for Nuclear Waste Stuck at a ‘Dead End’",
-    "summary": "For decades, the most radioactive category of low-level waste in the U.S. has had a disposal plan that exists only on paper: a deep geologic repository that was never built. Late last week, the Nuclear Regulatory Commission (NRC) moved to replace that plan with one that can actually be licensed. The agency proposed a sweeping […] The post NRC Charts a…",
-    "url": "https://www.powermag.com/nrc-charts-a-disposal-path-for-nuclear-waste-stuck-at-a-dead-end",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-06-30T23:09:40.000Z",
-    "tags": []
-  },
-  {
-    "id": "9c4fb6b318e9d864f19a945f",
-    "title": "Fuel loading begins at Slovakia's Mochovce 4",
-    "summary": "Slovenské elektrárne has begun loading nuclear fuel into Mochovce Nuclear Power Plant's fourth unit, marking the start of its active commissioning.",
-    "url": "https://www.world-nuclear-news.org//articles/fuel-loading-begins-at-slovakias-mochovce-4",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-06-30T15:33:51.000Z",
-    "tags": [
-      "country:Slovakia",
-      "plant:MOCHOVCE-1",
-      "type:PWR",
-      "plant:MOCHOVCE-2",
-      "plant:MOCHOVCE-3"
-    ]
-  },
-  {
-    "id": "8b5fb475848be241595f241a",
-    "title": "In pictures: Akkuyu 2's inner dome lifted into place",
-    "summary": "The inner containment dome has been lifted into place at the second unit of Turkey's first nuclear power plant.",
-    "url": "https://www.world-nuclear-news.org//articles/in-pictures-akkuyu-2s-inner-dome-lifted-into-place",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-06-30T12:49:12.000Z",
-    "tags": [
-      "plant:AKKUYU-1",
-      "type:PWR",
-      "plant:AKKUYU-2",
-      "plant:AKKUYU-3"
-    ]
-  },
-  {
-    "id": "76b48827aae031449eddd6d0",
-    "title": "More new capacity online at US uranium enrichment plant",
-    "summary": "The fifth new cascade at Urenco USA's uranium enrichment plant in New Mexico has entered production.",
-    "url": "https://www.world-nuclear-news.org//articles/more-new-capacity-online-at-us-uranium-enrichment-plant",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-06-30T12:43:58.000Z",
-    "tags": [
-      "country:Mexico"
-    ]
-  },
-  {
-    "id": "6bc53010722544b9687eeb56",
-    "title": "First Nations group takes stake in Ontario nuclear plant",
-    "summary": "The Williams Treaties First Nations is investing CAD700 million (USD492 million) in Ontario Power Generation's project to build a BWRX-300 reactor - the Darlington New Nuclear Project - with the support of loan guarantees from federal and provincial programmes.",
-    "url": "https://www.world-nuclear-news.org//articles/first-nations-group-takes-stake-in-ontario-nuclear-plant",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-06-30T12:01:48.000Z",
-    "tags": [
-      "plant:DARLINGTON-1",
-      "type:PHWR",
-      "plant:DARLINGTON-2",
-      "plant:DARLINGTON-3"
-    ]
-  },
-  {
-    "id": "5913dffcd7ed61bb33773179",
-    "title": "Polish developer applies for CfD for three SMR plants",
-    "summary": "Orlen Synthos Green Energy has applied to Poland's Minister of Energy for a Contract for Difference for the construction of a total of 14 BWRX-300 small modular reactors at three locations in Poland.",
-    "url": "https://www.world-nuclear-news.org//articles/polish-developer-applies-for-state-funding-for-three-smr-plants",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-06-30T10:34:21.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "7e51297c56601fff781d356d",
-    "title": "Former managers call for restart of German nuclear power plants",
-    "summary": "\"Reactivating German nuclear power is a technically feasible and sensible option,\" a group of former managers of nuclear power plants in Germany and nuclear technology experts have said in a letter to the German government.",
-    "url": "https://www.world-nuclear-news.org//articles/former-managers-call-for-restart-of-german-nuclear-power-plants",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-06-29T15:15:25.000Z",
-    "tags": []
-  },
-  {
-    "id": "9cacfd03df2efd8692cbf221",
-    "title": "Blykalla teams up with Hitachi for SMR deployment",
-    "summary": "Sweden's Blykalla and Hitachi Energy - the energy arm of Japan's Hitachi Group - have signed a memorandum of understanding to explore a long-term collaboration on enabling the deployment of next-generation lead-cooled advanced modular reactors.",
-    "url": "https://www.world-nuclear-news.org//articles/blykalla-teams-up-with-hitachi-for-smr-deployment",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-06-29T14:47:28.000Z",
-    "tags": [
-      "country:Japan",
-      "country:Sweden",
-      "company:ge-hitachi",
       "company:x-energy"
     ]
   }
