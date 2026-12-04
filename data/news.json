@@ -1,5 +1,179 @@
 [
   {
+    "id": "6cc1ad6d612f1c7003f6da53",
+    "title": "DOE Advances Utah, Tennessee, and Oklahoma to Host-Agreement Talks for Nuclear Lifecycle Innovation Campuses",
+    "summary": "The Department of Energy (DOE) has selected Utah, Tennessee, and Oklahoma to begin drafting host agreements for its Nuclear Lifecycle Innovation Campuses (NLICs), advancing an initiative to develop integrated nuclear industrial complexes through federal–state partnerships. The DOE’s Office of Nuclear Energy announced the selections in a Dec. 1 post on X,…",
+    "url": "https://www.powermag.com/doe-advances-utah-tennessee-and-oklahoma-to-host-agreement-talks-for-nuclear-lifecycle-innovation-campuses",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-03T22:12:33.000Z",
+    "tags": [
+      "company:ge-hitachi",
+      "company:x-energy",
+      "company:nei"
+    ]
+  },
+  {
+    "id": "b3a580e16d09d54e0a572c23",
+    "title": "ERock Will Supply Generators for 486-MW Texas Data Center Campus",
+    "summary": "A Houston, Texas-based group said it has an agreement to support delivery and installation of its generators to provide power for a data center campus in that state. ERock, which provides utility-grade onsite power solutions, on December 3 announced a deal with a joint venture of Vistra, Diamondback, and Helix Digital Infrastructure to support the […] The…",
+    "url": "https://www.powermag.com/erock-will-supply-generators-for-486-mw-texas-data-center-campus",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-03T22:06:56.000Z",
+    "tags": []
+  },
+  {
+    "id": "df930ddc4cdf7b7dc04767da",
+    "title": "Machine Learning Curves: Grid Interconnections Embrace AI to Solve AI",
+    "summary": "Maybe artificial intelligence (AI) is a double-edged sword technologically, creating a scary energy problem and yet delivering the solution at the same time. Grid operators are working to find out if that can be the storybook ending to their challenges. The Electric Reliability Council of Texas (ERCOT), which oversees and manages most of the…",
+    "url": "https://www.powermag.com/machine-learning-curves-grid-interconnections-embrace-ai-to-solve-ai",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-03T21:47:05.000Z",
+    "tags": [
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "5abf8db8e78435640a228de5",
+    "title": "X-energy and Centrica Secure First UK Advanced Nuclear Pipeline Endorsement for 960-MW Hartlepool Project",
+    "summary": "The UK government on Dec. 3 granted its first in-principle endorsement under its Advanced Nuclear Pipeline to a proposed 960-MW advanced nuclear power plant in Hartlepool, opening talks with X-energy and Centrica over a financing framework that could underpin commercial deployment of the Xe-100 high-temperature gas-cooled reactor (HTGR) in Britain. The…",
+    "url": "https://www.powermag.com/x-energy-and-centrica-secure-first-uk-advanced-nuclear-pipeline-endorsement-for-960-mw-hartlepool-project",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-03T21:33:53.000Z",
+    "tags": [
+      "plant:HARTLEPOOL A-1",
+      "type:GCR",
+      "plant:HARTLEPOOL A-2",
+      "company:ge-hitachi",
+      "company:x-energy",
+      "company:nei"
+    ]
+  },
+  {
+    "id": "06b59d8324df6c0f97ed3110",
+    "title": "Five Site Checks Before Advancing Utility-Scale Solar and BESS Projects",
+    "summary": "Imagine you have found a large field with a substation nearby and a landowner willing to talk. It looks like a promising place for a solar farm. But how much of that field could you actually use once you account for wetlands, neighboring homes and the space needed for access roads? And can you connect […] The post Five Site Checks Before Advancing…",
+    "url": "https://www.powermag.com/five-site-checks-before-advancing-utility-scale-solar-and-bess-projects",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-03T21:06:34.000Z",
+    "tags": []
+  },
+  {
+    "id": "965e32b6cb7254ab3954ca8e",
+    "title": "Noon Energy Deploys Commercial-Scale, 100-Plus-Hour Energy Storage System",
+    "summary": "A California company known for its ultra-long duration energy storage (ultra-LDES) said it completed a second successful demonstration project of its 100-plus-hour reversible solid oxide cell battery system. Noon Energy, headquartered in Palo Alto, on December 2 said the pilot in East Palo Alto marks the first demonstration of the company’s storage system…",
+    "url": "https://www.powermag.com/noon-energy-deploys-commercial-scale-100-plus-hour-energy-storage-system",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-03T15:48:04.000Z",
+    "tags": [
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "48cf456956101cdc007e3676",
+    "title": "Second San'ao unit achieves first criticality",
+    "summary": "The second unit at the San'ao nuclear power plant in China's Zhejiang province achieved first criticality - a self-sustaining nuclear chain reaction - at 13:35 on 2 December, China General Nuclear has announced.",
+    "url": "https://www.world-nuclear-news.org/articles/second-sanao-unit-achieves-first-criticality",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-03T15:41:16.000Z",
+    "tags": [
+      "country:China"
+    ]
+  },
+  {
+    "id": "6df7e127ecfbdf912fc726b2",
+    "title": "UK endorses X-energy/Centrica 12-unit HTGR project",
+    "summary": "A project proposed by utility Centrica and reactor developer X-energy for up to 12 Xe-100 high-temperature gas-cooled reactors at a site in Hartlepool has become the first to be accepted into the UK government's Advanced Nuclear Pipeline scheme.",
+    "url": "https://www.world-nuclear-news.org/articles/uk-endorses-x-energy-centrica-12-unit-htgr-project",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-03T14:44:06.000Z",
+    "tags": [
+      "plant:HARTLEPOOL A-1",
+      "type:GCR",
+      "plant:HARTLEPOOL A-2",
+      "company:ge-hitachi",
+      "company:x-energy",
+      "company:nei"
+    ]
+  },
+  {
+    "id": "35ce697e29a9d38164bf2c17",
+    "title": "Smart Grid Award Finalist: Wattsmart Battery VPP Program",
+    "summary": "The Wattsmart Battery virtual power plant (VPP) program, developed by sonnen and Rocky Mountain Power, demonstrates a scalable pathway to dispatching the renewable energy grid of the future. The large-scale VPP aggregates both residential and commercial solar batteries to strengthen grid stability, support the integration of renewable energy, and reduce…",
+    "url": "https://www.powermag.com/smart-grid-award-finalist-wattsmart-battery-vpp-program",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-03T14:35:01.000Z",
+    "tags": [
+      "plant:WATTS BAR-1",
+      "type:PWR",
+      "plant:WATTS BAR-2",
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "1bccfe8ed0fd277b070358d5",
+    "title": "C&I Award Finalist: Permian Basin Water Transfer Site",
+    "summary": "Hydraulic fracturing requires critical infrastructure for the country’s energy security, yet powering the tools and equipment needed can be a challenge. As with all extractive industries, operations occur at the site where the resource is, which does not always overlap with the electrical grid. This is especially true for hydraulic fracking—wells are often…",
+    "url": "https://www.powermag.com/ci-award-finalist-permian-basin-water-transfer-site",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-03T14:29:18.000Z",
+    "tags": [
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "2f7768c3c4e059be89707087",
+    "title": "Ontario agreements support European SMR roll-outs",
+    "summary": "The Government of Ontario has formally announced the launch of Ontario Power Generation's new Origin Nuclear subsidiary - and its selection as the operator for a proposed fleet of 14 BWRX-300 small modular reactors at three sites in the UK, as well as supporting construction of up to 24 SMRs in Poland.",
+    "url": "https://www.world-nuclear-news.org/articles/ontario-agreements-support-european-smr-roll-outs",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-03T14:19:42.000Z",
+    "tags": []
+  },
+  {
+    "id": "aad8c8f7c42a41242fcad8f9",
+    "title": "ConverDyn agreement sees Antares secure its fuel supply",
+    "summary": "A uranium procurement and conversion agreement with ConverDyn means Antares has now invested across the entire US fuel supply chain, reducing supply risk for its planned deployment of microreactors.",
+    "url": "https://www.world-nuclear-news.org/articles/converdyn-agreement-sees-antares-secure-its-fuel-supply",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-03T13:48:45.000Z",
+    "tags": []
+  },
+  {
+    "id": "b2d0fbc7510e8c809a1cbd86",
+    "title": "Distributed Energy Award Finalist: Joint Forces Training Base Microgrid Project",
+    "summary": "The Joint Forces Training Base at Los Alamitos, California, is one of the most important military microgrid projects on the West Coast, delivering reliable, sustainable, and mission-critical distributed energy for Southern California’s top emergency response hub. The project, developed by Ameresco in partnership with several other agencies, was deployed…",
+    "url": "https://www.powermag.com/distributed-energy-award-finalist-joint-forces-training-base-microgrid-project",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-03T13:06:09.000Z",
+    "tags": [
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "bfefbd83d37327a87fa645f3",
+    "title": "Battery Backup Replaces Diesel at Erie County Wastewater Pumping Station",
+    "summary": "A wastewater pumping station in Hamburg, New York, is riding out power outages on batteries instead of a diesel generator. The project was a finalist for POWER’s 2026 Distributed Energy Award. The station is part of Erie County Sewer District No. 2. It now relies on Viridi’s RPSLink battery energy storage system (BESS). The 150-kWh […] The post Battery…",
+    "url": "https://www.powermag.com/battery-backup-replaces-diesel-at-erie-county-wastewater-pumping-station",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-03T11:39:50.000Z",
+    "tags": [
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "120ab54c0edfda069e3468f9",
+    "title": "Copenhagen Atomics, IAEA agree molten salt reactor cooperation",
+    "summary": "The International Atomic Energy Agency and Copenhagen Atomics have signed an agreement to strengthen cooperation on molten salt reactor technology.",
+    "url": "https://www.world-nuclear-news.org/articles/copenhagen-atomics-iaea-agree-molten-salt-reactor-cooperation",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-03T09:01:21.000Z",
+    "tags": [
+      "plant:COOPER",
+      "type:BWR",
+      "company:x-energy"
+    ]
+  },
+  {
     "id": "e28bbb296b04afcdef1b1a5d",
     "title": "Wolf Creek 1 - 100% power",
     "summary": "",
@@ -11652,183 +11826,6 @@
       "type:PWR",
       "plant:MOCHOVCE-2",
       "plant:MOCHOVCE-3"
-    ]
-  },
-  {
-    "id": "3e6220a0efa68afe4cd706bd",
-    "title": "EIB grants loan for Orano Med development",
-    "summary": "The European Investment Bank and Orano have signed a EUR125 million (USD143 million) credit line to finance the development of Orano Med and its industrial infrastructure, in particular the construction of the Advanced Thorium Extraction Facility - the world's first industrial plant dedicated to the production of thorium-228, a precursor of lead-212, for…",
-    "url": "https://www.world-nuclear-news.org//articles/eib-grants-loan-for-orano-med-development",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-06T10:23:49.000Z",
-    "tags": [
-      "company:orano"
-    ]
-  },
-  {
-    "id": "06ba661959d4f3dde7d8f11a",
-    "title": "Fresh look needed at licensing approach for small reactors - Likhachev",
-    "summary": "Rosatom Director General Alexei Likhachev has congratulated the US for bringing three microreactors to criticality and noted the role played by \"a national regulator that is accommodating to companies\", adding that for Russia to maintain its leadership position \"we also need to take a fresh look at licensing approaches for such installations\".",
-    "url": "https://www.world-nuclear-news.org//articles/fresh-look-needed-at-licensing-approach-for-small-reactors---likhachev",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-06T10:16:33.000Z",
-    "tags": [
-      "country:Russia",
-      "company:rosatom"
-    ]
-  },
-  {
-    "id": "d76a741c06b3ea9b7ff29793",
-    "title": "UKAEA, Eni create joint venture for fusion fuel cycle",
-    "summary": "The United Kingdom Atomic Energy Authority and Italian multinational energy company Eni SpA have formed a joint venture to deliver specialist consultancy and operational services to the growing global fusion industry.",
-    "url": "https://www.world-nuclear-news.org//articles/ukaea-eni-create-joint-venture-for-fusion-fuel-cycle",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-06T09:36:29.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "5f6c1cc070e25a4f849f60b0",
-    "title": "Palisades enters final stage of work before restart",
-    "summary": "Holtec International announced that over the past several weeks, the Palisades restart project reached a \"watershed moment\" as the last of the major projects were successfully closed out and the site transitioned from large-scale activities to the remaining routine maintenance, testing, inspection, and operational readiness work required before startup.",
-    "url": "https://www.world-nuclear-news.org//articles/palisades-enters-final-stage-of-work-before-restart",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-03T15:33:32.000Z",
-    "tags": []
-  },
-  {
-    "id": "49d5d23d70596ca4deee535c",
-    "title": "SGE Bids to Build 14 BWRX-300 SMRs Across the UK in 4.2-GW Fleet Play",
-    "summary": "Warsaw-based small modular reactor (SMR) developer SGE has unveiled plans to deploy 14 GE Vernova Hitachi Nuclear Energy (GVH) BWRX-300 units across three U.K. sites. The company says the 4.2-GW privately financed fleet could ultimately meet roughly 11% of UK power demand. The plan, announced by SGE on July 2, was submitted as an application under […] The…",
-    "url": "https://www.powermag.com/sge-bids-to-build-14-bwrx-300-smrs-across-the-u-k-in-4-2-gw-fleet-play",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-03T13:42:32.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "0e8a95cdbcb9538d2fe458a1",
-    "title": "International safety review of Finnish SMR design completed",
-    "summary": "Finland's nuclear regulator has published a summary report of a Joint Early Review conducted with regulators from the Czech Republic, Poland, Sweden, and Ukraine to assess the safety of Steady Energy's LDR-50 reactor for district heating.",
-    "url": "https://www.world-nuclear-news.org//articles/international-safety-review-of-finnish-smr-design-completed",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-03T13:06:36.000Z",
-    "tags": [
-      "country:Czech Rep.",
-      "country:Finland",
-      "country:Sweden",
-      "country:Ukraine",
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "e801a544d2dfa7366329168e",
-    "title": "TRISO fuel delivered for Kaleidos reactor experiment",
-    "summary": "The first shipment of fuel for full-power, full-temperature testing of Radiant's Kaleidos microreactor technology has been delivered to the National Reactor Innovation Center's Demonstration of Microreactor Experiments facility at Idaho National Laboratory.",
-    "url": "https://www.world-nuclear-news.org//articles/triso-fuel-delivered-for-kaleidos-reactor-experiment",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-03T12:19:17.000Z",
-    "tags": []
-  },
-  {
-    "id": "30078b81c993eae31740fc26",
-    "title": "Nuclear can play its part in decarbonising shipping, says IMO chief",
-    "summary": "International Maritime Organization Secretary-General Arsenio Dominguez has outlined some of the work taking place, and the steps required, for the growth of nuclear-powered shipping.",
-    "url": "https://www.world-nuclear-news.org//articles/nuclear-can-play-its-part-in-decarbonising-shipping-says-imo-chief",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-03T11:32:11.000Z",
-    "tags": []
-  },
-  {
-    "id": "8ba48099d66e0932793827b7",
-    "title": "IAEA highlights Uzbekistan's nuclear infrastructure progress",
-    "summary": "Uzbekistan has made significant progress in areas such as legal and regulatory frameworks, training and nuclear safety and security measures, an International Atomic Energy Agency mission has reported.",
-    "url": "https://www.world-nuclear-news.org//articles/iaea-highlights-uzbekistans-nuclear-infrastructure-progress",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-03T10:41:27.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "7b1e827c58abfcf9841808e4",
-    "title": "AMPERA Produces First 3D-Printed Nuclear Reactor Module",
-    "summary": "Advanced energy technology group AMPERA announced the company has completed production of what it called the first full-scale, 3D-printed nuclear reactor module. The post AMPERA Produces First 3D-Printed Nuclear Reactor Module appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/ampera-produces-first-3d-printed-nuclear-reactor-module",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-02T22:59:00.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "fa750db647bfd0864a14ff55",
-    "title": "Centrus Signs $900M DOE Contract, Pivots Sole U.S. HALEU Cascade to Commercial Operation",
-    "summary": "Centrus Energy has finalized a $900 million task order with the U.S. Department of Energy (DOE) that clears the way for the company to transition its pioneering high-assay low-enriched uranium (HALEU) cascade in Piketon, Ohio, from a government-funded demonstration to private commercial operation. The Bethesda, Maryland-headquartered firm on July 1…",
-    "url": "https://www.powermag.com/centrus-signs-900m-doe-contract-pivots-sole-u-s-haleu-cascade-to-commercial-operation",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-02T21:06:30.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "1b106698f3c97789373fe70c",
-    "title": "NRC Schedules Public Outreach to Discuss Grand Gulf Plant Performance",
-    "summary": "",
-    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-012-iv.pdf",
-    "source": "NRC News Releases",
-    "publishedAt": "2026-07-02T19:15:00.000Z",
-    "tags": [
-      "plant:GRAND GULF-1",
-      "type:BWR"
-    ]
-  },
-  {
-    "id": "44f55f66565976655a8f8566",
-    "title": "SGE-led team targets 14 BWRX-300 SMRs in UK",
-    "summary": "Poland's SGE and a deployment team including Samsung C&T, Laing O'Rourke, Aecon Group and Google Cloud, have outlined plans for the privately financed deployment of 14 GE Vernova Hitachi BWRX-300 small modular reactors across three sites in the UK.",
-    "url": "https://www.world-nuclear-news.org//articles/sge-team-targets-14-bwrx300-smrs-uk",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-02T16:36:20.000Z",
-    "tags": []
-  },
-  {
-    "id": "854b04c01d86ab38eba04948",
-    "title": "Supply chain challenges prompt Cigar Lake suspension",
-    "summary": "Cameco has temporarily suspended operations at the Cigar Lake mine in northern Saskatchewan due to challenges related to sulphuric acid availability at Orano's McClean Lake mill, where ore from Cigar Lake is processed.",
-    "url": "https://www.world-nuclear-news.org//articles/supply-chain-challenges-prompt-cigar-lake-suspension",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-02T15:30:41.000Z",
-    "tags": [
-      "plant:NORTH ANNA-1",
-      "type:PWR",
-      "plant:NORTH ANNA-2",
-      "company:orano",
-      "company:cameco"
-    ]
-  },
-  {
-    "id": "51c6dc24522333f66b7da211",
-    "title": "Action needed to achieve tripling of global nuclear capacity target, says NEA",
-    "summary": "Meeting global aspirations to significantly increase global nuclear energy will require greatly accelerating the expansion of the nuclear workforce, supply chains and availability of finance, the OECD Nuclear Energy Agency has said in a new report.",
-    "url": "https://www.world-nuclear-news.org//articles/action-needed-to-achieve-tripling-of-global-nuclear-capacity-target-says-nea",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-02T14:19:10.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
     ]
   }
 ]
