@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "ranAt": "2026-12-05T06:45:27.058Z",
+  "ranAt": "2026-12-05T20:03:24.768Z",
   "total": 1000,
-  "inserted": 19,
-  "updated": 150,
+  "inserted": 146,
+  "updated": 96,
   "sources": [
     {
       "source": "World Nuclear News",
@@ -54,17 +54,17 @@
     },
     {
       "source": "NRC News Releases",
-      "ok": false,
-      "error": "Status code 403"
+      "ok": true,
+      "fetched": 173,
+      "kept": 172,
+      "skippedOld": 1,
+      "skippedNoUrl": 0,
+      "skippedNoTitle": 0
     },
     {
       "source": "NRC Power Reactor Status",
-      "ok": true,
-      "fetched": 99,
-      "kept": 99,
-      "skippedOld": 0,
-      "skippedNoUrl": 0,
-      "skippedNoTitle": 0
+      "ok": false,
+      "error": "Status code 403"
     },
     {
       "source": "Nuclear Innovation Alliance",
