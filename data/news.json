@@ -1,5 +1,98 @@
 [
   {
+    "id": "197ba27e4ecc07c19383ce71",
+    "title": "Ameresco, Kodiak Electric Overhauling Electrical Infrastructure at US Coast Guard Base in Alaska",
+    "summary": "The U.S. Coast Guard is investing far and wide in upgrading its electrical systems into the 21st century. The latest work almost reaches the Arctic Ocean. Energy infrastructure and microgrid developer Ameresco and Alaska’s Kodiak Electric Association will partner to modernize the electrical infrastructure at Coast Guard Base Kodiak. The $15 million project…",
+    "url": "https://www.powermag.com/ameresco-kodiak-electric-overhauling-electrical-infrastructure-at-us-coast-guard-base-in-alaska",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-07T20:53:17.000Z",
+    "tags": [
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "43aaa6e65b8e639ec30ba0c3",
+    "title": "China Group Brings ‘Zero-Power’ Grid Connection Project Online",
+    "summary": "A Chinese power generation company said it has brought what it calls a “zero-power” grid connection project into commercial operation. The Datang Wangtan Power Generation Co., part of China Datang Corp., said the facility began operating December 5 in Tangshan, in Hebei Province in the northern part of China. The company said a “zero-power” grid […] The…",
+    "url": "https://www.powermag.com/china-group-brings-zero-power-grid-connection-project-online",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-07T17:45:50.000Z",
+    "tags": [
+      "country:China",
+      "plant:NORTH ANNA-1",
+      "type:PWR",
+      "plant:NORTH ANNA-2"
+    ]
+  },
+  {
+    "id": "9b0b315555401cf5129ce0d4",
+    "title": "Data Center Power Under BAAJA: Queue Position Is Only the Beginning",
+    "summary": "An early place in a utility’s queue does not guarantee power. For a data center developer, what the project brings to the system may matter more: new generation, financial backing, or the ability to reduce demand when capacity is scarce. Where states allocate service competitively, those commitments could outweigh the application date. COMMENTARY That is…",
+    "url": "https://www.powermag.com/data-center-power-under-baaja-queue-position-is-only-the-beginning",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-07T16:47:50.000Z",
+    "tags": []
+  },
+  {
+    "id": "f875b88b28ffca61322c09e8",
+    "title": "Fuel and materials for US SMR designs to be tested in Dutch reactor",
+    "summary": "Dutch nuclear service provider NRG-Pallas is to conduct irradiation testing of graphite and reactor pressure vessel steel for use in Kairos Power's KP-FHR reactor. It will also test nuclear fuel for NANO Nuclear Energy's KRONOS MMR microreactor.",
+    "url": "https://www.world-nuclear-news.org/articles/fuel-and-materials-for-us-smr-designs-to-be-tested-in-dutch-reactor",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-07T16:18:20.000Z",
+    "tags": [
+      "company:ge-hitachi",
+      "company:x-energy",
+      "company:nei"
+    ]
+  },
+  {
+    "id": "f05907986cb9edc8ccbf05ce",
+    "title": "Kaleidos microreactor to start up at test bed 'in days'",
+    "summary": "Radiant says it is set to become the first microreactor company to test a fully fuelled, commercial-scale microreactor at Idaho National Laboratory's DOME facility after receiving start-up authorisation from the US Department of Energy - and criticality is expected soon.",
+    "url": "https://www.world-nuclear-news.org/articles/kaleidos-microreactor-to-start-up-at-test-bed-in-days",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-07T15:36:33.000Z",
+    "tags": [
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "50c4615249064d6189f8e1b8",
+    "title": "First delivery for industrial use of Korean robot",
+    "summary": "Hyundai Motor and Kia's Robotics LAB have delivered the first mass-produced MobED next-generation mobile robot platform to the Korea Radioactive Waste Agency to demonstrate its use in the inspection and monitoring of a radioactive waste disposal facility.",
+    "url": "https://www.world-nuclear-news.org/articles/first-delivery-for-industrial-use-of-korean-robot",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-07T14:29:09.000Z",
+    "tags": [
+      "country:Korea,rep.of"
+    ]
+  },
+  {
+    "id": "d1be18ed142327c2fb59e6ef",
+    "title": "Nuclear-powered icebreaker Leningrad launched",
+    "summary": "The sixth of Russia's nuclear-powered Project 22220 icebreakers, the Leningrad, has been officially launched.",
+    "url": "https://www.world-nuclear-news.org/articles/nuclear-powered-icebreaker-leningrad-launched",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-07T12:28:57.000Z",
+    "tags": [
+      "country:Russia",
+      "plant:LENINGRAD 2-1",
+      "type:PWR",
+      "plant:LENINGRAD 2-2",
+      "plant:LENINGRAD 2-3"
+    ]
+  },
+  {
+    "id": "e9476129667456af62afb3e2",
+    "title": "Zaporizhzhia's external power supply restored",
+    "summary": "External power has been restored to Zaporizhzhia Nuclear Power Plant, ending eleven days of relying on backup diesel generators. A localised ceasefire allowed the repair work to take place.",
+    "url": "https://www.world-nuclear-news.org/articles/zaporizhzhias-external-power-supply-restored",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-07T09:35:01.000Z",
+    "tags": []
+  },
+  {
     "id": "e28bbb296b04afcdef1b1a5d",
     "title": "Wolf Creek 1 - 100% power",
     "summary": "",
@@ -11738,93 +11831,5 @@
     "source": "World Nuclear News",
     "publishedAt": "2026-07-08T11:55:49.000Z",
     "tags": []
-  },
-  {
-    "id": "64d7606fc0c644c71240048d",
-    "title": "Dukovany project on schedule, says Czech ministry's progress report",
-    "summary": "Geotechnical surveys, including drilling more than 13 kilometres of exploratory wells, have been completed, the first conceptual design has been submitted, and several Czech suppliers selected in the year since contracts were signed for the new nuclear project at Dukovany, the Czech Ministry of Trade and Industry has reported.",
-    "url": "https://www.world-nuclear-news.org//articles/czechs-report-on-progress-in-first-year-of-dukovany-project",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-08T11:47:51.000Z",
-    "tags": [
-      "country:Czech Rep.",
-      "plant:DUKOVANY-1",
-      "type:PWR",
-      "plant:DUKOVANY-2",
-      "plant:DUKOVANY-3"
-    ]
-  },
-  {
-    "id": "48046b02c4db85502aa12035",
-    "title": "Brazil establishes new uranium-focused working group",
-    "summary": "The National Council for Mineral Policy in Brazil has established a working group to examine the contribution of the mineral sector, especially uranium, to the development of the Brazilian nuclear programme.",
-    "url": "https://www.world-nuclear-news.org//articles/brazil-establishes-uranium-focused-working-group",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-08T07:21:14.000Z",
-    "tags": [
-      "country:Brazil"
-    ]
-  },
-  {
-    "id": "cc9ddfa98fb9fabf36c12fca",
-    "title": "APS Will Convert Retired Coal Units to Burn Natural Gas at Cholla Site",
-    "summary": "Arizona Public Service (APS) said it plans to convert two closed coal-fired units at its Cholla Power Plant to burn natural gas. The utility this month said construction on the conversion would begin in 2028, with the new units—designed to generate 380 MW of electricity—coming online the following year. The post APS Will Convert Retired Coal Units to Burn…",
-    "url": "https://www.powermag.com/aps-will-convert-retired-coal-units-to-burn-natural-gas-at-cholla-site",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-07T17:20:27.000Z",
-    "tags": []
-  },
-  {
-    "id": "50f2bd2ce5946ca7db9e3394",
-    "title": "NRC Advisory: NRC to Hold Virtual Public Meetings on Proposed Rules",
-    "summary": "",
-    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-018-a.pdf",
-    "source": "NRC News Releases",
-    "publishedAt": "2026-07-07T17:00:00.000Z",
-    "tags": []
-  },
-  {
-    "id": "8e7ea28ca95b045aee5b5e36",
-    "title": "WeaveGrid, GM Advance Grid-Integrated EV Charging and Home Energy Programs",
-    "summary": "WeaveGrid, a grid-edge orchestration software provider for electric utilities, is collaborating with GM Energy to support access to utility programs across the country. The collaboration is aligned with General Motors’ vehicle-to-grid (V2G) efforts and is designed to help eligible Chevrolet, GMC, and Cadillac EV drivers participate in utility programs that…",
-    "url": "https://www.powermag.com/weavegrid-gm-advance-grid-integrated-ev-charging-and-home-energy-programs",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-07T16:18:57.000Z",
-    "tags": [
-      "plant:RIVER BEND-1",
-      "type:BWR",
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "9d9565fd3a3b3899356be7e7",
-    "title": "Google Invests in $468-Million Funding Round for German Fusion Group",
-    "summary": "Proxima Fusion, a Munich, Germany-based group that is considered among the leading European companies working on fusion energy, said it completed a €411 million ($468 million) funding round. Proxima on July 7 said investors included technology giant Google along with global energy company RWE. The post Google Invests in $468-Million Funding Round for German…",
-    "url": "https://www.powermag.com/google-invests-in-468-million-funding-round-for-german-fusion-group",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-07T15:42:34.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "461e0fe2fb1dc9f538bc3e71",
-    "title": "ES Foundry Completes 2-GW Solar Cell Factory Expansion",
-    "summary": "South Carolina-based ES Foundry, a crystalline solar cell production company, said it has completed a 2-GW expansion of its factory in Greenwood, South Carolina. The company on July 7 said the first solar cell has come off the new production line at the site, and said its total annual solar cell manufacturing capacity is now 3 GW. The post ES Foundry…",
-    "url": "https://www.powermag.com/es-foundry-completes-2-gw-solar-cell-factory-expansion",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-07T14:57:21.000Z",
-    "tags": []
-  },
-  {
-    "id": "ee21328146bc936ef3679ddc",
-    "title": "Brookfield, Bloom Energy Expand AI Infrastructure Partnership to $25 Billion",
-    "summary": "Fuel cell systems developer Bloom Energy and investment firm Brookfield said the companies are expanding their partnership agreement and increasing their project financing to $25 billion. The companies initially announced a $5-billion partnership deal in October of last year. The post Brookfield, Bloom Energy Expand AI Infrastructure Partnership to $25…",
-    "url": "https://www.powermag.com/brookfield-bloom-energy-expand-ai-infrastructure-partnership-to-25-billion",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-07T14:36:38.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
   }
 ]
