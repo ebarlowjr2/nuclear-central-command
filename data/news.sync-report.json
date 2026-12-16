@@ -1,15 +1,15 @@
 {
   "ok": true,
-  "ranAt": "2026-12-16T05:42:37.535Z",
+  "ranAt": "2026-12-16T16:51:55.303Z",
   "total": 1000,
-  "inserted": 157,
+  "inserted": 156,
   "updated": 185,
   "sources": [
     {
       "source": "World Nuclear News",
       "ok": true,
-      "fetched": 52,
-      "kept": 52,
+      "fetched": 51,
+      "kept": 51,
       "skippedOld": 0,
       "skippedNoUrl": 0,
       "skippedNoTitle": 0
