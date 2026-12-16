@@ -1,5 +1,14 @@
 [
   {
+    "id": "83c31525a82a5136d9744246",
+    "title": "Radiant’s Kaleidos Microreactor Achieves Criticality at INL’s DOME, Advancing Toward Full-Power Demonstration",
+    "summary": "Radiant’s Kaleidos Demonstration Unit (KDU), a helium-cooled, high-temperature gas reactor (HTGR) fueled by tristructural isotropic (TRISO) fuel, has achieved first criticality at Idaho National Laboratory’s (INL’s) Demonstration of Microreactor Experiments (DOME) facility—becoming the sixth advanced reactor to establish a self-sustaining nuclear chain…",
+    "url": "https://www.powermag.com/radiants-kaleidos-microreactor-achieves-criticality-at-inls-dome-advancing-toward-full-power-demonstration",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-16T20:20:04.000Z",
+    "tags": []
+  },
+  {
     "id": "e28bbb296b04afcdef1b1a5d",
     "title": "Wolf Creek 1 - 100% power",
     "summary": "",
@@ -11823,20 +11832,6 @@
     "title": "Bruce Power completes on-site hot cell",
     "summary": "Bruce Power has completed construction of its on-site hot cell facility, marking an important milestone in the production of lutetium-177, a cancer-fighting medical isotope.",
     "url": "https://www.world-nuclear-news.org//articles/bruce-power-completes-on-site-hot-cell",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-16T10:44:42.000Z",
-    "tags": [
-      "plant:BRUCE-1",
-      "type:PHWR",
-      "plant:BRUCE-2",
-      "plant:BRUCE-3"
-    ]
-  },
-  {
-    "id": "5cec7002da60983bc112676b",
-    "title": "Bruce Power completes on-site hot cell",
-    "summary": "Bruce Power has completed construction of its on-site hot cell facility, marking an important milestone in the production of lutetium-177, a cancer-fighting medical isotope.",
-    "url": "https://www.world-nuclear-news.org/articles/bruce-power-completes-on-site-hot-cell",
     "source": "World Nuclear News",
     "publishedAt": "2026-07-16T10:44:42.000Z",
     "tags": [
