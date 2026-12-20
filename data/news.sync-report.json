@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "ranAt": "2026-12-19T20:59:26.868Z",
+  "ranAt": "2026-12-20T04:11:20.016Z",
   "total": 1000,
-  "inserted": 147,
-  "updated": 190,
+  "inserted": 144,
+  "updated": 192,
   "sources": [
     {
       "source": "World Nuclear News",
@@ -55,8 +55,8 @@
     {
       "source": "NRC News Releases",
       "ok": true,
-      "fetched": 168,
-      "kept": 167,
+      "fetched": 167,
+      "kept": 166,
       "skippedOld": 1,
       "skippedNoUrl": 0,
       "skippedNoTitle": 0
