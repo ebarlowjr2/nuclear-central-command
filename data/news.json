@@ -1,5 +1,68 @@
 [
   {
+    "id": "61bea029ec92350a7249bd43",
+    "title": "The Risks of Waiting to Modernize Physical Security in the Power Sector",
+    "summary": "An access control reader installed at a substation 15 years ago may still function without issue. Employees and contractors can enter the facility using their credentials, and the system appears to be doing its job. However, the technology behind that reader may rely on outdated authentication methods that leave credentials vulnerable to cloning or…",
+    "url": "https://www.powermag.com/the-risks-of-waiting-to-modernize-physical-security-in-the-power-sector",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-22T19:13:12.000Z",
+    "tags": []
+  },
+  {
+    "id": "bbb53f2dbbe01ff90a6ce0d2",
+    "title": "70-MW/300-MWh Zeta Battery Storage Completed for Peak Demand Service to California Grid",
+    "summary": "Construction is finished months ahead of schedule on a solar and battery storage project which could deliver up to 300 MWh of carbon-free electricity into the central California grid during times of peak demand. Developer Longroad Energy celebrated completion of the Zeta Solar and Battery Energy Storage Project in Merced County. Original permitting…",
+    "url": "https://www.powermag.com/70-mw-300-mwh-zeta-battery-storage-completed-for-peak-demand-service-to-california-grid",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-22T17:06:01.000Z",
+    "tags": [
+      "plant:CENTRAL-1",
+      "type:PWR",
+      "plant:CENTRAL-2",
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "db2b2d427e801a2f2e0d4457",
+    "title": "Nukem and UzAtom form joint venture",
+    "summary": "Germany's Nukem Technologies Engineering Services GmbH has established a joint venture with UzAtom - Uzbekistan's nuclear development agency - primarily to act as the owner-engineer during the construction of an integrated nuclear power plant in the Central Asian country.",
+    "url": "https://www.world-nuclear-news.org/articles/nukem-and-uzatom-form-joint-venture",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-22T15:35:32.000Z",
+    "tags": [
+      "plant:CENTRAL-1",
+      "type:PWR",
+      "plant:CENTRAL-2",
+      "company:bwxt"
+    ]
+  },
+  {
+    "id": "6af80d4184f6339fc21f890d",
+    "title": "Pre-licence milestones for Orano's US enrichment project",
+    "summary": "Orano has taken final ownership of the land in Tennessee where the Project IKE uranium enrichment facility is to be built - and the US nuclear regulator has made its preliminary recommendation that the plant should be licensed.",
+    "url": "https://www.world-nuclear-news.org/articles/pre-licence-milestones-for-oranos-us-enrichment-project",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-22T15:31:14.000Z",
+    "tags": [
+      "company:orano"
+    ]
+  },
+  {
+    "id": "3e6de1a93a9dbf2c0375de87",
+    "title": "Czech measures meet EU state aid rules, European Commission concludes",
+    "summary": "Following a year-long investigation, the European Commission has approved, under EU State aid rules, a Czech support package for the construction and operation of two new reactors at the Dukovany nuclear power plant site.",
+    "url": "https://www.world-nuclear-news.org/articles/czech-measures-meet-eu-state-aid-rules-commission-concludes",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-22T14:38:53.000Z",
+    "tags": [
+      "country:Czech Rep.",
+      "plant:DUKOVANY-1",
+      "type:PWR",
+      "plant:DUKOVANY-2",
+      "plant:DUKOVANY-3"
+    ]
+  },
+  {
     "id": "e28bbb296b04afcdef1b1a5d",
     "title": "Wolf Creek 1 - 100% power",
     "summary": "",
@@ -1274,6 +1337,20 @@
     "source": "World Nuclear News",
     "publishedAt": "2026-12-22T12:05:38.000Z",
     "tags": []
+  },
+  {
+    "id": "ee0f5aba474c05302d21fe1e",
+    "title": "Akkuyu units mark construction landmarks",
+    "summary": "Concreting of the inner walls of the third unit at Turkey's Akkuyu nuclear power plant has been completed. At unit 2 the passive core flooding system is in place. Meanwhile, preparations continue for the start-up of the first unit.",
+    "url": "https://www.world-nuclear-news.org/articles/akkuyu-units-mark-construction-landmarks",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-22T10:42:21.000Z",
+    "tags": [
+      "plant:AKKUYU-1",
+      "type:PWR",
+      "plant:AKKUYU-2",
+      "plant:AKKUYU-3"
+    ]
   },
   {
     "id": "74b6195be87924043b5c459f",
@@ -3205,6 +3282,15 @@
     "tags": []
   },
   {
+    "id": "eec15f2ce0416cbd673fb2a5",
+    "title": "NRC Licenses World’s First Commercial Laser Uranium Enrichment Plant",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-085.pdf",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-11-30T10:00:00.000Z",
+    "tags": []
+  },
+  {
     "id": "cf78a37891f94952e706583a",
     "title": "Temelín's first unit switching to Westinghouse fuel",
     "summary": "Sixty-six Westinghouse fuel assemblies have been included in the refuelling of the first unit at the Czech Republic's Temelín Nuclear Power Plant.",
@@ -3474,6 +3560,15 @@
     "summary": "",
     "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-035-a_0.pdf",
     "source": "NRC News Releases",
+    "publishedAt": "2026-11-25T10:00:00.000Z",
+    "tags": []
+  },
+  {
+    "id": "a20a11d61386270affdf5edd",
+    "title": "NRC Advisory: NRC to Hold Third Workshop on New Reactor Licensing Pathways",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-035-a_0.pdf",
+    "source": "NRC Power Reactor Status",
     "publishedAt": "2026-11-25T10:00:00.000Z",
     "tags": []
   },
@@ -4249,6 +4344,15 @@
     "tags": []
   },
   {
+    "id": "6c3bce2567947a2447563743",
+    "title": "NRC Streamlines Advisory Committee Role To Support Advanced Nuclear Licensing",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-084.pdf",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-11-12T10:00:00.000Z",
+    "tags": []
+  },
+  {
     "id": "3ee2cb5639e321ce6eea4f28",
     "title": "Bids invited for construction of UK prototype fusion plant",
     "summary": "UK Fusion Energy is seeking tenders for five engineering contracts worth up to GBP115 million (USD152 million) covering the design, integration, testing and control of key systems needed to operate the planned STEP fusion power plant.",
@@ -4625,6 +4729,15 @@
     "tags": []
   },
   {
+    "id": "968646a052cac7b07d349eb5",
+    "title": "NRC Issues First Construction Permit in Nearly 60 Years for High-Temperature Gas-Cooled Reactor",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-083.pdf",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-11-09T10:00:00.000Z",
+    "tags": []
+  },
+  {
     "id": "49c9b3dc0fbdfa4303b8e453",
     "title": "The mothballed nuclear power plant",
     "summary": "The Philippines is considering refurbishing and commissioning the Bataan Nuclear Power Plant, which was completed in 1986 but was never started up. Warwick Pipe visited it to see how it is looking, 40 years on.",
@@ -4991,6 +5104,15 @@
     "tags": []
   },
   {
+    "id": "fed919af05940d71392d760c",
+    "title": "Chairman Nieh Remarks at 2026 INPO CEO Conference",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/documents/s-26-006.pdf",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-11-03T10:00:00.000Z",
+    "tags": []
+  },
+  {
     "id": "4e617fb295e747c29b8a59a4",
     "title": "Rosatom planning new uranium processing plant",
     "summary": "A site has been selected, and design work is under way on a processing plant with a capacity of 11,000 tonnes of uranium oxide per year, according to Russia's state nuclear corporation Rosatom.",
@@ -5162,6 +5284,15 @@
     "summary": "",
     "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-082.pdf",
     "source": "NRC News Releases",
+    "publishedAt": "2026-10-30T08:00:00.000Z",
+    "tags": []
+  },
+  {
+    "id": "5a4a3636b8a4373a90fc4cf9",
+    "title": "NRC Finalizes Contested Hearing Rule, Will Resolve Simplest Cases Within Six Months",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-082.pdf",
+    "source": "NRC Power Reactor Status",
     "publishedAt": "2026-10-30T08:00:00.000Z",
     "tags": []
   },
@@ -5576,6 +5707,24 @@
     "tags": []
   },
   {
+    "id": "1336fe0fa6d5063310521b26",
+    "title": "NRC Advisory: NRC to Hold Second Workshop on New Reactor Licensing Pathways",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-034-a.pdf",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-10-23T08:00:00.000Z",
+    "tags": []
+  },
+  {
+    "id": "55b81df2def0101d9d9dd6bd",
+    "title": "NRC Proposes $36,000 Civil Penalty Against Industrial Radiography Company for Safety Violations",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-016-iii.pdf",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-10-23T08:00:00.000Z",
+    "tags": []
+  },
+  {
     "id": "c43ed064e726efdd97bc3fe1",
     "title": "NRC Finalizes Rule Allowing Reactor Applicants to Use DOE, DOW Demonstration Data",
     "summary": "The Nuclear Regulatory Commission (NRC) on Oct. 22 finalized a rule that allows commercial nuclear reactor applicants to use analyses, test data, and other technical evidence from reactor demonstrations previously authorized by the Department of Energy (DOE) or Department of War (DOW) to support license applications. The measure establishes a more direct…",
@@ -5658,6 +5807,15 @@
     "summary": "",
     "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-081.pdf",
     "source": "NRC News Releases",
+    "publishedAt": "2026-10-22T08:00:00.000Z",
+    "tags": []
+  },
+  {
+    "id": "66cb42fda840df85ea502610",
+    "title": "NRC Finalizes Rule to Streamline Licensing for Reactor Designs Tested by DOE or DOW",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-081.pdf",
+    "source": "NRC Power Reactor Status",
     "publishedAt": "2026-10-22T08:00:00.000Z",
     "tags": []
   },
@@ -5855,6 +6013,15 @@
     "summary": "",
     "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-033-a.pdf",
     "source": "NRC News Releases",
+    "publishedAt": "2026-10-20T08:00:00.000Z",
+    "tags": []
+  },
+  {
+    "id": "cd838b108522e25deeca99b4",
+    "title": "NRC Advisory: NRC, FERC Commissioners to Meet Oct. 22 to Discuss Grid Reliability, Nuclear Power Plants, and Cyber Security",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-033-a.pdf",
+    "source": "NRC Power Reactor Status",
     "publishedAt": "2026-10-20T08:00:00.000Z",
     "tags": []
   },
@@ -6238,6 +6405,28 @@
     "summary": "",
     "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-015-iii.pdf",
     "source": "NRC News Releases",
+    "publishedAt": "2026-10-14T08:00:00.000Z",
+    "tags": [
+      "plant:DRESDEN-2",
+      "type:BWR",
+      "plant:DRESDEN-3"
+    ]
+  },
+  {
+    "id": "9af040e8e20e9af1fe21bf87",
+    "title": "NRC Updates AP1000 Design Certification, Streamlines Future Reactor Licensing",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-080.pdf",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-10-14T08:00:00.000Z",
+    "tags": []
+  },
+  {
+    "id": "23fa0377b7729a5d77157f63",
+    "title": "NRC Begins Special Inspection at Dresden Nuclear Power Plant",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-015-iii.pdf",
+    "source": "NRC Power Reactor Status",
     "publishedAt": "2026-10-14T08:00:00.000Z",
     "tags": [
       "plant:DRESDEN-2",
@@ -6695,6 +6884,15 @@
     "tags": []
   },
   {
+    "id": "36ac2f8dc78df39b433456f9",
+    "title": "NRC Advisory: NRC Commissioners to Host Public Meeting in Texas",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-032-a.pdf",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-10-07T08:00:00.000Z",
+    "tags": []
+  },
+  {
     "id": "5f29f5b9e6083c3e56b2bf30",
     "title": "Denver-Based Fusion Group Receives $30.5-Million Award from DOE",
     "summary": "Fusion energy company Xcimer Energy said it has finalized an agreement for up to $30.5 million in additional federal funding through the U.S. Department of Energy’s (DOE’s) Milestone-Based Fusion Development Program. The new DOE award, announced October 6, is for the program’s second budget period. It brings the total DOE funding for potential Milestone…",
@@ -7046,6 +7244,15 @@
     "summary": "",
     "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-031-a.pdf",
     "source": "NRC News Releases",
+    "publishedAt": "2026-10-01T08:00:00.000Z",
+    "tags": []
+  },
+  {
+    "id": "194df5b748595913aec454ab",
+    "title": "NRC Advisory: NRC to Hold Webinars on Proposed Overhaul of Reactor Regulations",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-031-a.pdf",
+    "source": "NRC Power Reactor Status",
     "publishedAt": "2026-10-01T08:00:00.000Z",
     "tags": []
   },
@@ -7409,6 +7616,15 @@
     "tags": []
   },
   {
+    "id": "cd2c8525c7a2968a3a9a174a",
+    "title": "NRC Approves Construction of Nation’s First Small Modular Reactor",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-079_0.pdf",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-09-29T08:00:00.000Z",
+    "tags": []
+  },
+  {
     "id": "afcfb17f051398a97c4f5dc7",
     "title": "NRC completes environmental review of Crane restart",
     "summary": "The US regulator, together with the Department of Energy Office of Energy Dominance Financing, has issued an environmental assessment and finding of no significant impact for environmental effects from proposed Federal actions related to reauthorising power operations at the Christopher Crane Clean Energy Center in Pennsylvania.",
@@ -7604,6 +7820,17 @@
     ]
   },
   {
+    "id": "4415c7fd53ebf1c34ece87cb",
+    "title": "Indiana Becomes 41st State to Assume Oversight of Radioactive Materials",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-078.pdf",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-09-24T08:00:00.000Z",
+    "tags": [
+      "country:India"
+    ]
+  },
+  {
     "id": "3ae170e1b6ede7bac255ab2e",
     "title": "POWER Digest [October 2026]",
     "summary": "Infinigen, a Puerto Rico-based independent power producer, in late August announced the closing of a $33-million tax equity investment in the Yabucoa Solar Project. The post POWER Digest [October 2026] appeared first on POWER Magazine.",
@@ -7787,6 +8014,17 @@
     "summary": "",
     "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-030-a.pdf",
     "source": "NRC News Releases",
+    "publishedAt": "2026-09-22T08:00:00.000Z",
+    "tags": [
+      "country:Mexico"
+    ]
+  },
+  {
+    "id": "8b0616304fe1620fbbda9009",
+    "title": "NRC Advisory: NRC to Hold Public Hearing on Eden Medical Isotope Facility in New Mexico",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-030-a.pdf",
+    "source": "NRC Power Reactor Status",
     "publishedAt": "2026-09-22T08:00:00.000Z",
     "tags": [
       "country:Mexico"
@@ -8313,6 +8551,15 @@
     "tags": []
   },
   {
+    "id": "ccc0403b07709fe39284a5d4",
+    "title": "NRC Advisory: NRC to Hold Mandatory Hearing on Proposed Long Mott Generating Station",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-029-a.pdf",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-09-14T08:00:00.000Z",
+    "tags": []
+  },
+  {
     "id": "60753b05b3142e08595efba4",
     "title": "Court Rules Against Trump Order to Keep Michigan Coal-Fired Plant Operating",
     "summary": "The D.C. Circuit Court of Appeals has ruled against the Trump administration's order to keep the J.H. Campbell coal-fired power plant in Michigan operating. The decision that could impact other orders that have been issued to keep U.S. coal-fired power plants operating past their scheduled retirement dates. The post Court Rules Against Trump Order to Keep…",
@@ -8385,6 +8632,15 @@
     "summary": "",
     "url": "https://www.nrc.gov/sites/default/files/documents/26-077.pdf",
     "source": "NRC News Releases",
+    "publishedAt": "2026-09-11T08:00:00.000Z",
+    "tags": []
+  },
+  {
+    "id": "a6ec44aad1e372f413af7a97",
+    "title": "NRC Proposes Broad Overhaul of Nuclear Reactor Regulations",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/documents/26-077.pdf",
+    "source": "NRC Power Reactor Status",
     "publishedAt": "2026-09-11T08:00:00.000Z",
     "tags": []
   },
@@ -8588,6 +8844,20 @@
     ]
   },
   {
+    "id": "c983724e4c8834e3b39b4038",
+    "title": "NRC Advisory: NRC to Hold Mandatory Hearing on Belews Creek Early Site Permit",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-028-a.pdf",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-09-09T08:00:00.000Z",
+    "tags": [
+      "plant:HOPE CREEK-1",
+      "type:BWR",
+      "plant:WOLF CREEK",
+      "type:PWR"
+    ]
+  },
+  {
     "id": "9f29088f6977fb5a0376ed32",
     "title": "Major Leap for Solid-State Transformers: Megawatt-Class Unit Demonstrated on Live Feeder",
     "summary": "North Carolina State University, the New York Power Authority (NYPA), and EPRI have demonstrated a megawatt-class solid-state transformer (SST) on a live 13.2-kV utility distribution feeder, marking what the partners describe as the first independent validation of a megawatt-class SST under real-world distribution conditions. The NC State-built prototype…",
@@ -8697,6 +8967,15 @@
     "summary": "",
     "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-027-a.pdf",
     "source": "NRC News Releases",
+    "publishedAt": "2026-09-08T08:00:00.000Z",
+    "tags": []
+  },
+  {
+    "id": "0b92567beb26519db2719ca3",
+    "title": "NRC Advisory: NRC to Hold Public Webinar on New Reactor Licensing Pathways",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-027-a.pdf",
+    "source": "NRC Power Reactor Status",
     "publishedAt": "2026-09-08T08:00:00.000Z",
     "tags": []
   },
@@ -8864,6 +9143,15 @@
     "tags": []
   },
   {
+    "id": "11fcf64df0e516ce62ab4d7f",
+    "title": "Op-Ed: Modern Regulation for a New Nuclear Era by Chairman Ho Nieh",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/s-26-005_0.pdf",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-09-04T08:00:00.000Z",
+    "tags": []
+  },
+  {
     "id": "031e4f997f9786202ec353a3",
     "title": "Modern Regulation for a New Nuclear Era",
     "summary": "Nuclear energy is entering a new era. Across the United States and around the world, countries are looking to nuclear power to provide reliable electricity, strengthen energy security, and support economic growth. Advanced reactors and other innovative technologies are creating opportunities that would have been difficult to imagine when many of our current…",
@@ -9004,6 +9292,15 @@
     "summary": "",
     "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-026-a.pdf",
     "source": "NRC News Releases",
+    "publishedAt": "2026-09-03T08:00:00.000Z",
+    "tags": []
+  },
+  {
+    "id": "0655f258a1cfc52470a82dff",
+    "title": "NRC to Host 7th Artificial Intelligence Workshop",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-026-a.pdf",
+    "source": "NRC Power Reactor Status",
     "publishedAt": "2026-09-03T08:00:00.000Z",
     "tags": []
   },
@@ -9266,6 +9563,15 @@
     "summary": "",
     "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-076.pdf",
     "source": "NRC News Releases",
+    "publishedAt": "2026-09-01T08:00:00.000Z",
+    "tags": []
+  },
+  {
+    "id": "6a3dd16a68815a72c5079bc9",
+    "title": "NRC Proposes Rule That Will Protect Drinking Water Near Uranium In-Situ Recovery Sites",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-076.pdf",
+    "source": "NRC Power Reactor Status",
     "publishedAt": "2026-09-01T08:00:00.000Z",
     "tags": []
   },
@@ -10158,6 +10464,15 @@
     "tags": []
   },
   {
+    "id": "240c1b28eda68e62fbcbff39",
+    "title": "NRC Advisory: NRC to Hold Virtual Public Meeting on Reducing Barriers to Medical Use Licensing",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-025-a.pdf",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-08-13T08:00:00.000Z",
+    "tags": []
+  },
+  {
     "id": "de47695b7ac585def351e73b",
     "title": "Australian reactor marks 20 years of operations",
     "summary": "Australia's nuclear science and technology organisation ANSTO is marking 20 years of operations for its multi-purpose nuclear reactor at Lucas Heights in southern Sydney.",
@@ -10639,6 +10954,15 @@
     "summary": "",
     "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-075.pdf",
     "source": "NRC News Releases",
+    "publishedAt": "2026-08-05T08:00:00.000Z",
+    "tags": []
+  },
+  {
+    "id": "3ac5ce6f067261e1f2846519",
+    "title": "NRC Debuts Modernized Hearing Process for Nation’s First Advanced Reactor Construction Permit Review",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-075.pdf",
+    "source": "NRC Power Reactor Status",
     "publishedAt": "2026-08-05T08:00:00.000Z",
     "tags": []
   },
@@ -11306,6 +11630,15 @@
     "tags": []
   },
   {
+    "id": "08e4a191f8f06464eba8acc4",
+    "title": "NRC Advisory: NRC to Hold Virtual Public Meeting on Proposed Rule To Modernize Radiation Protection Framework",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-023-a.pdf",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-07-28T08:00:00.000Z",
+    "tags": []
+  },
+  {
     "id": "1138dd047251e4c2074578b0",
     "title": "Energy Vault Breaks Ground on AI Campus in Texas for Crusoe Spark Modular Data Centers",
     "summary": "Energy Vault, a global energy infrastructure company that supports power grid reliability and next-generation artificial intelligence (AI) and high-performance computing infrastructure, on July 27 announced that construction has commenced at its powered AI infrastructure campus in Snyder, Texas, for Crusoe Cloud. The post Energy Vault Breaks Ground on AI…",
@@ -11450,389 +11783,6 @@
       "company:x-energy",
       "company:bwxt",
       "company:nei"
-    ]
-  },
-  {
-    "id": "4fab38a9ad4fc5d84c7d7372",
-    "title": "White House Expands Data Center Ratepayer Pledge as Congress Moves to Codify Protections",
-    "summary": "Congress and the White House advanced parallel tracks this week to keep large data centers from shifting their grid costs onto electricity customers, reflecting a concern that has gathered momentum among state regulators, consumer advocates, and members of both parties. On July 21, the House Energy and Commerce Committee voted 52-0 to advance the Ratepayer…",
-    "url": "https://www.powermag.com/white-house-expands-data-center-ratepayer-pledge-as-congress-moves-to-codify-protections",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-23T22:26:47.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "c1a608893fa9e542279ce02c",
-    "title": "Federal Court Upholds NRC’s Generic Severe-Accident Review for Nuclear Plant License Renewals",
-    "summary": "A federal appeals court has upheld the Nuclear Regulatory Commission’s (NRC’s) use of a generic environmental analysis for nuclear plant license renewals, rejecting claims that the agency failed to adequately consider how aging components and climate change could affect the risk of severe reactor accidents. The July 21 decision from the U.S. Court of…",
-    "url": "https://www.powermag.com/federal-court-upholds-nrcs-generic-severe-accident-review-for-nuclear-plant-license-renewals",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-23T20:54:34.000Z",
-    "tags": []
-  },
-  {
-    "id": "e41442a4bac47938aa681921",
-    "title": "Saudi Arabia, USA sign nuclear agreements",
-    "summary": "An intergovernmental agreement on the peaceful uses of nuclear energy and an accompanying bilateral safeguards agreement has been signed by Saudi Minister of Energy and Minister of Industry and Mineral Resources Prince Abdulaziz bin Salman bin Abdulaziz and US Secretary of Energy Chris Wright.",
-    "url": "https://www.world-nuclear-news.org/articles/saudi-arabia-usa-sign-nuclear-agreements",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-23T16:41:00.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "b63200197c00f6df498144a2",
-    "title": "IHI Power Services Rebrands After Acquisition by Japan’s Kyuden",
-    "summary": "A major operator of power plants in the U.S. has a new name. IHI Power Services Corp. (IPSC) will now be known as Kyuden Energy Partners Corp. after the company finalized its acquisition by Japan-headquartered Kyuden International. The post IHI Power Services Rebrands After Acquisition by Japan’s Kyuden appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/ihi-power-services-rebrands-after-acquisition-by-japans-kyuden",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-23T15:48:14.000Z",
-    "tags": [
-      "country:Japan",
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "0a6cc5981b96ca9f25c72f12",
-    "title": "Caelux Signs Partnership Deals With Leading India Solar Module Makers",
-    "summary": "A California-based solar power equipment group said it has signed two separate five-year, 5-GW commercialization partnerships with a pair of India's leading solar module manufacturers. The post Caelux Signs Partnership Deals With Leading India Solar Module Makers appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/caelux-signs-partnership-deals-with-leading-india-solar-module-makers",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-23T15:06:29.000Z",
-    "tags": [
-      "country:India"
-    ]
-  },
-  {
-    "id": "d4110426371fdf53c00435cc",
-    "title": "Your Customers Are Asking AI About You. Do You Know What It’s Saying?",
-    "summary": "Why Generative Engine Optimization Is the Next Reputation Management Secret Weapon for Energy Brands Energy has become a kitchen-table issue. Bills are climbing. Data centers are being built at a breakneck pace, and new technologies are being launched faster than ever before, often facing NIMBY concerns. As customers and stakeholders look for answers, they…",
-    "url": "https://www.powermag.com/your-customers-are-asking-ai-about-you-do-you-know-what-its-saying",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-23T14:31:18.000Z",
-    "tags": [
-      "company:x-energy",
-      "company:bwxt"
-    ]
-  },
-  {
-    "id": "bc0630de901abf550d198943",
-    "title": "Landmark module installation at Lufeng 2",
-    "summary": "The CA01 'super module' has been installed at unit 2 of the Lufeng nuclear power plant in China's Guangdong province, China General Nuclear announced.",
-    "url": "https://www.world-nuclear-news.org/articles/landmark-module-installation-at-lufeng-2",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-23T14:01:35.000Z",
-    "tags": [
-      "country:China",
-      "plant:LUFENG-1",
-      "type:PWR",
-      "plant:LUFENG-2",
-      "plant:LUFENG-5"
-    ]
-  },
-  {
-    "id": "8d98d8cf8073bdbe99624f36",
-    "title": "EDF extends life of UK's Heysham 1 and Hartlepool",
-    "summary": "EDF has announced that the Heysham 1 and Hartlepool advanced gas-cooled reactor nuclear power plants will continue generating electricity until March 2030, an extension of two years.",
-    "url": "https://www.world-nuclear-news.org/articles/edf-plans-further-operation-of-uk-heysham1-and-hartlepool",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-23T13:39:43.000Z",
-    "tags": [
-      "plant:HARTLEPOOL A-1",
-      "type:GCR",
-      "plant:HARTLEPOOL A-2",
-      "plant:HEYSHAM A-1"
-    ]
-  },
-  {
-    "id": "23b39e0efa1d294e4cd85758",
-    "title": "Nuclearelectrica's proposal to review SMR options rejected by ministry",
-    "summary": "Romania's state-owned nuclear company had asked shareholders to approve \"the initiation of steps to reassess the initial development strategy for small modular reactors by expanding the analysis to include other SMR technologies and broadening the list of potential sites (in the event of a decision to scale up)\".",
-    "url": "https://www.world-nuclear-news.org/articles/nuclearelectricas-proposal-to-review-smr-options-rejected-by-ministry",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-23T12:59:54.000Z",
-    "tags": [
-      "country:Romania",
-      "company:westinghouse",
-      "company:bwxt"
-    ]
-  },
-  {
-    "id": "0c5900d9b52cebc90a7ff5fb",
-    "title": "In pictures: Demolition of Stade reactor building progresses",
-    "summary": "The demolition of the reactor building at the decommissioned Stade nuclear power plant in Lower Saxony, Germany, has been under way since the end of March this year and is expected to be completed by the end of the year.",
-    "url": "https://www.world-nuclear-news.org/articles/in-pictures-demolition-of-stade-reactor-building-progresses",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-23T09:25:31.000Z",
-    "tags": []
-  },
-  {
-    "id": "98a5bd48c350d90c5ec0bcba",
-    "title": "NRC Advisory: NRC to Hold Virtual Public Meeting on Proposed Transportation Rule",
-    "summary": "",
-    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-024-a.pdf",
-    "source": "NRC News Releases",
-    "publishedAt": "2026-07-23T08:00:00.000Z",
-    "tags": []
-  },
-  {
-    "id": "726a473d6db9f89dcae4a4d6",
-    "title": "AI Is Usually Cast as a Grid Burden. The Genesis Mission Is Betting It’s a Grid Tool.",
-    "summary": "The explosion of artificial intelligence (AI) computing is, for most utilities, a problem to be absorbed: gigawatts of new data-center demand arriving faster than transmission can be planned or built. The U.S. Department of Energy’s (DOE’s) Genesis Mission does not dispute that framing. But buried in the national research portfolio it unveiled July 22 is…",
-    "url": "https://www.powermag.com/ai-is-usually-cast-as-a-grid-burden-the-genesis-mission-is-betting-its-a-grid-tool",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-22T21:09:01.000Z",
-    "tags": [
-      "plant:WATTS BAR-1",
-      "type:PWR",
-      "plant:WATTS BAR-2",
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "76c99c75b02ac34e21e86b48",
-    "title": "Korean-US partnership for floating SMR platform",
-    "summary": "South Korean shipbuilding company Samsung Heavy Industries announced it has signed a memorandum of understanding with USA-based engineering firm Sargent & Lundy for the development of a standardised floating small modular reactor platform.",
-    "url": "https://www.world-nuclear-news.org//articles/korean-us-partnership-for-floating-smr-platform",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-22T16:48:14.000Z",
-    "tags": [
-      "country:Korea,rep.of"
-    ]
-  },
-  {
-    "id": "757b2c0236fee65d4368de51",
-    "title": "Korean-US partnership for floating SMR platform",
-    "summary": "South Korean shipbuilding company Samsung Heavy Industries announced it has signed a memorandum of understanding with USA-based engineering firm Sargent & Lundy for the development of a standardised floating small modular reactor platform.",
-    "url": "https://www.world-nuclear-news.org/articles/korean-us-partnership-for-floating-smr-platform",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-22T16:48:14.000Z",
-    "tags": [
-      "country:Korea,rep.of"
-    ]
-  },
-  {
-    "id": "d5d2e46bd8c588fb1bb05730",
-    "title": "Wyoming uranium project ramp-up 'slower than anticipated'",
-    "summary": "Peninsula Energy has announced it is withdrawing its 2026 production guidance for the Lance Uranium Project in Wyoming but has reconfirmed its 2027 production guidance of 500,000-600,000 pounds U3O8 (192-231 tU).",
-    "url": "https://www.world-nuclear-news.org//articles/wyoming-uranium-project-ramp-up-slower-than-anticipated",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-22T14:09:02.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "4be7f892b4d28c5077827ed5",
-    "title": "Wyoming uranium project ramp-up 'slower than anticipated'",
-    "summary": "Peninsula Energy has announced it is withdrawing its 2026 production guidance for the Lance Uranium Project in Wyoming but has reconfirmed its 2027 production guidance of 500,000-600,000 pounds U3O8 (192-231 tU).",
-    "url": "https://www.world-nuclear-news.org/articles/wyoming-uranium-project-ramp-up-slower-than-anticipated",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-22T14:09:02.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "d09c93bf2d4bb4dfaa0a571e",
-    "title": "INB carrying out new uranium-focused geological studies",
-    "summary": "Indústrias Nucleares do Brasil says that a new phase of geological research in the Caetité region on uranium deposits is part of plans to reach self-sufficiency in uranium production.",
-    "url": "https://www.world-nuclear-news.org//articles/inb-carrying-out-geological-research-on-uranium-deposits",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-22T11:29:18.000Z",
-    "tags": []
-  },
-  {
-    "id": "3dabdc6e79d1b489a61a0276",
-    "title": "INB carrying out new uranium-focused geological studies",
-    "summary": "Indústrias Nucleares do Brasil says that a new phase of geological research in the Caetité region on uranium deposits is part of plans to reach self-sufficiency in uranium production.",
-    "url": "https://www.world-nuclear-news.org/articles/inb-carrying-out-geological-research-on-uranium-deposits",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-22T11:29:18.000Z",
-    "tags": []
-  },
-  {
-    "id": "680e2867da41c02480ffd3bf",
-    "title": "Molten salt reactor gets US safety design approval",
-    "summary": "The US Department of Energy's approval of the Nuclear Safety Design Agreement for Natura Resources' demonstration reactor is a key milestone towards first deployment of the advanced, liquid-fuelled nuclear reactor at Abilene Christian University in Texas.",
-    "url": "https://www.world-nuclear-news.org//articles/molten-salt-reactor-gets-us-safety-design-approval",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-22T10:43:41.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "f3d37649e51e5937966133b0",
-    "title": "Molten salt reactor gets US safety design approval",
-    "summary": "The US Department of Energy's approval of the Nuclear Safety Design Agreement for Natura Resources' demonstration reactor is a key milestone towards first deployment of the advanced, liquid-fuelled nuclear reactor at Abilene Christian University in Texas.",
-    "url": "https://www.world-nuclear-news.org/articles/molten-salt-reactor-gets-us-safety-design-approval",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-22T10:43:41.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "78cb54ef9d745efac27fec6c",
-    "title": "NRC Proposes Modernized Transportation Rules to Support Advanced Nuclear Technologies",
-    "summary": "",
-    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-074.pdf",
-    "source": "NRC News Releases",
-    "publishedAt": "2026-07-22T08:00:00.000Z",
-    "tags": [
-      "company:bwxt"
-    ]
-  },
-  {
-    "id": "d2c587ca72aab6c243efe297",
-    "title": "*Updated* NRC to Hold Virtual Public Meeting on Proposed NEPA Rule Changes",
-    "summary": "",
-    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-020-a%20CORRECTED.pdf",
-    "source": "NRC News Releases",
-    "publishedAt": "2026-07-22T08:00:00.000Z",
-    "tags": []
-  },
-  {
-    "id": "0bc5c4d0c6ac713993c61e17",
-    "title": "*Updated* NRC to Hold Virtual Public Meeting on Proposed NEPA Rule Changes",
-    "summary": "",
-    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-020-a%20CORRECTED_0.pdf",
-    "source": "NRC News Releases",
-    "publishedAt": "2026-07-22T08:00:00.000Z",
-    "tags": []
-  },
-  {
-    "id": "f9540ac76a1750d7e0de36df",
-    "title": "Jacobs to assist in planning of UK SMR projects",
-    "summary": "USA-based engineering group Jacobs has been selected by Great British Energy – Nuclear to provide planning and consenting services for the planned small modular reactor projects in the UK.",
-    "url": "https://www.world-nuclear-news.org//articles/jacobs-to-assist-in-planning-of-uk-smr-projects",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-21T14:43:03.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "9d0a71583c4ce6307a6a9799",
-    "title": "Jacobs to assist in planning of UK SMR projects",
-    "summary": "USA-based engineering group Jacobs has been selected by Great British Energy – Nuclear to provide planning and consenting services for the planned small modular reactor projects in the UK.",
-    "url": "https://www.world-nuclear-news.org/articles/jacobs-to-assist-in-planning-of-uk-smr-projects",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-21T14:43:03.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "93b9a1baa864277259e6ba2b",
-    "title": "Avantus Brings Aratina 1 Solar-Plus-Storage Online in California",
-    "summary": "Renewable energy developer Avantus said its Aratina 1 solar-plus-storage project has entered commercial operation in California. The 200-MW/500-MWh installation in Kern County has long-term power purchase agreements (PPAs) with Central Coast Community Energy (3CE) and Silicon Valley Clean Energy (SVCE), a pair of community choice aggregators. The post…",
-    "url": "https://www.powermag.com/avantus-brings-aratina-1-solar-plus-storage-online-in-california",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-21T14:40:06.000Z",
-    "tags": [
-      "plant:CENTRAL-1",
-      "type:PWR",
-      "plant:CENTRAL-2",
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "ea3371b34e41db9344cfbeb0",
-    "title": "Amentum selected for Savannah River AI project",
-    "summary": "The US Department of Energy's National Nuclear Security Administration has chosen Amentum to enter negotiations for a phased lease to develop an artificial intelligence data centre with 2 GWe of dedicated on-site energy generation at the industrial complex in South Carolina.",
-    "url": "https://www.world-nuclear-news.org//articles/amentum-selected-for-savannah-river-ai-project",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-21T14:37:38.000Z",
-    "tags": [
-      "plant:RIVER BEND-1",
-      "type:BWR",
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "4699ddae5c3bfb1975b55a63",
-    "title": "Amentum selected for Savannah River AI project",
-    "summary": "The US Department of Energy's National Nuclear Security Administration has chosen Amentum to enter negotiations for a phased lease to develop an artificial intelligence data centre with 2 GWe of dedicated on-site energy generation at the industrial complex in South Carolina.",
-    "url": "https://www.world-nuclear-news.org/articles/amentum-selected-for-savannah-river-ai-project",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-21T14:37:38.000Z",
-    "tags": [
-      "plant:RIVER BEND-1",
-      "type:BWR",
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "3ea1fe6bb435b60f504fc328",
-    "title": "Multiple MSRs proposed for French industrial park",
-    "summary": "French molten salt reactor developer Stellaria has signed a memorandum of understanding with Unitel Group and Energie Hub to develop an integrated energy hub in the Fos-sur-Mer area of southern France.",
-    "url": "https://www.world-nuclear-news.org//articles/multiple-msrs-proposed-for-french-industrial-park",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-21T14:32:12.000Z",
-    "tags": [
-      "country:France",
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "fa399da12a31e7da9a96eb78",
-    "title": "Multiple MSRs proposed for French industrial park",
-    "summary": "French molten salt reactor developer Stellaria has signed a memorandum of understanding with Unitel Group and Energie Hub to develop an integrated energy hub in the Fos-sur-Mer area of southern France.",
-    "url": "https://www.world-nuclear-news.org/articles/multiple-msrs-proposed-for-french-industrial-park",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-21T14:32:12.000Z",
-    "tags": [
-      "country:France",
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "b2d703080a7f74b66354d650",
-    "title": "Global nuclear M&A deals 'double to USD7 billion'",
-    "summary": "The value of mergers and acquisitions involving the global nuclear industry in the first half of 2026 doubled to USD7 billion compared with a year earlier, according to research by law firm White & Case LLP.",
-    "url": "https://www.world-nuclear-news.org//articles/global-nuclear-ma-deals-double-to-usd7-billion",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-21T12:13:32.000Z",
-    "tags": []
-  },
-  {
-    "id": "f20befa5a5240bd7b44fec4c",
-    "title": "Global nuclear M&A deals 'double to USD7 billion'",
-    "summary": "The value of mergers and acquisitions involving the global nuclear industry in the first half of 2026 doubled to USD7 billion compared with a year earlier, according to research by law firm White & Case LLP.",
-    "url": "https://www.world-nuclear-news.org/articles/global-nuclear-ma-deals-double-to-usd7-billion",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-21T12:13:32.000Z",
-    "tags": []
-  },
-  {
-    "id": "963f22c0a16ef5bdc79fa5c5",
-    "title": "Two more Czech sites lined up for Rolls-Royce SMRs",
-    "summary": "The Czech Ministry of Industry and Trade, ČEZ and Rolls-Royce SMR have signed a memorandum of understanding to start preparatory activities for small modular reactor projects at two more locations.",
-    "url": "https://www.world-nuclear-news.org//articles/two-more-czech-sites-lined-up-for-rolls-royce-smrs",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-21T12:03:40.000Z",
-    "tags": [
-      "country:Czech Rep.",
-      "company:rolls-royce-smr"
     ]
   }
 ]
