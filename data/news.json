@@ -1,5 +1,42 @@
 [
   {
+    "id": "58ac282ec01705797706cf0f",
+    "title": "BWXT to 'nearly quadruple' TRISO capacity at Virginia plant",
+    "summary": "BWX Technologies said it is investing in expanding its TRISO fuel manufacturing capabilities in Lynchburg, Virginia, to support growing customer demand.",
+    "url": "https://www.world-nuclear-news.org/articles/bwxt-to-quadruple-triso-capacity-at-virginia-plant",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-23T11:31:33.000Z",
+    "tags": [
+      "company:bwxt"
+    ]
+  },
+  {
+    "id": "13cd38e1d763fb92068b6273",
+    "title": "Plant uprates expected to add 1,049 MW to US grid",
+    "summary": "US nuclear power plant operators plan to add about 1,049 MW of nuclear capacity additions through planned uprates by 2034, according to reports filed with the Energy Information Administration.",
+    "url": "https://www.world-nuclear-news.org/articles/plant-uprates-expected-to-add-1049-mw-to-us-grid",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-23T10:30:39.000Z",
+    "tags": [
+      "company:ge-hitachi",
+      "company:x-energy",
+      "company:nei"
+    ]
+  },
+  {
+    "id": "22837ff701bb7cb64f196fa7",
+    "title": "Dutch state acquires majority stake in EPZ",
+    "summary": "The Dutch government has finalised its acquisition of 70% of the shares of EPZ, the operator of the Borssele nuclear power plant in the Netherlands. The shares have been transferred to NEO NL.",
+    "url": "https://www.world-nuclear-news.org/articles/dutch-state-acquires-majority-stake-in-epz",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-23T09:59:34.000Z",
+    "tags": [
+      "country:Netherlands",
+      "plant:BORSSELE",
+      "type:PWR"
+    ]
+  },
+  {
     "id": "61bea029ec92350a7249bd43",
     "title": "The Risks of Waiting to Modernize Physical Security in the Power Sector",
     "summary": "An access control reader installed at a substation 15 years ago may still function without issue. Employees and contractors can enter the facility using their credentials, and the system appears to be doing its job. However, the technology behind that reader may rely on outdated authentication methods that leave credentials vulnerable to cloning or…",
@@ -11732,56 +11769,6 @@
     "tags": [
       "company:ge-hitachi",
       "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "43391de3f01f6d5e27258dd5",
-    "title": "Viewpoint: IAEA's non-proliferation safeguards and industry's role",
-    "summary": "This year the International Atomic Energy Agency's Symposium on International Safeguards will have its own dedicated evening to showcase how the nuclear industry works with IAEA Safeguards. There will also be a training day on the application of safeguards to new nuclear reactor designs and technologies, writes Kristine Madden, IAEA Safeguards Evaluator.",
-    "url": "https://www.world-nuclear-news.org/articles/viewpoint-how-can-industry-help-iaeas-non-proliferation-safeguards",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-24T12:14:39.000Z",
-    "tags": [
-      "plant:NINE MILE POINT-1",
-      "type:BWR",
-      "plant:NINE MILE POINT-2",
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:bwxt",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "8a5bc77e946a20c8b5ee0b46",
-    "title": "Approval for VVER fuel production in Germany",
-    "summary": "The Lower Saxony Ministry for the Environment, Energy and Climate Protection, acting on behalf of the federal government, has approved an application from Framatome subsidiary Advanced Nuclear Fuels to expand its facility in Lingen for the production of fuel for VVER-1000 reactors. The approval is subject to strict conditions.",
-    "url": "https://www.world-nuclear-news.org/articles/approval-for-vver-fuel-production-in-germany",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-24T11:38:09.000Z",
-    "tags": [
-      "company:framatome",
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "71c683dd9c8d4eea5ffe6a65",
-    "title": "Russia stresses long-term nature of nuclear cooperation with China",
-    "summary": "Rosatom Director General Alexei Likhachev told reporters in Beijing that Russia and China both think \"a century ahead\" in developing nuclear energy, and said the Russian state nuclear corporation plans to \"continue localising fuel fabrication technologies\".",
-    "url": "https://www.world-nuclear-news.org/articles/russia-stresses-longterm-nature-nuclear-cooperation-with-china",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-24T10:34:08.000Z",
-    "tags": [
-      "country:China",
-      "country:Russia",
-      "plant:COOPER",
-      "type:BWR",
-      "company:rosatom",
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:bwxt",
       "company:nei"
     ]
   }
