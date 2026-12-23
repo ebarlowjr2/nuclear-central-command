@@ -1,5 +1,48 @@
 [
   {
+    "id": "003f8b8579b33c06689cbeeb",
+    "title": "Kairos Power Secures Omterra Turbine Manufacturing Capacity for Hermes 2 Nuclear Plant",
+    "summary": "The advanced nuclear developer’s reservation of a steam turbine-generator manufacturing slot comes as its first power-producing reactor takes shape in Tennessee and is bolstered by a decade of hardware development and investments in specialized manufacturing. Kairos Power has secured engineering and manufacturing capacity from Omterra, formerly Siemens…",
+    "url": "https://www.powermag.com/kairos-power-secures-omterra-turbine-manufacturing-capacity-for-hermes-2-nuclear-plant",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-23T17:17:39.000Z",
+    "tags": []
+  },
+  {
+    "id": "8288fa00b40136c527417a3a",
+    "title": "BWXT to Nearly Quadruple TRISO Nuclear Fuel Manufacturing Capacity in Lynchburg",
+    "summary": "BWX Technologies (BWXT) will nearly quadruple production capacity at its tri-structural isotopic (TRISO) nuclear fuel manufacturing facility in Lynchburg, Virginia, as the company prepares to meet growing demand from advanced reactor developers in North America and abroad. The expansion, announced on Dec. 22, will include new coating furnaces, supporting…",
+    "url": "https://www.powermag.com/bwxt-to-nearly-quadruple-triso-nuclear-fuel-manufacturing-capacity-in-lynchburg",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-23T16:52:05.000Z",
+    "tags": [
+      "plant:NORTH ANNA-1",
+      "type:PWR",
+      "plant:NORTH ANNA-2",
+      "company:bwxt"
+    ]
+  },
+  {
+    "id": "218f18cd472a5ac0b0a3b45e",
+    "title": "Viva L’Italia: Ansaldo Energia Celebrating Global Rally After German Turbine Orders",
+    "summary": "“Storia di ritorno” is Italian for “comeback story.” It’s a rallying narrative that Milan-based turbine manufacturer Ansaldo Energia can certainly celebrate in truest “evviva!” fashion. The company not only lives, but also is re-emerging from a lengthy challenge as it stacks up new orders for gas-fired turbines, electrolyzers and other generation equipment…",
+    "url": "https://www.powermag.com/viva-litalia-ansaldo-energia-celebrating-global-rally-after-german-turbine-orders",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-23T16:45:26.000Z",
+    "tags": []
+  },
+  {
+    "id": "c4a4ac6f39dd62c6b308e3f3",
+    "title": "Work on first Hualong One 2.0 demonstration unit progresses",
+    "summary": "Excavation work for the nuclear island of unit 3 at the Jinqimen nuclear power plant - the first Hualong One 2.0 demonstration project - has begun, China National Nuclear Corporation announced.",
+    "url": "https://www.world-nuclear-news.org/articles/work-on-first-hualong-one-20-demonstration-unit-progresses",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-23T11:46:02.000Z",
+    "tags": [
+      "country:China"
+    ]
+  },
+  {
     "id": "58ac282ec01705797706cf0f",
     "title": "BWXT to 'nearly quadruple' TRISO capacity at Virginia plant",
     "summary": "BWX Technologies said it is investing in expanding its TRISO fuel manufacturing capabilities in Lynchburg, Virginia, to support growing customer demand.",
@@ -13,7 +56,7 @@
   {
     "id": "13cd38e1d763fb92068b6273",
     "title": "Plant uprates expected to add 1,049 MW to US grid",
-    "summary": "US nuclear power plant operators plan to add about 1,049 MW of nuclear capacity additions through planned uprates by 2034, according to reports filed with the Energy Information Administration.",
+    "summary": "US nuclear power plant operators plan to add about 1,049 MW of nuclear capacity through planned uprates by 2034, according to reports filed with the Energy Information Administration.",
     "url": "https://www.world-nuclear-news.org/articles/plant-uprates-expected-to-add-1049-mw-to-us-grid",
     "source": "World Nuclear News",
     "publishedAt": "2026-12-23T10:30:39.000Z",
@@ -22,6 +65,37 @@
       "company:x-energy",
       "company:nei"
     ]
+  },
+  {
+    "id": "fd668f9b3562ac7f2680cbc4",
+    "title": "Nuclear energy's key moments in 2026",
+    "summary": "There were 8 grid connections and 15 construction starts for nuclear power reactors in 2026. Were they the most-read World Nuclear News stories? And what has World Nuclear Association Director General Sama Bilbao y León picked out as her key moments of 2026? Read a month-by-month summary, and listen to the full podcast episode.",
+    "url": "https://www.world-nuclear-news.org/articles/nuclear-energys-key-moments-in-2026",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-23T10:05:56.000Z",
+    "tags": [
+      "company:ge-hitachi",
+      "company:x-energy",
+      "company:nei"
+    ]
+  },
+  {
+    "id": "6b50ad356e70fc982c9e05ff",
+    "title": "NRC Delivers Historic Licensing Results and Modernizes Nuclear Safety Regulations in 2026",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-086.pdf",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-23T10:00:00.000Z",
+    "tags": []
+  },
+  {
+    "id": "c210126f5725353ced5ca02c",
+    "title": "NRC Delivers Historic Licensing Results and Modernizes Nuclear Safety Regulations in 2026",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-086.pdf",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-23T10:00:00.000Z",
+    "tags": []
   },
   {
     "id": "22837ff701bb7cb64f196fa7",
@@ -35,6 +109,15 @@
       "plant:BORSSELE",
       "type:PWR"
     ]
+  },
+  {
+    "id": "f038865d751461ca87a00edf",
+    "title": "Kairos 'reserves' Omterra turbine production capacity",
+    "summary": "Kairos Power has signed a slot reservation agreement with Omterra that reserves engineering and manufacturing capacity for Kairos Power's Hermes 2 Demonstration Plant in Oak Ridge, Tennessee, USA.",
+    "url": "https://www.world-nuclear-news.org/articles/kairos-reserves-omterra-turbine-production-capacity",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-23T08:02:22.000Z",
+    "tags": []
   },
   {
     "id": "61bea029ec92350a7249bd43",
@@ -1424,6 +1507,15 @@
       "type:PWR",
       "company:x-energy"
     ]
+  },
+  {
+    "id": "7c5f5165c6d3f7c2b3b7d21f",
+    "title": "Power Plant Services: Strategies for Reliability, Efficiency, and Flexibility",
+    "summary": "The post Power Plant Services: Strategies for Reliability, Efficiency, and Flexibility appeared first on POWER Magazine.",
+    "url": "https://www.powermag.com/power-plant-services-strategies-for-reliability-efficiency-and-flexibility",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-21T16:04:08.000Z",
+    "tags": []
   },
   {
     "id": "cf9ba5974a94a7c4cfee618d",
@@ -11665,111 +11757,5 @@
     "source": "NRC News Releases",
     "publishedAt": "2026-07-28T08:00:00.000Z",
     "tags": []
-  },
-  {
-    "id": "08e4a191f8f06464eba8acc4",
-    "title": "NRC Advisory: NRC to Hold Virtual Public Meeting on Proposed Rule To Modernize Radiation Protection Framework",
-    "summary": "",
-    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-023-a.pdf",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-07-28T08:00:00.000Z",
-    "tags": []
-  },
-  {
-    "id": "1138dd047251e4c2074578b0",
-    "title": "Energy Vault Breaks Ground on AI Campus in Texas for Crusoe Spark Modular Data Centers",
-    "summary": "Energy Vault, a global energy infrastructure company that supports power grid reliability and next-generation artificial intelligence (AI) and high-performance computing infrastructure, on July 27 announced that construction has commenced at its powered AI infrastructure campus in Snyder, Texas, for Crusoe Cloud. The post Energy Vault Breaks Ground on AI…",
-    "url": "https://www.powermag.com/energy-vault-breaks-ground-on-ai-campus-in-texas-for-crusoe-spark-modular-data-centers",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-27T19:23:17.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "10f99866897122740246ac1c",
-    "title": "Strategic Value Partners Takes Stake in 1.2-GW Ohio Gas-Fired Power Plant",
-    "summary": "Global investment firm Strategic Value Partners (SVP) said its SVP Funds group is acquiring a minority equity interest in the 1,182-MW South Field Energy natural gas-fired power plant in Columbiana County, Ohio. The post Strategic Value Partners Takes Stake in 1.2-GW Ohio Gas-Fired Power Plant appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/strategic-value-partners-takes-stake-in-1-2-gw-ohio-gas-fired-power-plant",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-27T19:07:22.000Z",
-    "tags": [
-      "plant:COLUMBIA",
-      "type:BWR",
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "3502655457472de486404bb7",
-    "title": "TRISO approval, HALEU pact advance US nuclear fuel",
-    "summary": "The US Nuclear Regulatory Commission has approved Framatome's request to allow its nuclear fuel facility in Richland, Washington, to manufacture TRISO fuel, while Lightbridge and QNI have signed a memorandum of understanding to establish a framework for collaboration on the long-term supply of HALEU fuel.",
-    "url": "https://www.world-nuclear-news.org/articles/triso-approval-haleu-pact-advance-us-nuclear-fuel",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-27T16:39:19.000Z",
-    "tags": [
-      "company:framatome"
-    ]
-  },
-  {
-    "id": "81ceafb02630ace56f97fef9",
-    "title": "Prometheus project selected for federal support",
-    "summary": "The Idaho National Laboratory-led Prometheus project to leverage artificial intelligence to accelerate nuclear energy deployment has been selected for a USD60 million federal investment over three years - the largest single investment among the nearly 300 projects selected to receive funding under the Genesis Mission initiative.",
-    "url": "https://www.world-nuclear-news.org/articles/prometheus-project-selected-for-federal-support",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-27T15:18:25.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "8dac08b012ac3f0768e67b62",
-    "title": "UK start-up Nuclear Turbines unveils novel reactor concept",
-    "summary": "The spin-off from BAE Systems has raised GBP15 million (USD19.9 million) funding and emerged from stealth with a nuclear reactor design combined with high-temperature turbine technology, which it says will lead to lower energy costs.",
-    "url": "https://www.world-nuclear-news.org/articles/uk-start-up-nuclear-turbines-unveils-novel-reactor-concept",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-27T12:19:32.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "fb3de381ebd0803a5146afd5",
-    "title": "First port signs up to US initiative on maritime SMRs",
-    "summary": "The Port of Long Beach in California has become the first port in the USA to sign a memorandum of cooperation with the Department of Transportation's Maritime Administration to advance work on development of small modular reactor technology to power commercial vessels, ports and other maritime assets.",
-    "url": "https://www.world-nuclear-news.org/articles/first-port-signs-up-to-us-initiative-on-maritime-smrs",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-27T11:26:12.000Z",
-    "tags": [
-      "plant:COOPER",
-      "type:BWR"
-    ]
-  },
-  {
-    "id": "2101d0d00c6e3fc924db1fe2",
-    "title": "Strategy Amid Uncertainty: Why Decisioning Maturity Is the Critical Differentiator in Today’s Power Markets",
-    "summary": "The pace of change in energy markets has never been faster. Price signals that once evolved over days now shift within settlement windows. Geopolitical shocks that once took weeks to propagate through commodity markets now ripple across interconnected European power grids and global liquefied natural gas (LNG) supply chains in hours. And amid this…",
-    "url": "https://www.powermag.com/strategy-amid-uncertainty-why-decisioning-maturity-is-the-critical-differentiator-in-todays-power-markets",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-24T21:33:08.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "462b02d9f0afe5f688d4ae05",
-    "title": "Oklo cleared to start up test reactor",
-    "summary": "The US Department of Energy has granted authorisation to nuclear technology company Oklo to start up its Groves Isotope Test Reactor, located near Lockhart in Caldwell County, Texas.",
-    "url": "https://www.world-nuclear-news.org/articles/oklo-cleared-to-start-up-test-reactor",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-24T12:57:47.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
   }
 ]
