@@ -1,5 +1,41 @@
 [
   {
+    "id": "835b2be06bf5bef34719a51c",
+    "title": "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System",
+    "summary": "The U.S. Department of Energy (DOE) on Dec. 23 proposed a regulatory framework to identify, review, conditionally authorize, or prohibit certain transactions involving foreign-produced electric equipment used in the nation’s bulk-power system. The proposal covers a broad range of equipment, from substation transformers, generation equipment, and protective…",
+    "url": "https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-24T16:02:09.000Z",
+    "tags": [
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "38420cf8a7419b75f806c13b",
+    "title": "The POWER Interview: Hadron Energy CEO Discusses Nuclear Power Innovation",
+    "summary": "Hadron Energy, an advanced nuclear energy technology company, recently announced that South Carolina officials support the group’s plan to establish headquarters operations in North Charleston. The company said the endorsement by state officials is part of its growth strategy as it moves its Halo micro-reactor system from reactor design toward an…",
+    "url": "https://www.powermag.com/the-power-interview-hadron-energy-ceo-discusses-nuclear-power-innovation",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-24T15:27:59.000Z",
+    "tags": [
+      "plant:NORTH ANNA-1",
+      "type:PWR",
+      "plant:NORTH ANNA-2",
+      "company:ge-hitachi",
+      "company:x-energy",
+      "company:nei"
+    ]
+  },
+  {
+    "id": "1255b0cef5f5ddb22ac3190d",
+    "title": "PJM Capacity Shortfall Surges to 16.3 GW in Third Consecutive Auction to Miss Reliability Target",
+    "summary": "PJM Interconnection secured 16.3 GW less capacity than it estimated would be necessary to reliably serve electricity demand in the 2029/2030 delivery year—more than doubling the shortfall the nation’s largest grid operator recorded in its previous capacity auction in July. The results, released on Dec. 22, reinforce the need to accelerate the addition of…",
+    "url": "https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-23T23:49:11.000Z",
+    "tags": []
+  },
+  {
     "id": "003f8b8579b33c06689cbeeb",
     "title": "Kairos Power Secures Omterra Turbine Manufacturing Capacity for Hermes 2 Nuclear Plant",
     "summary": "The advanced nuclear developer’s reservation of a steam turbine-generator manufacturing slot comes as its first power-producing reactor takes shape in Tennessee and is bolstered by a decade of hardware development and investments in specialized manufacturing. Kairos Power has secured engineering and manufacturing capacity from Omterra, formerly Siemens…",
@@ -32,6 +68,19 @@
     "tags": []
   },
   {
+    "id": "fd668f9b3562ac7f2680cbc4",
+    "title": "Nuclear energy's key moments in 2026",
+    "summary": "There were 8 grid connections and 15 construction starts for nuclear power reactors in 2026. Were they the most-read World Nuclear News stories? And what has World Nuclear Association Director General Sama Bilbao y León picked out as her key moments of 2026? Read a month-by-month summary, and listen to the full podcast episode.",
+    "url": "https://www.world-nuclear-news.org/articles/nuclear-energys-key-moments-in-2026",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-23T16:05:56.000Z",
+    "tags": [
+      "company:ge-hitachi",
+      "company:x-energy",
+      "company:nei"
+    ]
+  },
+  {
     "id": "c4a4ac6f39dd62c6b308e3f3",
     "title": "Work on first Hualong One 2.0 demonstration unit progresses",
     "summary": "Excavation work for the nuclear island of unit 3 at the Jinqimen nuclear power plant - the first Hualong One 2.0 demonstration project - has begun, China National Nuclear Corporation announced.",
@@ -60,19 +109,6 @@
     "url": "https://www.world-nuclear-news.org/articles/plant-uprates-expected-to-add-1049-mw-to-us-grid",
     "source": "World Nuclear News",
     "publishedAt": "2026-12-23T10:30:39.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "fd668f9b3562ac7f2680cbc4",
-    "title": "Nuclear energy's key moments in 2026",
-    "summary": "There were 8 grid connections and 15 construction starts for nuclear power reactors in 2026. Were they the most-read World Nuclear News stories? And what has World Nuclear Association Director General Sama Bilbao y León picked out as her key moments of 2026? Read a month-by-month summary, and listen to the full podcast episode.",
-    "url": "https://www.world-nuclear-news.org/articles/nuclear-energys-key-moments-in-2026",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-12-23T10:05:56.000Z",
     "tags": [
       "company:ge-hitachi",
       "company:x-energy",
@@ -11720,42 +11756,6 @@
     "url": "https://www.world-nuclear-news.org/articles/radiant-and-nasa-awarded-us-haleu-allocations",
     "source": "World Nuclear News",
     "publishedAt": "2026-07-28T11:36:04.000Z",
-    "tags": []
-  },
-  {
-    "id": "bcfb90d8b5861040acb3bb46",
-    "title": "Peer review of floating nuclear plant 'ranks it on par with Russia's top units'",
-    "summary": "Rosatom has said that a two-week World Association of Nuclear Operators peer review mission to the Akademik Lomonosov floating power unit assessed it for compliance with global best practices.",
-    "url": "https://www.world-nuclear-news.org/articles/peer-review-of-floating-nuclear-plant-ranks-it-on-par-with-russias-top-units",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-28T11:26:16.000Z",
-    "tags": [
-      "country:Russia",
-      "plant:AKADEMIK LOMONOSOV-1",
-      "type:PWR",
-      "plant:AKADEMIK LOMONOSOV-2",
-      "company:rosatom"
-    ]
-  },
-  {
-    "id": "2c548d3c2e75440721ab19d9",
-    "title": "Argentina's Nucleoeléctrica signs MoU relating to life extension project in Romania",
-    "summary": "Nucleoeléctrica Argentina SA says the memorandum of understanding signed with Romania's nuclear power plant operator Nuclearelectrica is part of \"transforming the capabilities accumulated over decades of operating and executing complex projects into a service platform for the global market\".",
-    "url": "https://www.world-nuclear-news.org/articles/argentinas-nucleoelectrica-signs-mou-relating-to-life-extension-project-in-romania",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-28T10:14:01.000Z",
-    "tags": [
-      "country:Argentina",
-      "country:Romania"
-    ]
-  },
-  {
-    "id": "5b452d366551cff9d1a6454c",
-    "title": "NRC Advisory: NRC to Hold Virtual Public Meeting on Proposed Rule To Modernize Radiation Protection Framework",
-    "summary": "",
-    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-023-a.pdf",
-    "source": "NRC News Releases",
-    "publishedAt": "2026-07-28T08:00:00.000Z",
     "tags": []
   }
 ]
