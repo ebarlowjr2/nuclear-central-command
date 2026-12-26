@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "ranAt": "2026-12-26T05:06:10.382Z",
+  "ranAt": "2026-12-26T12:39:23.683Z",
   "total": 1000,
-  "inserted": 10,
-  "updated": 51,
+  "inserted": 290,
+  "updated": 105,
   "sources": [
     {
       "source": "World Nuclear News",
@@ -55,18 +55,18 @@
     {
       "source": "NRC News Releases",
       "ok": true,
-      "fetched": 0,
-      "kept": 0,
-      "skippedOld": 0,
+      "fetched": 168,
+      "kept": 167,
+      "skippedOld": 1,
       "skippedNoUrl": 0,
       "skippedNoTitle": 0
     },
     {
       "source": "NRC Power Reactor Status",
       "ok": true,
-      "fetched": 0,
-      "kept": 0,
-      "skippedOld": 0,
+      "fetched": 168,
+      "kept": 167,
+      "skippedOld": 1,
       "skippedNoUrl": 0,
       "skippedNoTitle": 0
     },
