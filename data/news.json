@@ -1,5 +1,35 @@
 [
   {
+    "id": "ad10b9c0dea6cbfda68dca62",
+    "title": "AI Has an Electricity Problem and AI Can Help Solve It",
+    "summary": "Artificial intelligence (AI) may be the defining technology of this decade, but its growth depends on something far more fundamental: electricity. As AI computing capacity expands, the question is whether our The post AI Has an Electricity Problem and AI Can Help Solve It appeared first on POWER Magazine.",
+    "url": "https://www.powermag.com/ai-has-an-electricity-problem-and-ai-can-help-solve-it",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-28T14:11:04.000Z",
+    "tags": []
+  },
+  {
+    "id": "b3f19b96b384f92588bc3a25",
+    "title": "Why U.S. Power Forecasting Requires a New Approach to PPA Data",
+    "summary": "The U.S. power sector has a forecasting problem. Contracting that shows high prices for offtake is not evenly distributed or generally available, even as it supports some of the most robust buildout and The post Why U.S. Power Forecasting Requires a New Approach to PPA Data appeared first on POWER Magazine.",
+    "url": "https://www.powermag.com/why-u-s-power-forecasting-requires-a-new-approach-to-ppa-data",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-28T14:10:22.000Z",
+    "tags": []
+  },
+  {
+    "id": "5ad81736067a942568c69409",
+    "title": "POWER Digest [January 2027]",
+    "summary": "Econergy Acquires BESS Projects in UK; Subsidiary Bids for France Onshore Wind. Econergy Ltd., a leading European renewable energy independent power producer, in late October announced it has acquired a The post POWER Digest [January 2027] appeared first on POWER Magazine.",
+    "url": "https://www.powermag.com/power-digest-january-2027",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-28T14:09:38.000Z",
+    "tags": [
+      "country:France",
+      "company:x-energy"
+    ]
+  },
+  {
     "id": "95e32aa57a4aceef2cfc4e45",
     "title": "Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers",
     "summary": "If keeping up with the speed-to-power dynamic left us all a little breathless here in 2026, take a deep one and get ready: 2027 might prove even faster. A sort of multi-sector economic and power generation collision course is underway. Historically rising electricity demand from artificial intelligence, cloud computing and industrial electrification are…",
@@ -11726,36 +11756,6 @@
       "company:x-energy",
       "company:nei",
       "company:ans"
-    ]
-  },
-  {
-    "id": "c948501da7db9d80797848b7",
-    "title": "EDF teams up with Technip Energies for EPR2 delivery",
-    "summary": "French engineering and technology company Technip Energies announced it has signed a strategic framework agreement with EDF to support execution, construction management, and delivery of EDF's EPR2 reactor construction programme.",
-    "url": "https://www.world-nuclear-news.org/articles/edf-teams-up-with-technip-energies-for-epr2-delivery",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-28T14:23:30.000Z",
-    "tags": []
-  },
-  {
-    "id": "63034405d70cc813ff6b40c1",
-    "title": "Initiative launched to bolster Italian nuclear supply chain",
-    "summary": "Italian power technology firm Ansaldo Energia and certification and engineering company RINA have agreed to support the development of the country's nuclear supply chain and enable companies to seize opportunities in the rapidly growing global nuclear market by guiding them through a structured certification pathway.",
-    "url": "https://www.world-nuclear-news.org/articles/initiative-launched-to-bolster-italian-nuclear-supply-chain",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-28T13:37:37.000Z",
-    "tags": []
-  },
-  {
-    "id": "2f672296820286997cfe5a70",
-    "title": "Viridi BESS Installed at Oak Ridge Lab as Part of Grid Technology Research",
-    "summary": "Battery storage developer Viridi has announced a strategic partnership with the Dept. of Energy's Oak Ridge National Laboratory (ORNL) in Tennessee to support research into next-generation utility grid technologies that advance grid resilience and reliability. The post Viridi BESS Installed at Oak Ridge Lab as Part of Grid Technology Research appeared first…",
-    "url": "https://www.powermag.com/viridi-bess-installed-at-oak-ridge-lab-as-part-of-grid-technology-research",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-28T13:03:15.000Z",
-    "tags": [
-      "company:x-energy",
-      "company:bwxt"
     ]
   }
 ]
