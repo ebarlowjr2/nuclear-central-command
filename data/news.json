@@ -1,5 +1,14 @@
 [
   {
+    "id": "95e32aa57a4aceef2cfc4e45",
+    "title": "Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers",
+    "summary": "If keeping up with the speed-to-power dynamic left us all a little breathless here in 2026, take a deep one and get ready: 2027 might prove even faster. A sort of multi-sector economic and power generation collision course is underway. Historically rising electricity demand from artificial intelligence, cloud computing and industrial electrification are…",
+    "url": "https://www.powermag.com/navigating-speed-to-power-in-2027-cross-currents-challenge-grids-utilities-and-large-load-customers",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-27T22:32:08.000Z",
+    "tags": []
+  },
+  {
     "id": "835b2be06bf5bef34719a51c",
     "title": "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System",
     "summary": "The U.S. Department of Energy (DOE) on Dec. 23 proposed a regulatory framework to identify, review, conditionally authorize, or prohibit certain transactions involving foreign-produced electric equipment used in the nation’s bulk-power system. The proposal covers a broad range of equipment, from substation transformers, generation equipment, and protective…",
@@ -11748,14 +11757,5 @@
       "company:x-energy",
       "company:bwxt"
     ]
-  },
-  {
-    "id": "3b99cb6da219993ecfcce107",
-    "title": "Radiant and NASA awarded US HALEU allocations",
-    "summary": "The third round of allocations under the HALEU Availability Program will support NASA's plans for a nuclear-powered mission to Mars and Radiant Industries' deployment of a microreactor for the US Air Force.",
-    "url": "https://www.world-nuclear-news.org/articles/radiant-and-nasa-awarded-us-haleu-allocations",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-28T11:36:04.000Z",
-    "tags": []
   }
 ]
