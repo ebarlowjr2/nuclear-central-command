@@ -1,5 +1,48 @@
 [
   {
+    "id": "a5561e45aad0286cce2d4689",
+    "title": "DOE’s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say",
+    "summary": "Legal and energy finance experts examine how the DOE’s proposed bulk-power system security rules could affect equipment procurement, project financing, and supplier due diligence in an industry already contending with an expanding array of federal trade and supply-chain restrictions. The U.S. Department of Energy’s (DOE’s) proposed restrictions on…",
+    "url": "https://www.powermag.com/doe-proposed-bulk-power-system-security-rules-procurement-risks",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-29T22:31:39.000Z",
+    "tags": [
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "9da4e80c78b7184b2f5fabe3",
+    "title": "Construction of innovative Chinese nuclear project fully under way",
+    "summary": "With the pouring of the first concrete for the nuclear island of the second Hualong One reactor at the site, all three reactors that form the initial phase of the Jiangsu Xuwei Nuclear Heating and Power Plant are now under construction.",
+    "url": "https://www.world-nuclear-news.org/articles/construction-of-innovative-chinese-nuclear-project-fully-under-way",
+    "source": "World Nuclear News",
+    "publishedAt": "2026-12-29T17:56:45.000Z",
+    "tags": []
+  },
+  {
+    "id": "dd847693e683b689cc827e5e",
+    "title": "Global Battery Leader CATL Wants to Speed Sodium-Ion Adoption in Europe",
+    "summary": "Like most of the world, battery storage capacity in Europe is dominated by lithium-ion chemistries, which are energy dense but more vulnerable to thermal runaway fires and lack in cold-weather capabilities. The world’s biggest EV battery and utility-scale energy storage company is looking to break that hold through sodium-ion alternatives. CATL announced on…",
+    "url": "https://www.powermag.com/global-battery-leader-catl-wants-to-speed-sodium-ion-adoption-in-europe",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-29T17:48:00.000Z",
+    "tags": [
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "03b285a7b0bda0a1326c5d59",
+    "title": "Power for Christmas: U.S. Electric Cooperatives Electrify a Guatemalan Mountain Village",
+    "summary": "In a heartwarming display of Christmas cheer, an international volunteer effort comprising Arkansas electric cooperative lineworkers, a distribution transformer manufacturer, and local residents has extended electricity service to a remote farming community in Guatemala’s mountainous highlands. At an elevation of roughly 5,000 feet in the mountains of…",
+    "url": "https://www.powermag.com/guatemala-rural-electrification-operation-razorback",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-29T15:23:22.000Z",
+    "tags": [
+      "plant:COOPER",
+      "type:BWR"
+    ]
+  },
+  {
     "id": "6dd7e7c4f387e2754498ec49",
     "title": "58570 - Florida Bureau of Radiation Control",
     "summary": "",
@@ -1482,6 +1525,15 @@
     "summary": "",
     "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-086.pdf",
     "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-23T10:00:00.000Z",
+    "tags": []
+  },
+  {
+    "id": "551bb6852093f48c883dd0d6",
+    "title": "NRC Delivers Historic Licensing Results and Modernizes Nuclear Safety Regulations in 2026",
+    "summary": "",
+    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-086_1.pdf",
+    "source": "NRC News Releases",
     "publishedAt": "2026-12-23T10:00:00.000Z",
     "tags": []
   },
@@ -11762,64 +11814,6 @@
     "publishedAt": "2026-08-18T14:56:11.000Z",
     "tags": [
       "company:x-energy"
-    ]
-  },
-  {
-    "id": "161e88f866744f83a347c382",
-    "title": "FANCO advances engagement with regulator on HALEU plant",
-    "summary": "The company says the US regulator has docketed its regulatory engagement plan for a facility to manufacture ceramic fuel for its EAGL-1 small modular reactor, and plans to submit a construction and operation licence application in 2027.",
-    "url": "https://www.world-nuclear-news.org/articles/fanco-advances-engagement-with-regulator-on-haleu-plant",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-18T14:35:21.000Z",
-    "tags": []
-  },
-  {
-    "id": "551d3b99c57cd4da29fdf8b7",
-    "title": "Mesa Power Solutions Expands With $70 Million Wyoming Manufacturing Campus",
-    "summary": "Mesa Power Solutions has opened a new $70 million manufacturing and administrative campus in Evansville, Wyoming, consolidating 300 employees and expanding the company’s capacity to produce natural gas power generation equipment for utilities, data centers, and other commercial and industrial customers. The 220,000-square-foot facility at One Mesa Way…",
-    "url": "https://www.powermag.com/mesa-power-solutions-expands-with-70-million-wyoming-manufacturing-campus",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-17T22:33:24.000Z",
-    "tags": []
-  },
-  {
-    "id": "c1d20ed3578d86d1f6acea43",
-    "title": "Energy Dominance Requires Commitments That Last",
-    "summary": "The Trump administration’s decision to unwind offshore wind leases through negotiated buybacks has predictably reignited the debate over renewable energy. Many welcome the move as a correction to policies that heavily favored offshore wind during the previous administration. That debate is perfectly legitimate. However, the recent agreements involving…",
-    "url": "https://www.powermag.com/energy-dominance-requires-commitments-that-last",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-17T20:45:59.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "0b83a3cf2f9c0dabafcc0a5b",
-    "title": "Hot tests completed at third Haiyang unit",
-    "summary": "Tests that simulate the temperatures and pressures which the reactor systems will be subjected to during normal operation have been completed at unit 3 of the Haiyang nuclear power plant in China's Shandong province, State Power Investment Corporation has announced.",
-    "url": "https://www.world-nuclear-news.org/articles/hot-tests-completed-at-third-haiyang-unit",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-17T16:16:06.000Z",
-    "tags": [
-      "country:China",
-      "plant:HAIYANG-1",
-      "type:PWR",
-      "plant:HAIYANG-2",
-      "plant:HAIYANG-3"
-    ]
-  },
-  {
-    "id": "4c5c0a9a63d25dea069e7cfe",
-    "title": "India begins public consultation on SHANTI Bill rules",
-    "summary": "India's Department of Atomic Energy has launched a public consultation on its draft rules and regulations under the 2025 legislation to modernise the country's nuclear legal framework and, amongst other things, enable limited private participation in India's nuclear sector.",
-    "url": "https://www.world-nuclear-news.org/articles/india-begins-public-consultation-on-shanti-bill-rules",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-17T15:22:37.000Z",
-    "tags": [
-      "country:India",
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
     ]
   }
 ]
