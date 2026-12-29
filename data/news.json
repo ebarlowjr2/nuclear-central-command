@@ -1,5 +1,51 @@
 [
   {
+    "id": "6dd7e7c4f387e2754498ec49",
+    "title": "58570 - Florida Bureau of Radiation Control",
+    "summary": "",
+    "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/en",
+    "source": "NRC Power Reactor Status",
+    "publishedAt": "2026-12-29T01:35:19.958Z",
+    "tags": []
+  },
+  {
+    "id": "ae4c2953079c31a0c63766b8",
+    "title": "58570 - Florida Bureau of Radiation Control",
+    "summary": "",
+    "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/en",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T01:35:19.815Z",
+    "tags": []
+  },
+  {
+    "id": "bd39acfe884b34ccba57506a",
+    "title": "AlphaGen Executive Questions Return to Regulated Generation as PJM Seeks New Capacity",
+    "summary": "AlphaGen Executive Vice President Michael Bruneau discusses the company’s plans to expand generating capacity, the implications of a return to regulated generation ownership, and how competitive electricity markets could accommodate large-load growth. Alpha Generation (AlphaGen) is pursuing a substantial expansion of generating capacity at its existing…",
+    "url": "https://www.powermag.com/alphagen-executive-questions-return-to-regulated-generation-as-pjm-seeks-new-capacity",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-28T20:56:31.000Z",
+    "tags": [
+      "company:westinghouse"
+    ]
+  },
+  {
+    "id": "7f6f9117e5a191a9d04f315a",
+    "title": "Russian Group Begins Bringing Türkiye’s First Nuclear Power Plant Online",
+    "summary": "The chief executive for Russia’s state-owned nuclear power company said the group has begun the physical startup of the first reactor of the Akkuyu power station in Türkiye. Alexei Likhachev, who leads Rosatom, at a Dec. 28 news conference said the Akkuyu plant is expected to supply its first power in late March or early […] The post Russian Group Begins…",
+    "url": "https://www.powermag.com/russian-group-begins-bringing-turkiyes-first-nuclear-power-plant-online",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-28T17:17:57.000Z",
+    "tags": [
+      "country:Russia",
+      "country:Türkiye",
+      "plant:AKKUYU-1",
+      "type:PWR",
+      "plant:AKKUYU-2",
+      "plant:AKKUYU-3",
+      "company:rosatom"
+    ]
+  },
+  {
     "id": "ad10b9c0dea6cbfda68dca62",
     "title": "AI Has an Electricity Problem and AI Can Help Solve It",
     "summary": "Artificial intelligence (AI) may be the defining technology of this decade, but its growth depends on something far more fundamental: electricity. As AI computing capacity expands, the question is whether our The post AI Has an Electricity Problem and AI Can Help Solve It appeared first on POWER Magazine.",
@@ -11700,62 +11746,5 @@
     "source": "World Nuclear News",
     "publishedAt": "2026-07-29T13:07:33.000Z",
     "tags": []
-  },
-  {
-    "id": "8e35c7944c8c7b24b8a820b4",
-    "title": "McDermott to support potential Dutch Rolls-Royce SMR projects",
-    "summary": "Dutch nuclear development company ULC-Energy has signed a cooperation agreement with USA-based engineering and construction firm McDermott to support development of Rolls-Royce SMR projects in the Netherlands.",
-    "url": "https://www.world-nuclear-news.org/articles/mcdermott-to-support-dutch-deployment-of-rolls-royce-smr",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-29T12:27:05.000Z",
-    "tags": [
-      "country:Netherlands",
-      "plant:COOPER",
-      "type:BWR",
-      "company:ge-hitachi",
-      "company:rolls-royce-smr",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "4ec3d9dc6c6110970051cef4",
-    "title": "Five potential states selected to host US nuclear innovation campuses",
-    "summary": "Following \"record levels of interest\", the US Department of Energy has announced the selection of Utah, Tennessee, Oklahoma, Louisiana, and Idaho as potential host states for Nuclear Lifecycle Innovation Campuses.",
-    "url": "https://www.world-nuclear-news.org/articles/five-potential-states-selected-to-host-us-nuclear-innovation-campuses",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-29T11:15:35.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "a604632d97517d7a3a61351a",
-    "title": "Five States Emerge as Finalists for DOE’s Nuclear Lifecycle Innovation Campuses",
-    "summary": "The Department of Energy (DOE) has selected Utah, Tennessee, Oklahoma, Louisiana, and Idaho as initial contenders to host Nuclear Lifecycle Innovation Campuses—voluntary federal–state partnerships designed to co-locate fuel fabrication, enrichment, spent fuel reprocessing, and waste disposition within integrated, full‑cycle nuclear ecosystems. U.S.…",
-    "url": "https://www.powermag.com/five-states-emerge-as-finalists-for-does-nuclear-lifecycle-innovation-campuses",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-28T22:54:10.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "ad9369b67c2c9ce28e80ecf8",
-    "title": "Microsoft’s $60 Million Genesis Mission Commitment Puts Nuclear AI at the Center",
-    "summary": "Last week, Microsoft announced a $60 million, multiyear commitment to the Department of Energy’s (DOE’s) Genesis Mission, the national initiative to embed artificial intelligence (AI) across the country’s 17 national laboratories. The company’s stated goal, echoing DOE’s own framing, is to help “double the productivity and impact of American research and…",
-    "url": "https://www.powermag.com/microsofts-60-million-genesis-mission-commitment-puts-nuclear-ai-at-the-center",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-28T20:14:42.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei",
-      "company:ans"
-    ]
   }
 ]
