@@ -5,7 +5,1274 @@
     "summary": "",
     "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/en",
     "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-12-29T01:35:19.958Z",
+    "publishedAt": "2026-12-29T14:43:55.693Z",
+    "tags": []
+  },
+  {
+    "id": "00705a428380cd6252ad5bce",
+    "title": "Watts Bar 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/wb1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.675Z",
+    "tags": [
+      "plant:WATTS BAR-1",
+      "type:PWR",
+      "plant:WATTS BAR-2"
+    ]
+  },
+  {
+    "id": "444a2598b7e488332ad034e9",
+    "title": "Watts Bar 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/wb2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.675Z",
+    "tags": [
+      "plant:WATTS BAR-1",
+      "type:PWR",
+      "plant:WATTS BAR-2"
+    ]
+  },
+  {
+    "id": "aa89c3c18e31a77e1408cc1a",
+    "title": "Wolf Creek 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/wc.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.675Z",
+    "tags": [
+      "plant:HOPE CREEK-1",
+      "type:BWR",
+      "plant:WOLF CREEK",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "09f345278cba89e91e9aedde",
+    "title": "Vogtle 3 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/new-reactors/large-lwr/col-holder/vog3.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.674Z",
+    "tags": [
+      "plant:VOGTLE-1",
+      "type:PWR",
+      "plant:VOGTLE-2",
+      "plant:VOGTLE-3"
+    ]
+  },
+  {
+    "id": "3aac786445c5a56e9103a222",
+    "title": "Vogtle 4 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/new-reactors/large-lwr/col-holder/vog4.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.674Z",
+    "tags": [
+      "plant:VOGTLE-1",
+      "type:PWR",
+      "plant:VOGTLE-2",
+      "plant:VOGTLE-3"
+    ]
+  },
+  {
+    "id": "fe3b866047f68956983e9c17",
+    "title": "Waterford 3 - 18% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/wat3.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.674Z",
+    "tags": [
+      "plant:WATERFORD-3",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "daf5c8511a909121d21e19fb",
+    "title": "Turkey Point 4 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/tp4.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.673Z",
+    "tags": [
+      "plant:NINE MILE POINT-1",
+      "type:BWR",
+      "plant:NINE MILE POINT-2",
+      "plant:TURKEY POINT-3",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "b41eed8ac47f17a2a4a3920e",
+    "title": "Vogtle 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/vog1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.673Z",
+    "tags": [
+      "plant:VOGTLE-1",
+      "type:PWR",
+      "plant:VOGTLE-2",
+      "plant:VOGTLE-3"
+    ]
+  },
+  {
+    "id": "f32555f5f2ea40a0b3da85e0",
+    "title": "Vogtle 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/vog2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.673Z",
+    "tags": [
+      "plant:VOGTLE-1",
+      "type:PWR",
+      "plant:VOGTLE-2",
+      "plant:VOGTLE-3"
+    ]
+  },
+  {
+    "id": "27ae36d7c673192db755dbdd",
+    "title": "Susquehanna 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/susq2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.672Z",
+    "tags": [
+      "plant:SUSQUEHANNA-1",
+      "type:BWR",
+      "plant:SUSQUEHANNA-2"
+    ]
+  },
+  {
+    "id": "ed4c18762a46976af69b1e19",
+    "title": "Three Mile Island 1 - 0% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/tmi1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.672Z",
+    "tags": []
+  },
+  {
+    "id": "672ecdbd8440bd54db0c034a",
+    "title": "Turkey Point 3 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/tp3.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.672Z",
+    "tags": [
+      "plant:NINE MILE POINT-1",
+      "type:BWR",
+      "plant:NINE MILE POINT-2",
+      "plant:TURKEY POINT-3",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "6a393f5470b18201c5c61c3a",
+    "title": "Surry 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/sur1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.671Z",
+    "tags": [
+      "plant:SURRY-1",
+      "type:PWR",
+      "plant:SURRY-2"
+    ]
+  },
+  {
+    "id": "80b4c368eef5cbc696877364",
+    "title": "Surry 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/sur2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.671Z",
+    "tags": [
+      "plant:SURRY-1",
+      "type:PWR",
+      "plant:SURRY-2"
+    ]
+  },
+  {
+    "id": "270dbda486b8773a397fa990",
+    "title": "Susquehanna 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/susq1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.671Z",
+    "tags": [
+      "plant:SUSQUEHANNA-1",
+      "type:BWR",
+      "plant:SUSQUEHANNA-2"
+    ]
+  },
+  {
+    "id": "73c7b2adc2e67d6f24dc4a87",
+    "title": "South Texas 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/stp1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.670Z",
+    "tags": [
+      "plant:SOUTH TEXAS-1",
+      "type:PWR",
+      "plant:SOUTH TEXAS-2"
+    ]
+  },
+  {
+    "id": "bf17b1bf7a215c82ddde6d74",
+    "title": "South Texas 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/stp2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.670Z",
+    "tags": [
+      "plant:SOUTH TEXAS-1",
+      "type:PWR",
+      "plant:SOUTH TEXAS-2"
+    ]
+  },
+  {
+    "id": "2ffcd4f5d0ba066d335b91e0",
+    "title": "Summer - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/sum.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.670Z",
+    "tags": [
+      "plant:SUMMER-1",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "31da47fbe202b1a3208c725b",
+    "title": "Sequoyah 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/seq1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.669Z",
+    "tags": [
+      "plant:SEQUOYAH-1",
+      "type:PWR",
+      "plant:SEQUOYAH-2"
+    ]
+  },
+  {
+    "id": "373e92800ee5e4ce44ecabfb",
+    "title": "Sequoyah 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/seq2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.669Z",
+    "tags": [
+      "plant:SEQUOYAH-1",
+      "type:PWR",
+      "plant:SEQUOYAH-2"
+    ]
+  },
+  {
+    "id": "473f16583ae5ee1e6418f72c",
+    "title": "Salem 1 - 0% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/salm1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.668Z",
+    "tags": [
+      "plant:SALEM-1",
+      "type:PWR",
+      "plant:SALEM-2"
+    ]
+  },
+  {
+    "id": "f8c69b7266cbe14c74fc7c56",
+    "title": "Salem 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/salm2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.668Z",
+    "tags": [
+      "plant:SALEM-1",
+      "type:PWR",
+      "plant:SALEM-2"
+    ]
+  },
+  {
+    "id": "088cf992b15a89305e527e9e",
+    "title": "Seabrook 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/seab1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.668Z",
+    "tags": [
+      "plant:SEABROOK-1",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "e4935a1ab862b934a33a0165",
+    "title": "Robinson 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/rob2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.667Z",
+    "tags": [
+      "plant:ROBINSON-2",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "ec6633f15ccc2f3589679dfd",
+    "title": "Saint Lucie 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/stl1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.667Z",
+    "tags": [
+      "plant:ST. LUCIE-1",
+      "type:PWR",
+      "plant:ST. LUCIE-2"
+    ]
+  },
+  {
+    "id": "a12d7b11eb4d1ff8d1cf4e44",
+    "title": "Saint Lucie 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/stl2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.667Z",
+    "tags": [
+      "plant:ST. LUCIE-1",
+      "type:PWR",
+      "plant:ST. LUCIE-2"
+    ]
+  },
+  {
+    "id": "48bd9650b2dffaf0da5d2bd7",
+    "title": "Quad Cities 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/quad1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.666Z",
+    "tags": [
+      "plant:QUAD CITIES-1",
+      "type:BWR",
+      "plant:QUAD CITIES-2"
+    ]
+  },
+  {
+    "id": "a2a2ddcf7e4a11fd51dc9344",
+    "title": "Quad Cities 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/quad2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.666Z",
+    "tags": [
+      "plant:QUAD CITIES-1",
+      "type:BWR",
+      "plant:QUAD CITIES-2"
+    ]
+  },
+  {
+    "id": "a075aea34388172f6e9868b5",
+    "title": "River Bend Station 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/rbs1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.666Z",
+    "tags": [
+      "plant:RIVER BEND-1",
+      "type:BWR"
+    ]
+  },
+  {
+    "id": "f38cd843db7c9fe18c98e0b8",
+    "title": "Prairie Island 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/prai1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.665Z",
+    "tags": [
+      "plant:PRAIRIE ISLAND-1",
+      "type:PWR",
+      "plant:PRAIRIE ISLAND-2"
+    ]
+  },
+  {
+    "id": "07a193e9ae7aa25a9124e311",
+    "title": "Prairie Island 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/prai2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.665Z",
+    "tags": [
+      "plant:PRAIRIE ISLAND-1",
+      "type:PWR",
+      "plant:PRAIRIE ISLAND-2"
+    ]
+  },
+  {
+    "id": "9419775629a3a707058b7b4e",
+    "title": "Perry 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/perr1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.664Z",
+    "tags": [
+      "plant:PERRY-1",
+      "type:BWR"
+    ]
+  },
+  {
+    "id": "ad511d746b93ce69e16943bf",
+    "title": "Point Beach 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/poin1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.664Z",
+    "tags": [
+      "plant:NINE MILE POINT-1",
+      "type:BWR",
+      "plant:NINE MILE POINT-2",
+      "plant:POINT BEACH-1",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "43f8a65c8718d7345c60e706",
+    "title": "Point Beach 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/poin2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.664Z",
+    "tags": [
+      "plant:NINE MILE POINT-1",
+      "type:BWR",
+      "plant:NINE MILE POINT-2",
+      "plant:POINT BEACH-1",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "02d1cbba690388854e9b37fa",
+    "title": "Peach Bottom 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/pb2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.663Z",
+    "tags": [
+      "plant:PEACH BOTTOM-2",
+      "type:BWR",
+      "plant:PEACH BOTTOM-3"
+    ]
+  },
+  {
+    "id": "3f447e12d92740431bd751b1",
+    "title": "Peach Bottom 3 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/pb3.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.663Z",
+    "tags": [
+      "plant:PEACH BOTTOM-2",
+      "type:BWR",
+      "plant:PEACH BOTTOM-3"
+    ]
+  },
+  {
+    "id": "b85cc6f48298bd598f6835f9",
+    "title": "Palisades - 0% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/pali.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.662Z",
+    "tags": []
+  },
+  {
+    "id": "6190d3759349c1dfaae8e4bd",
+    "title": "Palo Verde 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/palo1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.662Z",
+    "tags": [
+      "plant:PALO VERDE-1",
+      "type:PWR",
+      "plant:PALO VERDE-2",
+      "plant:PALO VERDE-3"
+    ]
+  },
+  {
+    "id": "07cc7f38ff283fecd6acb05e",
+    "title": "Palo Verde 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/palo2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.662Z",
+    "tags": [
+      "plant:PALO VERDE-1",
+      "type:PWR",
+      "plant:PALO VERDE-2",
+      "plant:PALO VERDE-3"
+    ]
+  },
+  {
+    "id": "c51a2f95ae396afe51494d30",
+    "title": "Palo Verde 3 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/palo3.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.662Z",
+    "tags": [
+      "plant:PALO VERDE-1",
+      "type:PWR",
+      "plant:PALO VERDE-2",
+      "plant:PALO VERDE-3"
+    ]
+  },
+  {
+    "id": "ac89aa1f2bb26ef192e24366",
+    "title": "Oconee 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/oco1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.661Z",
+    "tags": [
+      "plant:OCONEE-1",
+      "type:PWR",
+      "plant:OCONEE-2",
+      "plant:OCONEE-3"
+    ]
+  },
+  {
+    "id": "a4b68cb52c55e98385d2ce59",
+    "title": "Oconee 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/oco2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.661Z",
+    "tags": [
+      "plant:OCONEE-1",
+      "type:PWR",
+      "plant:OCONEE-2",
+      "plant:OCONEE-3"
+    ]
+  },
+  {
+    "id": "6f19dd35f53650d6a5ac2ab2",
+    "title": "Oconee 3 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/oco3.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.661Z",
+    "tags": [
+      "plant:OCONEE-1",
+      "type:PWR",
+      "plant:OCONEE-2",
+      "plant:OCONEE-3"
+    ]
+  },
+  {
+    "id": "7a15d9d5f2a6445e74b0dd7d",
+    "title": "North Anna 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/na1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.660Z",
+    "tags": [
+      "plant:NORTH ANNA-1",
+      "type:PWR",
+      "plant:NORTH ANNA-2"
+    ]
+  },
+  {
+    "id": "006a8cd2240a5803556665f1",
+    "title": "North Anna 2 - 0% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/na2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.660Z",
+    "tags": [
+      "plant:NORTH ANNA-1",
+      "type:PWR",
+      "plant:NORTH ANNA-2"
+    ]
+  },
+  {
+    "id": "9eb02a0e7960d384906db11f",
+    "title": "Millstone 3 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/mill3.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.659Z",
+    "tags": [
+      "plant:MILLSTONE-2",
+      "type:PWR",
+      "plant:MILLSTONE-3"
+    ]
+  },
+  {
+    "id": "0d1e201800b4d29203364a53",
+    "title": "Monticello - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/mont.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.659Z",
+    "tags": [
+      "plant:MONTICELLO",
+      "type:BWR"
+    ]
+  },
+  {
+    "id": "cb1daef5353e77bf55eae57b",
+    "title": "Nine Mile Point 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/nmp1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.659Z",
+    "tags": [
+      "plant:NINE MILE POINT-1",
+      "type:BWR",
+      "plant:NINE MILE POINT-2"
+    ]
+  },
+  {
+    "id": "4039f6005ad654390d71bae4",
+    "title": "Nine Mile Point 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/nmp2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.659Z",
+    "tags": [
+      "plant:NINE MILE POINT-1",
+      "type:BWR",
+      "plant:NINE MILE POINT-2"
+    ]
+  },
+  {
+    "id": "ffa3ee999483cf4b84da9d89",
+    "title": "McGuire 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/mcg1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.658Z",
+    "tags": [
+      "plant:MCGUIRE-1",
+      "type:PWR",
+      "plant:MCGUIRE-2"
+    ]
+  },
+  {
+    "id": "ad6a4a7fa841d9e871d6363a",
+    "title": "McGuire 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/mcg2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.658Z",
+    "tags": [
+      "plant:MCGUIRE-1",
+      "type:PWR",
+      "plant:MCGUIRE-2"
+    ]
+  },
+  {
+    "id": "3e1890c0aa7dfe23b24672cc",
+    "title": "Millstone 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/mill2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.658Z",
+    "tags": [
+      "plant:MILLSTONE-2",
+      "type:PWR",
+      "plant:MILLSTONE-3"
+    ]
+  },
+  {
+    "id": "fc57b8bb670675dc93248c86",
+    "title": "LaSalle 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/lasa2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.657Z",
+    "tags": [
+      "plant:LASALLE-1",
+      "type:BWR",
+      "plant:LASALLE-2"
+    ]
+  },
+  {
+    "id": "acdfeb059ffe9866572565e2",
+    "title": "Limerick 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/lim1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.657Z",
+    "tags": [
+      "plant:LIMERICK-1",
+      "type:BWR",
+      "plant:LIMERICK-2"
+    ]
+  },
+  {
+    "id": "be13a13177d192261f4b9f31",
+    "title": "Limerick 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/lim2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.657Z",
+    "tags": [
+      "plant:LIMERICK-1",
+      "type:BWR",
+      "plant:LIMERICK-2"
+    ]
+  },
+  {
+    "id": "83a2e9765067f20a1e67d25b",
+    "title": "Indian Point 3 - 79% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/ip3.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.656Z",
+    "tags": [
+      "country:India",
+      "plant:NINE MILE POINT-1",
+      "type:BWR",
+      "plant:NINE MILE POINT-2"
+    ]
+  },
+  {
+    "id": "140c7b798c56ba9dff7f4f94",
+    "title": "LaSalle 1 - 85% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/lasa1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.656Z",
+    "tags": [
+      "plant:LASALLE-1",
+      "type:BWR",
+      "plant:LASALLE-2"
+    ]
+  },
+  {
+    "id": "3b35a9ca72a10aee4c29a199",
+    "title": "Hatch 2 - 97% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/hat2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.655Z",
+    "tags": [
+      "plant:HATCH-1",
+      "type:BWR",
+      "plant:HATCH-2"
+    ]
+  },
+  {
+    "id": "9c677beaa701772658fcf17b",
+    "title": "Hope Creek 1 - 0% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/hope.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.655Z",
+    "tags": [
+      "plant:HOPE CREEK-1",
+      "type:BWR",
+      "plant:WOLF CREEK",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "d4d3b943ef60f736d09c033c",
+    "title": "Indian Point 2 - 0% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/ip2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.655Z",
+    "tags": [
+      "country:India",
+      "plant:NINE MILE POINT-1",
+      "type:BWR",
+      "plant:NINE MILE POINT-2"
+    ]
+  },
+  {
+    "id": "fe9b5595b742bafae58080d4",
+    "title": "Grand Gulf 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/gg1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.654Z",
+    "tags": [
+      "plant:GRAND GULF-1",
+      "type:BWR"
+    ]
+  },
+  {
+    "id": "3da6c40ce882b37147ecaff0",
+    "title": "Harris 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/har1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.654Z",
+    "tags": [
+      "plant:HARRIS-1",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "c57d45652860ee8a35e0b75f",
+    "title": "Hatch 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/hat1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.654Z",
+    "tags": [
+      "plant:HATCH-1",
+      "type:BWR",
+      "plant:HATCH-2"
+    ]
+  },
+  {
+    "id": "00e7d28a1418d476152f3a56",
+    "title": "Farley 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/far2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.653Z",
+    "tags": [
+      "plant:FARLEY-1",
+      "type:PWR",
+      "plant:FARLEY-2"
+    ]
+  },
+  {
+    "id": "3262b2b78548dda9b54520fc",
+    "title": "Fermi 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/ferm2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.653Z",
+    "tags": [
+      "plant:FERMI-2",
+      "type:BWR"
+    ]
+  },
+  {
+    "id": "291a07c83ed693f81dbe810e",
+    "title": "FitzPatrick - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/fitz.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.653Z",
+    "tags": [
+      "plant:FITZPATRICK",
+      "type:BWR"
+    ]
+  },
+  {
+    "id": "99a13ccf72890744b3d1e5e0",
+    "title": "Ginna - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/ginn.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.653Z",
+    "tags": [
+      "plant:GINNA",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "42c158d029602576c1ca3abb",
+    "title": "Duane Arnold - 0% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/duan.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.652Z",
+    "tags": []
+  },
+  {
+    "id": "d2c9aba26b9e63392dc646d0",
+    "title": "Farley 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/far1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.652Z",
+    "tags": [
+      "plant:FARLEY-1",
+      "type:PWR",
+      "plant:FARLEY-2"
+    ]
+  },
+  {
+    "id": "70e013c655faa946a8ee4e37",
+    "title": "Diablo Canyon 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/diab2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.651Z",
+    "tags": [
+      "plant:DIABLO CANYON-1",
+      "type:PWR",
+      "plant:DIABLO CANYON-2"
+    ]
+  },
+  {
+    "id": "b66751b6f6bfc32fa3c735b5",
+    "title": "Dresden 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/dres2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.651Z",
+    "tags": [
+      "plant:DRESDEN-2",
+      "type:BWR",
+      "plant:DRESDEN-3"
+    ]
+  },
+  {
+    "id": "b37daabda93c6a3135046172",
+    "title": "Dresden 3 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/dres3.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.651Z",
+    "tags": [
+      "plant:DRESDEN-2",
+      "type:BWR",
+      "plant:DRESDEN-3"
+    ]
+  },
+  {
+    "id": "5d6049227b43323ce967d7ef",
+    "title": "D.C. Cook 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/cook2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.650Z",
+    "tags": []
+  },
+  {
+    "id": "0754ae3f821548a09edf53af",
+    "title": "Davis-Besse - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/davi.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.650Z",
+    "tags": [
+      "plant:DAVIS BESSE-1",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "0552cbf1507930c3a166fa85",
+    "title": "Diablo Canyon 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/diab1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.650Z",
+    "tags": [
+      "plant:DIABLO CANYON-1",
+      "type:PWR",
+      "plant:DIABLO CANYON-2"
+    ]
+  },
+  {
+    "id": "87465983c7d5226d16971cf3",
+    "title": "Comanche Peak 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/cp2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.649Z",
+    "tags": [
+      "plant:COMANCHE PEAK-1",
+      "type:PWR",
+      "plant:COMANCHE PEAK-2"
+    ]
+  },
+  {
+    "id": "ba446ce97e6eeb0a38f9cbb0",
+    "title": "Cooper - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/cns.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.649Z",
+    "tags": [
+      "plant:COOPER",
+      "type:BWR"
+    ]
+  },
+  {
+    "id": "a24d42365dadc31360eb8e96",
+    "title": "D.C. Cook 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/cook1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.649Z",
+    "tags": []
+  },
+  {
+    "id": "6e8ae96476facc87ffc19410",
+    "title": "Columbia Generating Station - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/wash2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.648Z",
+    "tags": [
+      "plant:COLUMBIA",
+      "type:BWR"
+    ]
+  },
+  {
+    "id": "14309b32b5c8ce09a5d97ac6",
+    "title": "Comanche Peak 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/cp1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.648Z",
+    "tags": [
+      "plant:COMANCHE PEAK-1",
+      "type:PWR",
+      "plant:COMANCHE PEAK-2"
+    ]
+  },
+  {
+    "id": "d905b5747fa78c296fded1a8",
+    "title": "Catawba 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/cat2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.647Z",
+    "tags": [
+      "plant:CATAWBA-1",
+      "type:PWR",
+      "plant:CATAWBA-2"
+    ]
+  },
+  {
+    "id": "614c9434664d1b0902587add",
+    "title": "Clinton - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/clin.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.647Z",
+    "tags": [
+      "plant:CLINTON-1",
+      "type:BWR"
+    ]
+  },
+  {
+    "id": "75b60c2ef88a9ac74f30c287",
+    "title": "Catawba 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/cat1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.646Z",
+    "tags": [
+      "plant:CATAWBA-1",
+      "type:PWR",
+      "plant:CATAWBA-2"
+    ]
+  },
+  {
+    "id": "3b96e9ee74822dc949a0e59d",
+    "title": "Calvert Cliffs 1 - 0% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/calv1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.645Z",
+    "tags": [
+      "plant:CALVERT CLIFFS-1",
+      "type:PWR",
+      "plant:CALVERT CLIFFS-2"
+    ]
+  },
+  {
+    "id": "24dddac3a436f6c7eaa10450",
+    "title": "Calvert Cliffs 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/calv2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.645Z",
+    "tags": [
+      "plant:CALVERT CLIFFS-1",
+      "type:PWR",
+      "plant:CALVERT CLIFFS-2"
+    ]
+  },
+  {
+    "id": "c59b406dfca8ea1639b42e51",
+    "title": "Callaway - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/call.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.644Z",
+    "tags": [
+      "plant:CALLAWAY-1",
+      "type:PWR"
+    ]
+  },
+  {
+    "id": "e5f83141c11a3f2bdb78b9f4",
+    "title": "Byron 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/byro1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.643Z",
+    "tags": [
+      "plant:BYRON-1",
+      "type:PWR",
+      "plant:BYRON-2"
+    ]
+  },
+  {
+    "id": "ad27e16078ba1ecb3bc469b1",
+    "title": "Byron 2 - 95% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/byro2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.643Z",
+    "tags": [
+      "plant:BYRON-1",
+      "type:PWR",
+      "plant:BYRON-2"
+    ]
+  },
+  {
+    "id": "5e09f1c1afcabf397b88057c",
+    "title": "Brunswick 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/bru1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.642Z",
+    "tags": [
+      "plant:BRUNSWICK-1",
+      "type:BWR",
+      "plant:BRUNSWICK-2"
+    ]
+  },
+  {
+    "id": "fb4a2e673f51aa0fa9008380",
+    "title": "Brunswick 2 - 98% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/bru2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.642Z",
+    "tags": [
+      "plant:BRUNSWICK-1",
+      "type:BWR",
+      "plant:BRUNSWICK-2"
+    ]
+  },
+  {
+    "id": "21f4ac8065143468e227d888",
+    "title": "Browns Ferry 3 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/bf3.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.641Z",
+    "tags": [
+      "plant:BROWNS FERRY-1",
+      "type:BWR",
+      "plant:BROWNS FERRY-2",
+      "plant:BROWNS FERRY-3"
+    ]
+  },
+  {
+    "id": "5f3de3a3bcb96006678a4b93",
+    "title": "Browns Ferry 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/bf1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.640Z",
+    "tags": [
+      "plant:BROWNS FERRY-1",
+      "type:BWR",
+      "plant:BROWNS FERRY-2",
+      "plant:BROWNS FERRY-3"
+    ]
+  },
+  {
+    "id": "e37de98aa6ab5e8d3fbff30d",
+    "title": "Browns Ferry 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/bf2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.640Z",
+    "tags": [
+      "plant:BROWNS FERRY-1",
+      "type:BWR",
+      "plant:BROWNS FERRY-2",
+      "plant:BROWNS FERRY-3"
+    ]
+  },
+  {
+    "id": "fd61ef3c1b31572cac78e7e1",
+    "title": "Braidwood 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/brai2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.639Z",
+    "tags": [
+      "plant:BRAIDWOOD-1",
+      "type:PWR",
+      "plant:BRAIDWOOD-2"
+    ]
+  },
+  {
+    "id": "7abab9f744be9a3b0876bbba",
+    "title": "Beaver Valley 2 - 30% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/bv2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.638Z",
+    "tags": [
+      "plant:BEAVER VALLEY-1",
+      "type:PWR",
+      "plant:BEAVER VALLEY-2"
+    ]
+  },
+  {
+    "id": "a145ae7ca52e76cc32c4ff50",
+    "title": "Braidwood 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/brai1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.638Z",
+    "tags": [
+      "plant:BRAIDWOOD-1",
+      "type:PWR",
+      "plant:BRAIDWOOD-2"
+    ]
+  },
+  {
+    "id": "09d49feab58c7a1b3ae5800d",
+    "title": "Beaver Valley 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/bv1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.637Z",
+    "tags": [
+      "plant:BEAVER VALLEY-1",
+      "type:PWR",
+      "plant:BEAVER VALLEY-2"
+    ]
+  },
+  {
+    "id": "3d2487ee1eb7ccba2e5cfabd",
+    "title": "Arkansas Nuclear 1 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/ano1.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.636Z",
+    "tags": []
+  },
+  {
+    "id": "47f7fad6092d187e0f2ccb6f",
+    "title": "Arkansas Nuclear 2 - 100% power",
+    "summary": "",
+    "url": "https://www.nrc.gov/reactors/ano2.html",
+    "source": "NRC News Releases",
+    "publishedAt": "2026-12-29T14:43:55.636Z",
     "tags": []
   },
   {
@@ -10554,1197 +11821,5 @@
       "company:x-energy",
       "company:nei"
     ]
-  },
-  {
-    "id": "1c817895dd0e4f09d1801608",
-    "title": "Blue Energy, GE Vernova take gas-plus-nuclear collaboration to next stage",
-    "summary": "Blue Energy and GE Vernova Hitachi Nuclear Energy have signed the agreement launching the next phase of their collaboration to deploy a 2.5 GW gas-plus-nuclear power plant in Texas.",
-    "url": "https://www.world-nuclear-news.org/articles/blue-energy-ge-vernova-take-gas-plus-nuclear-collaboration-to-next-stage",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-17T13:31:13.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "a4f158828626527f63f3d000",
-    "title": "IAEA sees enhanced safety at Philippine research reactor",
-    "summary": "The Philippines has made progress in implementing recommendations aimed at strengthening the safe operation of its sole nuclear reactor training facility, the PRR-1 SATER, according to an International Atomic Energy Agency team of experts.",
-    "url": "https://www.world-nuclear-news.org/articles/iaea-sees-enhanced-safety-at-philippine-research-reactor",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-17T12:35:49.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "c45b07bc1bbbf17449b1f52a",
-    "title": "Government approves extended operation of Almaraz plant",
-    "summary": "The Spanish government has granted the renewal of the operating licence for the two-unit Almaraz nuclear power plant until June 2030. Under the country's nuclear phase-out policy, unit 1 was scheduled to shut down in October 2027, with unit 2 following one year later.",
-    "url": "https://www.world-nuclear-news.org/articles/government-approves-extended-operation-of-almaraz-plant",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-14T17:00:14.000Z",
-    "tags": [
-      "plant:ALMARAZ-1",
-      "type:PWR",
-      "plant:ALMARAZ-2"
-    ]
-  },
-  {
-    "id": "02a99c9c7d9342737c9cc89d",
-    "title": "Construction starts at Saskatchewan uranium mine",
-    "summary": "NexGen Energy Ltd has marked the official start of construction at the Rook I Project in northern Saskatchewan, kicking off a four-year construction pathway for the mine which is expected to produce some 30 million pounds of uranium every year.",
-    "url": "https://www.world-nuclear-news.org/articles/construction-starts-at-saskatchewan-uranium-mine",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-14T16:52:23.000Z",
-    "tags": [
-      "plant:NORTH ANNA-1",
-      "type:PWR",
-      "plant:NORTH ANNA-2",
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "122870562b0ac105d4ec4ab8",
-    "title": "The Billion-Dollar Blind Spot in Wind Turbine Maintenance",
-    "summary": "Wind turbine blade health strategies must get smarter to adequately support rapid advancements in turbine engineering. Over the last decade, global wind capacity has almost tripled. One of the keys to this growth story has been the sector’s ability to manufacture and deploy ever-larger wind turbines at pace. Today’s onshore models are, on average, three […]…",
-    "url": "https://www.powermag.com/the-billion-dollar-blind-spot-in-wind-turbine-maintenance",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-14T15:56:18.000Z",
-    "tags": []
-  },
-  {
-    "id": "f8577fdfe1a7604bb5017bfe",
-    "title": "Nuclea Energy to acquire Moltex Energy technology portfolio",
-    "summary": "Nuclea Energy Inc has entered into a definitive agreement to acquire Moltex's advanced nuclear technology portfolio, including its used nuclear fuel recycling process and reactor technologies, following a competitive bidding process.",
-    "url": "https://www.world-nuclear-news.org/articles/nuclea-energy-to-acquire-moltex-energy-technology-portfolio",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-14T15:21:29.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:bwxt",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "9bad42e2f1aea2fa0bc1a811",
-    "title": "TerraPower expands cooperation with Korean partners",
-    "summary": "US small modular reactor developer TerraPower has signed agreements with South Korea's Hyundai Engineering & Construction and SK Innovation to develop and commercialise its Natrium reactor technology across the USA, Korea and select international markets.",
-    "url": "https://www.world-nuclear-news.org/articles/terrapower-expands-cooperation-with-korean-partners",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-14T14:23:58.000Z",
-    "tags": [
-      "country:Korea,rep.of",
-      "plant:COOPER",
-      "type:BWR",
-      "company:terrapower"
-    ]
-  },
-  {
-    "id": "2126226518d12fff78a00b78",
-    "title": "Texas 2.5-GW Gas-Plus-Nuclear Project Proceeds to Engineering, Licensing Phase",
-    "summary": "Blue Energy and GE Vernova Hitachi Nuclear Energy (GVH) have signed an agreement to launch the next phase of their collaboration on a planned 2.5-GW gas-plus-nuclear power project in Victoria, Texas, moving the closely watched data-center power concept from an announced collaboration to engineering, licensing, and safety analysis. The Aug. 13-announced…",
-    "url": "https://www.powermag.com/texas-2-5-gw-gas-plus-nuclear-project-proceeds-to-engineering-licensing-phase",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-13T20:26:14.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "3054a71ffa2682168ee67da2",
-    "title": "US poll finds support for deep geologic disposal",
-    "summary": "Over 80% of US citizens think finding a permanent solution for the disposal of high-level radioactive waste should be a US priority - and many see deep geological disposal a credible solution, according to a survey by market research and data analytics firm YouGov.",
-    "url": "https://www.world-nuclear-news.org/articles/us-poll-finds-support-for-deep-geologic-disposal",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-13T16:00:45.000Z",
-    "tags": []
-  },
-  {
-    "id": "a918dab46399f23a658b05da",
-    "title": "Romanian plant taken offline as Hungary moves to keep Paks operating",
-    "summary": "Romania has taken the second unit of the Cernavoda nuclear power plant offline because of the record-low water level in the River Danube. Meanwhile, the Hungarian government has announced measures to enable the Paks plant to continue operating.",
-    "url": "https://www.world-nuclear-news.org/articles/romanian-plant-taken-offline-as-hungary-moves-to-keep-paks-operating",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-13T14:51:59.000Z",
-    "tags": [
-      "country:Hungary",
-      "country:Romania",
-      "plant:CERNAVODA-1",
-      "type:PHWR",
-      "plant:CERNAVODA-2",
-      "plant:RIVER BEND-1",
-      "type:BWR"
-    ]
-  },
-  {
-    "id": "0427f651a12f7cc33ed0856f",
-    "title": "CNNC to procure contract for high-temperature reactor",
-    "summary": "China National Nuclear Corporation plans to soon procure a high-temperature reactor engineering contracting project for the first phase of the Xuwei nuclear power project in China's Jiangsu province.",
-    "url": "https://www.world-nuclear-news.org/articles/cnnc-to-procure-contract-for-high-temperature-reactor",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-13T10:16:15.000Z",
-    "tags": [
-      "country:China"
-    ]
-  },
-  {
-    "id": "b55addbe20fe1aef16b9137b",
-    "title": "Podcast: The intersection of economics and policy - how price reporting informs the fuel cycle",
-    "summary": "Anna Bryndza, Executive Vice President for International at nuclear industry market research and analysis company UxC, talked to World Nuclear News about the key role the company's work reporting prices for uranium has in the world nuclear fuel cycle, and why we need to listen to market signals - as well as learn from past experience - to make sure new fuel…",
-    "url": "https://www.world-nuclear-news.org/articles/podcast-the-intersection-of-economics-and-policy---how-price-reporting-informs-the-fuel-cycle",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-13T09:06:38.000Z",
-    "tags": []
-  },
-  {
-    "id": "a696ad0085fcb4c7b56b1f71",
-    "title": "NRC Advisory: NRC to Hold Virtual Public Meeting on Reducing Barriers to Medical Use Licensing",
-    "summary": "",
-    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-025-a.pdf",
-    "source": "NRC News Releases",
-    "publishedAt": "2026-08-13T08:00:00.000Z",
-    "tags": []
-  },
-  {
-    "id": "240c1b28eda68e62fbcbff39",
-    "title": "NRC Advisory: NRC to Hold Virtual Public Meeting on Reducing Barriers to Medical Use Licensing",
-    "summary": "",
-    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-025-a.pdf",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-08-13T08:00:00.000Z",
-    "tags": []
-  },
-  {
-    "id": "de47695b7ac585def351e73b",
-    "title": "Australian reactor marks 20 years of operations",
-    "summary": "Australia's nuclear science and technology organisation ANSTO is marking 20 years of operations for its multi-purpose nuclear reactor at Lucas Heights in southern Sydney.",
-    "url": "https://www.world-nuclear-news.org/articles/australian-reactor-marks-20-years-of-operations",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-12T14:18:24.000Z",
-    "tags": []
-  },
-  {
-    "id": "740366e3ddeb46e4bbfa9a0d",
-    "title": "Construction of Bailong 2 conventional island begins",
-    "summary": "The first concrete pour has been completed for the basemat of the conventional island of unit 2 at the Bailong nuclear power plant in the Guangxi Zhuang Autonomous Region of southern China, State Power Investment Corporation announced.",
-    "url": "https://www.world-nuclear-news.org/articles/construction-of-bailong-2-conventional-island-begins",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-12T13:58:23.000Z",
-    "tags": [
-      "country:China"
-    ]
-  },
-  {
-    "id": "0410ae261b5399b9b78fb1a7",
-    "title": "First fuel loaded into Tianwan unit 7",
-    "summary": "The initial loading of fuel assemblies into the core of unit 7 of the Tianwan nuclear power plant has begun. It is the first of two Russian-designed VVER-1200 reactors under construction at the site in China's Jiangsu province.",
-    "url": "https://www.world-nuclear-news.org/articles/first-fuel-loaded-into-tianwan-unit-7",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-12T13:11:09.000Z",
-    "tags": [
-      "country:China",
-      "country:Russia",
-      "plant:TIANWAN-1",
-      "type:PWR",
-      "plant:TIANWAN-2",
-      "plant:TIANWAN-3"
-    ]
-  },
-  {
-    "id": "89516061abe97a19e512408c",
-    "title": "MIT develops framework for assessing economics of fusion",
-    "summary": "A study by Massachusetts Institute of Technology researchers proposes a framework for understanding what is needed to make fusion energy commercially viable in the marketplace. The method considers the physical inputs needed to sustain controlled fusion energy production, as well as the cost of building power plants that can compete in energy markets.",
-    "url": "https://www.world-nuclear-news.org/articles/mit-develops-framework-for-assessing-economics-of-fusion",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-12T12:20:55.000Z",
-    "tags": [
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "11c7fbb489fe5dab826cc564",
-    "title": "Upgrading of Loviisa turbine island begins",
-    "summary": "Finnish utility Fortum has begun a major modernisation of the turbine island at its Loviisa nuclear power plant, a project that will increase the electricity output of the plant and ensure its continued operation until 2050.",
-    "url": "https://www.world-nuclear-news.org/articles/upgrading-of-loviisa-turbine-island-begins",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-11T15:05:48.000Z",
-    "tags": [
-      "plant:LOVIISA-1",
-      "type:PWR",
-      "plant:LOVIISA-2"
-    ]
-  },
-  {
-    "id": "a391194fb80e42b06c9edb8c",
-    "title": "US, EU bodies report on nuclear fuel market situation",
-    "summary": "Canada, closely followed by Kazakhstan, remained the largest source of uranium delivered to utilities in both the USA and Europe in 2025, according to recently published annual market reports from the Euratom Supply Agency and the US Energy Information Administration.",
-    "url": "https://www.world-nuclear-news.org/articles/us-eu-bodies-report-on-nuclear-fuel-market-situation",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-11T14:53:16.000Z",
-    "tags": [
-      "country:Canada",
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "99db24f93083a0d0c87e0672",
-    "title": "Containment of first Egyptian unit takes shape",
-    "summary": "Concreting work on the fourth tier of the reactor building's inner containment at unit 1 of Egypt's El Dabaa nuclear power plant has been completed, the Nuclear Power Plants Authority announced.",
-    "url": "https://www.world-nuclear-news.org/articles/containment-of-first-egyptian-unit-takes-shape",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-11T13:07:11.000Z",
-    "tags": [
-      "country:Egypt",
-      "plant:EL DABAA-1",
-      "type:PWR",
-      "plant:EL DABAA-2",
-      "plant:EL DABAA-3"
-    ]
-  },
-  {
-    "id": "48a623f4ecc52a0d382257e9",
-    "title": "Latest MAST Upgrade experiments achieve milestones",
-    "summary": "The United Kingdom Atomic Energy Authority's flagship fusion machine, MAST Upgrade, has completed its fifth round of experiments, during which it achieved the highest plasma pressure it has ever attained while overcoming plasma instability issues considered essential prerequisites for commercial fusion power.",
-    "url": "https://www.world-nuclear-news.org/articles/latest-mast-upgrade-experiments-achieve-milestones",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-11T10:18:53.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "2f5b1fa7103e9f18fc1e1f61",
-    "title": "Fuse Touts ‘Highest’ Neutron Yield by Any Fusion Company",
-    "summary": "A California-based fusion energy company announced it has reached an industry milestone. Fuse Energy Technologies Corp. on August 10 published a report noting the company set a record for the highest fusion neutron yield—1.27×10¹² in a single shot—by any commercial fusion company. The post Fuse Touts ‘Highest’ Neutron Yield by Any Fusion Company appeared…",
-    "url": "https://www.powermag.com/fuse-touts-highest-neutron-yield-by-any-fusion-company",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-10T16:34:11.000Z",
-    "tags": [
-      "company:x-energy",
-      "company:bwxt"
-    ]
-  },
-  {
-    "id": "89529ced12fc314c4592bda5",
-    "title": "3 GW Off PJM, Again: What NERC’s 2024 Investigation Already Told Us",
-    "summary": "More than 3 GW of data center load left the PJM system on July 22, 2026, after a single transmission fault. The North American Electric Reliability Corporation (NERC) investigated the same failure mode in 2024 and found that utility equipment shed none of it. Customer-side protection did all of it. Those settings are about to […] The post 3 GW Off PJM,…",
-    "url": "https://www.powermag.com/3-gw-off-pjm-again-what-nercs-2024-investigation-already-told-us",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-10T16:18:53.000Z",
-    "tags": [
-      "plant:NORTH ANNA-1",
-      "type:PWR",
-      "plant:NORTH ANNA-2"
-    ]
-  },
-  {
-    "id": "0b0d8ddcafd6be6fc025b109",
-    "title": "Alarm Bells Are Sounding for the Grid: Answering Them Takes More Than Megawatts",
-    "summary": "When federal emergency powers become routine operating procedure, the system is not holding up. It is operating at its ceiling. And the customers who kept their lights on paid triple for the privilege, which means the event that operations survived is one that affordability did not. The post Alarm Bells Are Sounding for the Grid: Answering Them Takes More…",
-    "url": "https://www.powermag.com/alarm-bells-are-sounding-for-the-grid-answering-them-takes-more-than-megawatts",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-10T15:45:47.000Z",
-    "tags": [
-      "plant:WATTS BAR-1",
-      "type:PWR",
-      "plant:WATTS BAR-2"
-    ]
-  },
-  {
-    "id": "02bd4db98ff029d66cd7de1f",
-    "title": "More Data Center Operators Commit to Abbott’s Texas Standards as Power Companies Endorse ERCOT Batch Framework",
-    "summary": "A growing group of data center operators—including Dallas-based Skybox Datacenters, Austin-headquartered bitcoin miner and hyperscale developer Mara, and global colocation giant Digital Realty—have publicly committed to comply with Texas Gov. Greg Abbott’s data center standards and the state’s active audit of projects in the Texas grid operator’s…",
-    "url": "https://www.powermag.com/more-data-center-operators-commit-to-abbotts-texas-standards-as-power-companies-endorse-ercot-batch-framework",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-10T14:17:20.000Z",
-    "tags": []
-  },
-  {
-    "id": "e5ed1327b24a3b691cef2b57",
-    "title": "First criticality for Mochovce 4",
-    "summary": "Slovakia's newest nuclear power unit, Mochovce 4 has reached critical status and minimum controlled power.",
-    "url": "https://www.world-nuclear-news.org/articles/first-criticality-achieved-for-mochovce-unit-4",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-10T13:14:41.000Z",
-    "tags": [
-      "country:Slovakia",
-      "plant:MOCHOVCE-1",
-      "type:PWR",
-      "plant:MOCHOVCE-2",
-      "plant:MOCHOVCE-3"
-    ]
-  },
-  {
-    "id": "b62b731ca4e7dc486df8f302",
-    "title": "Changjiang 4 control room commissioned",
-    "summary": "The main control room of unit 4 at the Changjiang nuclear power plant in China's Hainan province has been commissioned ahead of the reactor's start up in early 2027.",
-    "url": "https://www.world-nuclear-news.org/articles/changjiang-4-control-room-commissioned",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-10T11:59:54.000Z",
-    "tags": [
-      "country:China",
-      "plant:CHANGJIANG-1",
-      "type:PWR",
-      "plant:CHANGJIANG-2",
-      "plant:CHANGJIANG-3"
-    ]
-  },
-  {
-    "id": "8f689e0ac7a28833d8f31ff5",
-    "title": "ORNL, Type One partner to advance fusion fuel cycle",
-    "summary": "The US Department of Energy's Oak Ridge National Laboratory has licensed a suite of cryogenic pellet fuelling technologies to fusion energy developer Type One Energy, advancing a critical capability for high-performance fusion plasma operations.",
-    "url": "https://www.world-nuclear-news.org/articles/ornl-type-one-partner-to-advance-fusion-fuel-cycle",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-10T11:44:38.000Z",
-    "tags": [
-      "company:x-energy",
-      "company:bwxt"
-    ]
-  },
-  {
-    "id": "dd4d2d20d30c71186580c511",
-    "title": "Rosatom staff begin returning to Iran's Bushehr nuclear plant",
-    "summary": "The first five Russian engineering specialists have returned to the Bushehr Nuclear Power Plant in Iran, Rosatom Director General Alexei Likhachev has said.",
-    "url": "https://www.world-nuclear-news.org/articles/rosatom-staff-returning-to-irans-bushehr-nuclear-plant",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-10T11:09:54.000Z",
-    "tags": [
-      "country:Iran,isl.rep",
-      "country:Russia",
-      "plant:BUSHEHR-1",
-      "type:PWR",
-      "plant:BUSHEHR-2",
-      "plant:BUSHEHR-3",
-      "company:rosatom"
-    ]
-  },
-  {
-    "id": "5f080c43d5d067c1d1089e8c",
-    "title": "Indian parliamentarians stress urgency for uranium projects",
-    "summary": "The expansion of uranium mining projects in India needs to be accelerated, a parliamentary committee has said.",
-    "url": "https://www.world-nuclear-news.org/articles/indian-parliamentarians-stress-urgency-for-uranium-projects",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-07T15:13:34.000Z",
-    "tags": [
-      "country:India"
-    ]
-  },
-  {
-    "id": "f78119487cabf7972ef3a07d",
-    "title": "Newcleo sets out plan for licensing of US MOX plant",
-    "summary": "France-headquartered innovative nuclear energy company Newcleo has submitted a Regulatory Engagement Plan to the US Nuclear Regulatory Commission for its planned mixed-oxide fuel manufacturing facility in the USA.",
-    "url": "https://www.world-nuclear-news.org/articles/newcleo-sets-out-plan-for-licensing-of-us-mox-plant",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-07T14:15:02.000Z",
-    "tags": [
-      "country:France",
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "8808e2f774b16db7d2f8c4ae",
-    "title": "US collaboration to study used nuclear fuel recycling",
-    "summary": "US advanced nuclear recycling technologies firm Curio has signed a memorandum of understanding with NuScale Power and Framatome to evaluate how recovered materials from used nuclear fuel can support future fuel and product streams.",
-    "url": "https://www.world-nuclear-news.org/articles/us-collaboration-to-study-used-nuclear-fuel-recycling",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-07T11:36:20.000Z",
-    "tags": [
-      "company:framatome",
-      "company:nuscale",
-      "company:bwxt"
-    ]
-  },
-  {
-    "id": "d950a1c238352d6946212d70",
-    "title": "Water levels to be increased in Zaporizhzhia's used fuel pools",
-    "summary": "A decision has been taken to increase the water levels in the used fuel pools at the Zaporizhzhia Nuclear Power Plant, amid ongoing concerns about possible losses of off-site power, the International Atomic Energy Agency has said.",
-    "url": "https://www.world-nuclear-news.org/articles/water-levels-to-be-increased-in-zaporizhzhias-used-fuel-ponds",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-07T09:19:11.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "ef576d06aae1d981f5aa84f1",
-    "title": "Texas Audit Could Delay 49.8 GW of Data Center Load, Cost Projects Up to $15 Billion, BNEF Warns",
-    "summary": "Texas Gov. Greg Abbott’s Aug. 3 order pausing all new data center connections to the Electric Reliability Council of Texas (ERCOT) grid until a comprehensive audit is complete could delay 49.8 GW of new data center electricity demand from advancing on the ERCOT system—nearly 20% of the U.S. development pipeline—BloombergNEF (BNEF) said in an Aug. 5 […] The…",
-    "url": "https://www.powermag.com/texas-audit-could-delay-49-8-gw-of-data-center-load-cost-projects-up-to-15-billion-bnef-warns",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-06T21:32:38.000Z",
-    "tags": []
-  },
-  {
-    "id": "6483bd7fd774263f0c2936e3",
-    "title": "Rugged Switchgear–A Reliable Data Center’s Bedrock",
-    "summary": "Ruggedly engineered and manufactured switchgear provides safe, redundant power while also delivering the resilience and continuous operation expected in large-scale data center environments. As demand for cloud services, large-scale data processing, and artificial intelligence continues to grow, hyperscale data centers have expanded dramatically in size. It…",
-    "url": "https://www.powermag.com/rugged-switchgear-a-reliable-data-centers-bedrock",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-06T18:03:53.000Z",
-    "tags": []
-  },
-  {
-    "id": "65f67a3488c304b24fdcadb6",
-    "title": "US test reactors achieve milestones",
-    "summary": "Nuclear technology company Oklo has announced its Groves Isotope Test Reactor has achieved first criticality, while Deep Fission's underground reactor has received safety design approval. Both reactors are part of the USA's Reactor Pilot Program.",
-    "url": "https://www.world-nuclear-news.org/articles/us-test-reactors-achieve-milestones",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-06T17:33:45.000Z",
-    "tags": []
-  },
-  {
-    "id": "e0cc38d4587e81acc38fe52a",
-    "title": "Bechtel assumes responsibility for Polish plant site",
-    "summary": "Polskie Elektrownie Jądrowe, which plans to build Poland's first nuclear power plant, announced it has handed over management of the project site to general contractor Bechtel as earthworks start on the construction site.",
-    "url": "https://www.world-nuclear-news.org/articles/bechtel-assumes-responsibility-for-polish-plant-site",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-06T14:54:25.000Z",
-    "tags": [
-      "company:bechtel"
-    ]
-  },
-  {
-    "id": "008860219459395c00ca1c6e",
-    "title": "Curio, NuScale, Framatome Join to Support Fuel Solution for Advanced Reactors",
-    "summary": "Three companies at the forefront of nuclear energy technology have signed a memorandum of understanding (MOU) to evaluate fuel technologies to support advancement of next-generation nuclear power. The post Curio, NuScale, Framatome Join to Support Fuel Solution for Advanced Reactors appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/curio-nuscale-framatome-join-to-support-fuel-solution-for-advanced-reactors",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-06T14:37:56.000Z",
-    "tags": [
-      "company:framatome",
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nuscale",
-      "company:bwxt",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "43a669bfa3af6f30321db769",
-    "title": "LS Power Acquiring 606-MW Texas Gas-Fired Plant From Constellation",
-    "summary": "A New York-headquartered group that pursues investments in North American power and energy infrastructure said it has a deal to acquire a natural gas-fired power plant near Houston, Texas. The post LS Power Acquiring 606-MW Texas Gas-Fired Plant From Constellation appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/ls-power-acquiring-606-mw-texas-gas-fired-plant-from-constellation",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-06T14:17:03.000Z",
-    "tags": [
-      "plant:NORTH ANNA-1",
-      "type:PWR",
-      "plant:NORTH ANNA-2",
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "87967fb439a67c92313c15fb",
-    "title": "DOE Approves Safety Design of Deep Fission’s Underground SMR",
-    "summary": "California-based Deep Fission said the DOE signed off on the Nuclear Safety Design Agreement (NSDA) for its Gravity Nuclear Reactor. The group called it a major regulatory milestone that confirms Deep Fission's reactor design warrants advancement under the DOE Reactor Pilot Program. The post DOE Approves Safety Design of Deep Fission’s Underground SMR…",
-    "url": "https://www.powermag.com/doe-approves-safety-design-of-deep-fissions-underground-smr",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-06T13:47:17.000Z",
-    "tags": []
-  },
-  {
-    "id": "8a91789188f75726900aa0b6",
-    "title": "Oklo’s Groves Becomes Fifth DOE Pilot Reactor to Reach Criticality, First on Private Land",
-    "summary": "Oklo’s Groves Isotope Test Reactor in Lockhart, Texas, has become the fifth reactor to achieve criticality under the U.S. Department of Energy’s Reactor Pilot Program (RPP), and the first under the program to do so on private land. The low-power test reactor reached criticality at 9:19 p.m. ET Aug. 5, achieving a controlled, self-sustaining nuclear […] The…",
-    "url": "https://www.powermag.com/oklos-groves-becomes-fifth-doe-pilot-reactor-to-reach-criticality-first-on-private-land",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-06T13:27:08.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "179ec0c98af3846f9c664eb0",
-    "title": "X-Energy and Centrus sign HALEU supply agreement",
-    "summary": "Centrus Energy Corp and X-Energy have signed an agreement for Centrus to provide enrichment services for low-enriched uranium and high-assay low-enriched uranium to fuel Xe-100 high-temperature gas-cooled small modular reactors.",
-    "url": "https://www.world-nuclear-news.org/articles/x-energy-and-centrus-sign-haleu-supply-agreement",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-06T13:09:38.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "7db508ea9d522d779a40981f",
-    "title": "IsoEnergy and DISA to create new US uranium company",
-    "summary": "IsoEnergy and DISA Technologies have agreed to create DISA Uranium, which they say will be a \"technology-enabled US uranium platform for production, processing, and remediation\".",
-    "url": "https://www.world-nuclear-news.org/articles/isoenergy-and-disa-to-create-new-us-uranium-company",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-06T12:17:52.000Z",
-    "tags": [
-      "company:x-energy",
-      "company:bwxt"
-    ]
-  },
-  {
-    "id": "649af0569096727fce539553",
-    "title": "NWMO reveals design for Centre of Expertise",
-    "summary": "Canada's Nuclear Waste Management Organization has unveiled the final design for its Centre of Expertise, to be located in Ignace, Ontario, a host community for the country's deep geological repository for used nuclear fuel.",
-    "url": "https://www.world-nuclear-news.org/articles/nwmo-reveals-design-for-centre-of-expertise",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-06T10:45:49.000Z",
-    "tags": [
-      "country:Canada"
-    ]
-  },
-  {
-    "id": "32f942d5af4c0c028d060099",
-    "title": "Tianwan 8 completes key commissioning tests",
-    "summary": "Cold functional tests have been completed at unit 8 of the Tianwan nuclear power plant in China's Jiangsu province, China National Nuclear Corporation has announced.",
-    "url": "https://www.world-nuclear-news.org/articles/tianwan-8-completes-key-commissioning-tests",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-05T15:08:35.000Z",
-    "tags": [
-      "country:China",
-      "plant:TIANWAN-1",
-      "type:PWR",
-      "plant:TIANWAN-2",
-      "plant:TIANWAN-3"
-    ]
-  },
-  {
-    "id": "c0a306bd50c902e6cea8ffb6",
-    "title": "The POWER Interview: NRG’s Case for Bring Your Own Power—and the Labor to Build It",
-    "summary": "NRG Energy on Aug. 4 unveiled its first Bring Your Own Power (BYOP) project, a 1.2-GW combined-cycle plant in Texas supported by a 15-year contract with an investment-grade “leading global cloud and artificial-intelligence hyperscaler.” The $3.2 billion facility, backed by a customer parent guarantee, is targeted for commercial operation in late 2029 and…",
-    "url": "https://www.powermag.com/the-power-interview-nrgs-case-for-bring-your-own-power-and-the-labor-to-build-it",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-05T15:07:15.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "96cc80c49c65b4b8294e9a0e",
-    "title": "Entergy to consider deployment of Holtec's SMR-300",
-    "summary": "Holtec International has signed a memorandum of agreement with US utility Entergy and South Korea's Hyundai Engineering & Construction to evaluate opportunities to advance the potential deployment of its SMR-300 small modular reactor for large-load customers across Entergy's service territory.",
-    "url": "https://www.world-nuclear-news.org/articles/entergy-to-consider-deployment-of-holtecs-smr-300",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-05T14:41:06.000Z",
-    "tags": [
-      "country:Korea,rep.of"
-    ]
-  },
-  {
-    "id": "2d51c37213a23d256d1af690",
-    "title": "AI’s Obstacle: Why the Grid Can’t Keep Pace With the Data Center Boom",
-    "summary": "Growth in artificial intelligence (AI) is outpacing the world’s ability to generate enough power to sustain it. As AI adoption accelerates worldwide, it’s colliding with a power system that wasn’t built for its level of demand. Vittorio Pierangeli, senior vice president PowerGen at Rolls-Royce Power Systems (Figure 1), explains why electricity, not chips or…",
-    "url": "https://www.powermag.com/ais-obstacle-why-the-grid-cant-keep-pace-with-the-data-center-boom",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-05T13:53:27.000Z",
-    "tags": [
-      "company:rolls-royce-smr"
-    ]
-  },
-  {
-    "id": "badbc06ec6d0d4a98b4101ae",
-    "title": "KHNP, AboitizPower to cooperate on nuclear energy",
-    "summary": "AboitizPower Corporation, a leading Philippine energy company, has signed a memorandum of understanding with Korea Hydro & Nuclear Power to explore cooperation on nuclear energy technologies and their potential deployment in the Philippines.",
-    "url": "https://www.world-nuclear-news.org/articles/khnp-aboitizpower-to-cooperate-on-nuclear-energy",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-05T12:00:18.000Z",
-    "tags": [
-      "country:Korea,rep.of",
-      "plant:COOPER",
-      "type:BWR",
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:bwxt",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "7ab01126c0ef61acec68dcd6",
-    "title": "Core catcher installed at Leningrad's eighth unit",
-    "summary": "The 157-tonne steel core catcher has been installed in place at what will be the eighth unit at the Leningrad nuclear power plant in Russia.",
-    "url": "https://www.world-nuclear-news.org/articles/core-catcher-installed-at-leningrads-eighth-unit",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-05T08:45:42.000Z",
-    "tags": [
-      "country:Russia",
-      "plant:LENINGRAD 2-1",
-      "type:PWR",
-      "plant:LENINGRAD 2-2",
-      "plant:LENINGRAD 2-3"
-    ]
-  },
-  {
-    "id": "13455b53d3b0f2109d0531c2",
-    "title": "Fresh 10-year decommissioning licence issued for Kozloduy 3 and 4",
-    "summary": "Bulgaria's Nuclear Regulatory Agency has granted a 10-year licence to the State Enterprise Radioactive Waste for decommissioning work on the shutdown units 3 and 4 at the Kozloduy Nuclear Power Plant.",
-    "url": "https://www.world-nuclear-news.org/articles/fresh-10-year-decommissioning-licence-issued-for-kozloduy-3-and-4",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-05T08:45:42.000Z",
-    "tags": [
-      "country:Bulgaria",
-      "plant:KOZLODUY-5",
-      "type:PWR",
-      "plant:KOZLODUY-6"
-    ]
-  },
-  {
-    "id": "52fdebfc2fed49a96db05271",
-    "title": "NRC Debuts Modernized Hearing Process for Nation’s First Advanced Reactor Construction Permit Review",
-    "summary": "",
-    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-075.pdf",
-    "source": "NRC News Releases",
-    "publishedAt": "2026-08-05T08:00:00.000Z",
-    "tags": []
-  },
-  {
-    "id": "3ac5ce6f067261e1f2846519",
-    "title": "NRC Debuts Modernized Hearing Process for Nation’s First Advanced Reactor Construction Permit Review",
-    "summary": "",
-    "url": "https://www.nrc.gov/sites/default/files/cdn/doc-collection-news/2026/26-075.pdf",
-    "source": "NRC Power Reactor Status",
-    "publishedAt": "2026-08-05T08:00:00.000Z",
-    "tags": []
-  },
-  {
-    "id": "e4ec132792112ccbb13cb9cf",
-    "title": "Nebraska Public Power District Breaks Ground on 694-MW Princeton Road Station",
-    "summary": "Nebraska Public Power District (NPPD) marked the start of construction on Princeton Road Station with a groundbreaking ceremony the morning of July 17, drawing state and local officials, community stakeholders, and NPPD staff to the site just north of Hallam, Nebraska. The 694-MW dual-fuel facility will be the largest natural gas generation plant in NPPD’s…",
-    "url": "https://www.powermag.com/nebraska-public-power-district-breaks-ground-on-694-mw-princeton-road-station",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-04T21:26:19.000Z",
-    "tags": [
-      "plant:NORTH ANNA-1",
-      "type:PWR",
-      "plant:NORTH ANNA-2"
-    ]
-  },
-  {
-    "id": "39d3d42f441654b7e358f239",
-    "title": "Abbott Orders Full Audit of Texas Data Center Interconnection Queue, Threatens to Deny Grid Access",
-    "summary": "Texas Governor Greg Abbott has directed the Public Utility Commission of Texas (PUCT) and the Electric Reliability Council of Texas (ERCOT) to conduct a comprehensive audit of every data center advancing through the state’s interconnection queue, warning that projects that fail to disclose ownership, financial, water, and community-impact information could…",
-    "url": "https://www.powermag.com/abbott-orders-full-audit-of-texas-data-center-interconnection-queue-threatens-to-deny-grid-access",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-04T21:05:52.000Z",
-    "tags": []
-  },
-  {
-    "id": "5ede6123f9ff27a2fbb7e975",
-    "title": "Westinghouse and Amentum sign AP1000/AP300 collaboration agreements",
-    "summary": "A series of agreements between Westinghouse Electric Company and Amentum aims to support the fleet-scale deployment of the AP1000 reactor and to collaborate on gaining regulatory approval of the AP300 small modular reactor.",
-    "url": "https://www.world-nuclear-news.org/articles/westinghouse-and-amentum-sign-ap1000ap300-collaboration_agreements",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-04T17:13:09.000Z",
-    "tags": [
-      "company:westinghouse"
-    ]
-  },
-  {
-    "id": "76c55ae1c56956f3ff0c546a",
-    "title": "Energy Security During Uncertainty: Why Hydrogen Power Matters More Than Ever",
-    "summary": "The global energy landscape is experiencing increased uncertainty. Recent geopolitical tensions have created volatility in oil and gas markets, highlighted vulnerabilities in global supply chains, and renewed attention on energy security. While these events often dominate headlines, the effects extend far beyond energy producers and governments. For…",
-    "url": "https://www.powermag.com/energy-security-during-uncertainty-why-hydrogen-power-matters-more-than-ever",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-04T16:56:58.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "40eb8483752e825136309f5c",
-    "title": "Resilience and Digital Transformation Spearhead the Energy Infrastructure Transition",
-    "summary": "The transition to sustainable energy infrastructure has been experiencing steady progress in recent years across the globe, while simultaneously undergoing constant fluctuation. Actual progress is influenced by a wide variety of factors, such as the drivers behind participants’ motivations and the technologies enabling the transition, as well as the status…",
-    "url": "https://www.powermag.com/resilience-and-digital-transformation-spearhead-the-energy-infrastructure-transition",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-04T16:04:01.000Z",
-    "tags": [
-      "plant:RIVER BEND-1",
-      "type:BWR",
-      "company:x-energy",
-      "company:bwxt"
-    ]
-  },
-  {
-    "id": "128e37f78378678e14f2e75b",
-    "title": "Finnish regulator gives positive decision on used fuel repository",
-    "summary": "The safety requirements for granting the operating licence for the world's first used nuclear fuel repository have been met, Finland's Radiation and Nuclear Safety Authority has said in an official statement to the Ministry of Economic Affairs and Employment.",
-    "url": "https://www.world-nuclear-news.org/articles/finnish-regulator-gives-positive-decision-on-used-fuel-repository",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-04T15:52:21.000Z",
-    "tags": [
-      "country:Finland"
-    ]
-  },
-  {
-    "id": "30316a177346bad9d29d8071",
-    "title": "Greek ministers to examine nuclear energy options",
-    "summary": "The Greek Council of Ministers has set up an Inter-Ministerial Committee to explore the potential for small modular reactors.",
-    "url": "https://www.world-nuclear-news.org/articles/greek-ministers-to-examine-nuclear-energy-options",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-04T14:44:50.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "4061df4de46318186e4cd7ac",
-    "title": "Mid-year updates from major uranium producers",
-    "summary": "Kazatomprom's uranium production in the first half of 2026 was higher than the same period in 2025. Cameco's uranium production was impacted by logistical challenges earlier in the year. But both companies say they are on track to meet their 2026 production targets.",
-    "url": "https://www.world-nuclear-news.org/articles/mid-year-updates-from-major-uranium-producers",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-04T11:24:43.000Z",
-    "tags": [
-      "company:cameco"
-    ]
-  },
-  {
-    "id": "954d5a4ab64f39ff38a9b57a",
-    "title": "BWXT sells medical business for USD800 million",
-    "summary": "BWX Technologies is to sell its medical division, which includes BWXT Medical and Kinectrics’ stable medical isotopes business, to Nordic Capital.",
-    "url": "https://www.world-nuclear-news.org/articles/bwxt-sells-medical-business-for-usd800-million",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-04T11:17:58.000Z",
-    "tags": [
-      "company:bwxt"
-    ]
-  },
-  {
-    "id": "6edeafde4e120d6cd09b0bca",
-    "title": "The Power Sector’s New Constraint Isn’t Demand—It’s Everything Else",
-    "summary": "For most of the last two decades, the anxiety in power planning was about demand: would consumption grow fast enough to justify new capacity, and how would an aging fleet keep pace? That question has inverted. Demand is no longer the uncertain variable—it is the one thing forecasters are confident about. The uncertainty now sits […] The post The Power…",
-    "url": "https://www.powermag.com/the-power-sectors-new-constraint-isnt-demand-its-everything-else",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-03T22:38:28.000Z",
-    "tags": []
-  },
-  {
-    "id": "bf69abf504b469d32fcf3388",
-    "title": "Understanding NERC Impact Ratings and Compliance Timing for Generation Control Facilities",
-    "summary": "For power generation operators navigating the complex landscape of North American Electric Reliability Corporation (NERC) compliance, two critical questions frequently arise: when does a generation control facility become a Low Impact BES (Bulk Electric System) Control Center, and when does it escalate to Medium Impact status? Understanding these thresholds…",
-    "url": "https://www.powermag.com/understanding-nerc-impact-ratings-and-compliance-timing-for-generation-control-facilities",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-03T22:36:05.000Z",
-    "tags": [
-      "plant:NORTH ANNA-1",
-      "type:PWR",
-      "plant:NORTH ANNA-2"
-    ]
-  },
-  {
-    "id": "763e931f8dbd66949797674a",
-    "title": "Minutes to Exploit—Months to Recover",
-    "summary": "Critical infrastructure operators should view recent incidents where artificial intelligence (AI) agents escaped containment from test environments and executed successful cyberattacks on a relatively sophisticated production infrastructure as near-misses. This challenge is urgent precisely because AI moves fast and infrastructure moves slow. All…",
-    "url": "https://www.powermag.com/minutes-to-exploit-months-to-recover",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-03T20:51:21.000Z",
-    "tags": []
-  },
-  {
-    "id": "580409723d861131c9574e36",
-    "title": "Scalable, Grid-Ready Storage: How Connector Design Is Shaping the Next Generation of Energy Systems",
-    "summary": "As utility-scale battery energy storage systems (BESS) scale from megawatts to gigawatts, the engineering complexity grows exponentially. Higher-voltage architectures and denser rack configurations are pushing the limits of conventional component design and exposing gaps that can compromise system performance and site safety. For the electrical engineers…",
-    "url": "https://www.powermag.com/scalable-grid-ready-storage-how-connector-design-is-shaping-the-next-generation-of-energy-systems",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-03T18:09:50.000Z",
-    "tags": [
-      "plant:WATTS BAR-1",
-      "type:PWR",
-      "plant:WATTS BAR-2",
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "912fcdcc4507457720db2460",
-    "title": "China approves construction of eight more reactors",
-    "summary": "The construction of three pairs of Hualong One (HPR1000) reactors at the Jinqimen, Taipingling and Zhuanghe sites, as well as two Guohe One (CAP1400) reactors at the Laiyang site was approved during a State Council executive meeting chaired by Chinese Premier Li Qiang on 31 July.",
-    "url": "https://www.world-nuclear-news.org/articles/china-approves-construction-of-eight-more-reactors",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-03T16:15:26.000Z",
-    "tags": [
-      "country:China",
-      "plant:TAIPINGLING-1",
-      "type:PWR",
-      "plant:TAIPINGLING-2",
-      "plant:TAIPINGLING-3"
-    ]
-  },
-  {
-    "id": "9368149c561f597d924dad05",
-    "title": "New Chinese reactors reach start-up milestones",
-    "summary": "Unit 3 of the Changjiang nuclear power plant in China's Hainan province has begun supplying electricity to the grid, while unit 2 of the Taipingling plant in Guangdong has entered commercial operation. Both units feature Hualong One (HPR1000) reactors.",
-    "url": "https://www.world-nuclear-news.org/articles/chinese-reactors-start-up-milestones",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-03T14:26:29.000Z",
-    "tags": [
-      "country:China",
-      "plant:CHANGJIANG-1",
-      "type:PWR",
-      "plant:CHANGJIANG-2",
-      "plant:CHANGJIANG-3"
-    ]
-  },
-  {
-    "id": "17278522d28612f4ea0f8d4d",
-    "title": "Dominion keeps options open for North Anna new build",
-    "summary": "Dominion Energy is taking steps to preserve the Early Site Permit issued to its North Anna site in 2007. The Louisa County site is already home to two operating reactors.",
-    "url": "https://www.world-nuclear-news.org/articles/dominion-keeps-options-open-for-north-anna",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-03T12:51:59.000Z",
-    "tags": [
-      "plant:NORTH ANNA-1",
-      "type:PWR",
-      "plant:NORTH ANNA-2",
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "40cf8f39f7b3a51531a3cf37",
-    "title": "Commonwealth Fusion Systems raises a further USD1 billion",
-    "summary": "US private fusion company Commonwealth Fusion Systems announced it raised USD1 billion of additional equity financing - the single largest funding round among fusion energy companies worldwide since CFS announced its USD1.8 billion Series B round in 2021.",
-    "url": "https://www.world-nuclear-news.org/articles/commonwealth-fusion-systems-raises-a-further-usd1-billion",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-03T11:38:45.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "b2fdf1a85c5fef958045cf82",
-    "title": "Is the Power Project Crunch Upending the Owner—EPC Model?",
-    "summary": "Developers and contractors at a recent event described how the generation buildout is forcing earlier engineering, procurement, and construction contractor involvement; deeper supply-chain tracking; repeatable The post Is the Power Project Crunch Upending the Owner—EPC Model? appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/is-the-power-project-crunch-upending-the-owner-epc-model",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-03T11:34:13.000Z",
-    "tags": []
-  },
-  {
-    "id": "c015de6996ead8a8f39b7323",
-    "title": "Rayburn Energy Station: A Cooperative’s Answer to Texas-Sized Risk",
-    "summary": "For Rayburn Electric Cooperative, ownership of the 758-MW combined cycle plant in Sherman, Texas, means stable rates, hardened reliability through heat waves and winter storms, and a hedge against the The post Rayburn Energy Station: A Cooperative’s Answer to Texas-Sized Risk appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/rayburn-energy-station-a-cooperatives-answer-to-texas-sized-risk",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-03T11:34:04.000Z",
-    "tags": [
-      "plant:COOPER",
-      "type:BWR",
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "7c5badd7e38c3394496e306d",
-    "title": "A Pioneering Approach to Building New Generation Resources",
-    "summary": "A North Dakota–based membership cooperative teamed with a major infrastructure engineering and construction group to build a new natural gas–fired power station, supporting an urgent need for power generation capacity in the region. The post A Pioneering Approach to Building New Generation Resources appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/a-pioneering-approach-to-building-new-generation-resources",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-03T11:33:56.000Z",
-    "tags": [
-      "plant:COOPER",
-      "type:BWR",
-      "plant:NORTH ANNA-1",
-      "type:PWR",
-      "plant:NORTH ANNA-2"
-    ]
-  },
-  {
-    "id": "af09b2d7335167473e5fbff7",
-    "title": "In the Thar Desert, Pakistan Proves Its Indigenous Coal Can Be a Reliable Power Resource",
-    "summary": "Engro Powergen Thar Limited turned an untapped desert coalfield into Pakistan’s cheapest power—and a template for energy independence. Pakistan entered the second half of the 2010s in chronic power The post In the Thar Desert, Pakistan Proves Its Indigenous Coal Can Be a Reliable Power Resource appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/in-the-thar-desert-pakistan-proves-its-indigenous-coal-can-be-a-reliable-power-resource",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-03T11:33:26.000Z",
-    "tags": [
-      "country:Pakistan",
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "4efe047a6621d34dc72c92bb",
-    "title": "From 18 Forced Outages to Zero Missed Starts: How CPS Energy’s Arthur von Rosenberg Plant Rebuilt Its Reliability",
-    "summary": "A deliberate shift from reactive maintenance to a reliability-centered operating culture cut the 500-MW combined cycle plant’s forced outage rate by 90%—and delivered perfect availability through Texas’s The post From 18 Forced Outages to Zero Missed Starts: How CPS Energy’s Arthur von Rosenberg Plant Rebuilt Its Reliability appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/from-18-forced-outages-to-zero-missed-starts-how-cps-energys-arthur-von-rosenberg-plant-rebuilt-its-reliability",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-03T11:33:07.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "9b08ed68485a9a328a136b86",
-    "title": "Innovation Powers a Country’s Energy Transition",
-    "summary": "Vietnam’s growing economy and need for more electricity is being served by the country’s first power plant to be powered by liquefied natural gas (LNG). The Nhon Trach 3 and 4 expansion project is a finalist for a POWER Top Plant award for gas-fired generation. The post Innovation Powers a Country’s Energy Transition appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/innovation-powers-a-countrys-energy-transition",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-03T11:32:55.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "050464e653a0544b9da37278",
-    "title": "Seatrium’s Floating, Remote-Controlled DER Platform Sends First Electrons to Singapore’s Grid",
-    "summary": "Seatrium Limited, the Singapore-based offshore, marine, and energy engineering group formed in 2023 from the merger of Sembcorp Marine and Keppel Offshore & Marine, delivered its first electrons from its The post Seatrium’s Floating, Remote-Controlled DER Platform Sends First Electrons to Singapore’s Grid appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/seatriums-floating-remote-controlled-der-platform-sends-first-electrons-to-singapores-grid",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-03T11:32:38.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "c83f61df1f737bcf4e88abae",
-    "title": "Speed as Strategy:  Rabigh Reinforcement Delivers 1,179 MW on an Accelerated Timeline",
-    "summary": "Facing potential supply constraints along the Makkah-Jeddah corridor, Saudi Arabia’s power sector compressed a combined cycle schedule by months driven by early alignment, staged authorization, and The post Speed as Strategy: Rabigh Reinforcement Delivers 1,179 MW on an Accelerated Timeline appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/speed-as-strategy-rabigh-reinforcement-delivers-1179-mw-on-an-accelerated-timeline",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-03T11:32:22.000Z",
-    "tags": []
-  },
-  {
-    "id": "2d27bb0ce12f0bdeec54ec42",
-    "title": "Timmerman Power Plant Unit 1: A Fast-Track Blueprint for Flexible Power in Texas",
-    "summary": "The Lower Colorado River Authority’s 190-MW reciprocating engine plant in Maxwell, Texas, went from contract award to commercial operation in about two years—a schedule that demanded unconventional The post Timmerman Power Plant Unit 1: A Fast-Track Blueprint for Flexible Power in Texas appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/timmerman-power-plant-unit-1-a-fast-track-blueprint-for-flexible-power-in-texas",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-03T11:32:12.000Z",
-    "tags": [
-      "plant:RIVER BEND-1",
-      "type:BWR"
-    ]
-  },
-  {
-    "id": "b89fde1d13eee07f377ef94c",
-    "title": "ARC partners with INL for SMR deployment",
-    "summary": "ARC Clean Technology has signed an agreement aiming for the first-of-a-kind deployment of an ARC-100 small modular reactor at Idaho National Laboratory.",
-    "url": "https://www.world-nuclear-news.org/articles/arc-partners-with-inl-for-smr-deployment",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-03T09:27:25.000Z",
-    "tags": []
-  },
-  {
-    "id": "c9e6730b36552131b748c1ec",
-    "title": "Chinese Government Approves Eight New Nuclear Units as Major Reactor Buildout Continues",
-    "summary": "Government officials in China have given the green light for construction of eight new nuclear reactors, as the country looks to add more electricity to meet growing demand for power. The post Chinese Government Approves Eight New Nuclear Units as Major Reactor Buildout Continues appeared first on POWER Magazine.",
-    "url": "https://www.powermag.com/chinese-government-approves-eight-new-nuclear-units-as-major-reactor-buildout-continues",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-02T16:28:33.000Z",
-    "tags": [
-      "country:China"
-    ]
-  },
-  {
-    "id": "2d8197aaebcbf32b1a931df1",
-    "title": "Cameco announces IPO plan for Westinghouse",
-    "summary": "Westinghouse Electric Company, which is owned jointly by Cameco and Brookfield Renewable Partners, has confidentially submitted a draft registration statement relating to a proposed initial public offering of its common stock.",
-    "url": "https://www.world-nuclear-news.org/articles/cameco-announces-go-public-plans-for-westinghouse",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-31T15:38:23.000Z",
-    "tags": [
-      "company:westinghouse",
-      "company:cameco"
-    ]
-  },
-  {
-    "id": "caa84e572f7b2afb50074066",
-    "title": "In pictures: ITER tokamak core assembly progressing",
-    "summary": "The sixth of nine tokamak sector modules has been installed in the ITER tokamak pit, almost six months ahead of schedule. The final sector is scheduled to be installed in about a year's time.",
-    "url": "https://www.world-nuclear-news.org/articles/in-pictures-iter-tokamak-core-assembly-progressing",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-31T13:27:09.000Z",
-    "tags": []
-  },
-  {
-    "id": "c6713898b16c77b92202e3c0",
-    "title": "Podcast: Why is the <i>World Nuclear Investment Guide</i> needed?",
-    "summary": "Leaders from the nuclear and finance sectors came together to help put together the inaugural World Nuclear Investment Guide. The goal is to demystify nuclear energy and make it seen as \"just another infrastructure class\".",
-    "url": "https://www.world-nuclear-news.org/articles/podcast-the-making-of-the-world-nuclear-investment-guide",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-31T11:34:56.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "e1776b4bae6e85a23d78130b",
-    "title": "Site preparations under way for planned Kola units",
-    "summary": "The start of site preparation works for the Kola II nuclear power units follows the granting of a site licence by Russian regulator Rostekhnadzor earlier this month.",
-    "url": "https://www.world-nuclear-news.org/articles/site-preparations-under-way-for-planned-kola-units",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-31T09:27:55.000Z",
-    "tags": [
-      "country:Russia"
-    ]
-  },
-  {
-    "id": "01bb688681820cf09e5c8110",
-    "title": "IAEA, Canadian university collaborate on nuclear education",
-    "summary": "The International Atomic Energy Agency and Canada's University of Saskatchewan have signed an agreement to strengthen cooperation in knowledge management and education, supporting nuclear energy research and workforce development.",
-    "url": "https://www.world-nuclear-news.org/articles/iaea-canadian-university-collaborate-on-nuclear-education",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-31T08:27:21.000Z",
-    "tags": [
-      "country:Canada",
-      "plant:COOPER",
-      "type:BWR",
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "a690842c5de3807dd121f181",
-    "title": "Aalo, Crusoe Plan 2027 INL Demonstration Pairing Nuclear Power and AI Data Center Load",
-    "summary": "Advanced nuclear firm Aalo Atomics has formed a strategic partnership with energy-first AI infrastructure company Crusoe to develop a nuclear-powered “AI Factory” data center in a project that will combine Aalo’s advanced reactor development program at Idaho National Laboratory (INL) with Crusoe’s modular AI data center platform. The companies said on July…",
-    "url": "https://www.powermag.com/aalo-crusoe-plan-2027-inl-demonstration-pairing-nuclear-power-and-ai-data-center-load",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-30T21:45:17.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "ec4d310ce59aabf7494338e4",
-    "title": "Holtec Targets 2036 for 1.36-GW SMR-300 Project at Oyster Creek",
-    "summary": "The U.S. Nuclear Regulatory Commission (NRC) has approved the License Termination Plan (LTP) for the Oyster Creek Generating Station in New Jersey, a regulatory milestone that clears the final phase of decommissioning and sets the stage for Holtec International to pursue construction of four SMR-300 small modular reactor units at the Lacey Township, New…",
-    "url": "https://www.powermag.com/holtec-targets-2036-for-1-36-gw-smr-300-project-at-oyster-creek",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-30T19:17:36.000Z",
-    "tags": [
-      "plant:HOPE CREEK-1",
-      "type:BWR",
-      "plant:WOLF CREEK",
-      "type:PWR"
-    ]
-  },
-  {
-    "id": "d7574a38be51332d31bbcd61",
-    "title": "Chinese helium turbine test facility completes hot testing",
-    "summary": "China's first megawatt-class helium turbine test facility, constructed by China National Nuclear Corporation subsidiary CNNC Huaxing, has successfully completed its hot power generation test.",
-    "url": "https://www.world-nuclear-news.org/articles/chinese-helium-turbine-test-facility-completes-hot-testing",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-30T16:04:49.000Z",
-    "tags": [
-      "country:China"
-    ]
-  },
-  {
-    "id": "6704c8302bdabc74b21c960b",
-    "title": "Danube's record low leads to Hungary, Romania nuclear shutdowns",
-    "summary": "The operator of the Paks nuclear power plant in Hungary has announced it will have to be fully shut down within the next 72 hours because of record-low water levels in the River Danube. Romania's Cernavoda has also shut down one of its two units.",
-    "url": "https://www.world-nuclear-news.org/articles/danubes-record-low-leads-to-hungary-romania-nuclear-shutdowns",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-30T15:09:55.000Z",
-    "tags": [
-      "country:Hungary",
-      "country:Romania",
-      "plant:CERNAVODA-1",
-      "type:PHWR",
-      "plant:CERNAVODA-2",
-      "plant:RIVER BEND-1",
-      "type:BWR"
-    ]
-  },
-  {
-    "id": "3b6b1dec05b049724e100cbb",
-    "title": "Germany coordinates fusion R&D efforts",
-    "summary": "Germany's Federal Ministry for Research, Technology and Space has announced funding for three national fusion hubs that will consolidate research and development in the areas of laser fusion, magnetic fusion, and the cross-cutting theme of fuel cycles and materials development.",
-    "url": "https://www.world-nuclear-news.org/articles/germany-coordinates-fusion-rd-efforts",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-30T12:17:12.000Z",
-    "tags": []
-  },
-  {
-    "id": "996a9339e487dac2d159a4d0",
-    "title": "Serbia signs fresh nuclear programme agreement with EDF",
-    "summary": "A partnership agreement has been signed by the Serbian government, French nuclear operator EDF and the French Development Agency relating to the development of Serbia's nuclear energy programme.",
-    "url": "https://www.world-nuclear-news.org/articles/serbia-and-france-sign-nuclear-energy-partnership-agreement",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-30T11:04:19.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "06c787933252593940c0a2d1",
-    "title": "Progress reported on Shirondukuyskoye deposit works",
-    "summary": "Rosatom's mining division has reported that three kilometres of mine workings have been completed ahead of schedule by underground mining crews as part of the development of the Shirondukuyskoye deposit.",
-    "url": "https://www.world-nuclear-news.org/articles/progress-reported-on-shirondukuyskoye-deposit-tunnelling-operation",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-30T09:19:27.000Z",
-    "tags": [
-      "company:rosatom"
-    ]
-  },
-  {
-    "id": "22c038b4c8a22c286cae4dfd",
-    "title": "Commonwealth Fusion Systems Raises Another $1 Billion as Work on Commercial Power Plant Continues",
-    "summary": "A varied group of investors has provided Commonwealth Fusion Systems (CFS) with another $1 billion in equity financing, with the company on July 30 saying the funding supports the group's continuing work toward operating a commercial fusion energy power plant. The post Commonwealth Fusion Systems Raises Another $1 Billion as Work on Commercial Power Plant…",
-    "url": "https://www.powermag.com/commonwealth-fusion-systems-raises-another-1-billion-as-work-on-commercial-power-plant-continues",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-30T04:01:19.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "3fc0bd4721d79b2b92c516a0",
-    "title": "The Hidden Biases in Utility Resource Modeling That Stack the Deck Against Clean Energy",
-    "summary": "What is the best mix of power generation to build and use in the years ahead? For U.S. integrated electric utilities balancing reliability, affordability, and state and federal policy, resource plans are the answer. But like with any model, these plans are only as robust as the information that is fed into them. Investors are […] The post The Hidden Biases…",
-    "url": "https://www.powermag.com/the-hidden-biases-in-utility-resource-modeling-that-stack-the-deck-against-clean-energy",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-29T22:55:31.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "07af10335ee1df7d58b3c30a",
-    "title": "Investment guide targets nuclear's USD6 trillion challenge",
-    "summary": "Annual investment in nuclear energy needs to triple to USD250 billion a year to meet projections of a more than tripling of capacity by 2050, according to figures in the inaugural World Nuclear Investment Guide.",
-    "url": "https://www.world-nuclear-news.org/articles/investment-guide-targets-nuclears-usd6-trillion-challenge",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-29T17:09:31.000Z",
-    "tags": [
-      "company:ge-hitachi",
-      "company:x-energy",
-      "company:nei"
-    ]
-  },
-  {
-    "id": "d16644c6e741b032aa988f83",
-    "title": "Brookfield, NextEra to Develop $100B Data Center Campus at DOE’s Paducah Site, Paired With 4.6 GW of Dedicated Generation",
-    "summary": "A coalition led by Brookfield and NextEra Energy has unveiled plans to build a $100 billion, privately funded artificial intelligence (AI) data center campus at the U.S. Department of Energy’s (DOE) Paducah Site in Western Kentucky, paired with up to 4.6 GW of dedicated new power generation that will be built and paid for solely to serve […] The post…",
-    "url": "https://www.powermag.com/brookfield-nextera-to-develop-100b-data-center-campus-at-does-paducah-site-paired-with-4-6-gw-of-dedicated-generation",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-07-29T14:12:19.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "88517e0d403eb50846dbd8ab",
-    "title": "Construction work under way at Canadian uranium project",
-    "summary": "Denison Mines announced that site preparation activities have been completed at the Phoenix In-Situ Recovery uranium mine in Saskatchewan and full-scale construction has begun.",
-    "url": "https://www.world-nuclear-news.org/articles/construction-work-under-way-at-canadian-uranium-project",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-07-29T13:07:33.000Z",
-    "tags": []
   }
 ]

@@ -1,15 +1,15 @@
 {
   "ok": true,
-  "ranAt": "2026-12-29T01:35:20.327Z",
+  "ranAt": "2026-12-29T14:43:56.112Z",
   "total": 1000,
-  "inserted": 14,
-  "updated": 55,
+  "inserted": 109,
+  "updated": 49,
   "sources": [
     {
       "source": "World Nuclear News",
       "ok": true,
-      "fetched": 37,
-      "kept": 37,
+      "fetched": 33,
+      "kept": 33,
       "skippedOld": 0,
       "skippedNoUrl": 0,
       "skippedNoTitle": 0
@@ -55,8 +55,8 @@
     {
       "source": "NRC News Releases",
       "ok": true,
-      "fetched": 6,
-      "kept": 6,
+      "fetched": 99,
+      "kept": 99,
       "skippedOld": 0,
       "skippedNoUrl": 0,
       "skippedNoTitle": 0
