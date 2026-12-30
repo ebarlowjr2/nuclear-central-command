@@ -1,11 +1,74 @@
 [
   {
+    "id": "b1552ddb27cb14e1083bdb10",
+    "title": "NRG Energy’s First “Bring Your Own Power” Gas-Fired Plant to Supply AI Hyperscaler in Texas",
+    "summary": "Wholesale power generator NRG Energy will build and operate a 1.2-GW natural gas power plant mostly dedicated to directly providing electricity for an artificial intelligence and cloud data center hyperscaler in east-central Texas. Houston-based NRG Energy reported Wednesday that the unnamed “leading” AI computing firm has signed a long-term power purchase…",
+    "url": "https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-30T19:01:31.000Z",
+    "tags": [
+      "plant:CENTRAL-1",
+      "type:PWR",
+      "plant:CENTRAL-2",
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "1424c9d4eb25d11c3167df04",
+    "title": "An Extraordinary Year in POWER: The Stories We’re Most Proud of in 2026",
+    "summary": "From the engineering intricacies of individual power plants to the transformation of the world’s electricity systems, POWER’s editors revisit some of the journalism that defined our coverage in an extraordinary year for the power industry. One of the great privileges of covering the power industry is the opportunity to learn from the people who have […] The…",
+    "url": "https://www.powermag.com/extraordinary-year-in-power-2026",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-30T18:28:42.000Z",
+    "tags": []
+  },
+  {
     "id": "9da4e80c78b7184b2f5fabe3",
     "title": "Construction of innovative Chinese nuclear project fully under way",
     "summary": "With the pouring of the first concrete for the nuclear island of the second Hualong One reactor at the site, all three reactors that form the initial phase of the Jiangsu Xuwei Nuclear Heating and Power Plant are now under construction.",
     "url": "https://www.world-nuclear-news.org/articles/construction-of-innovative-chinese-nuclear-project-fully-under-way",
     "source": "World Nuclear News",
     "publishedAt": "2026-12-30T17:56:45.000Z",
+    "tags": []
+  },
+  {
+    "id": "2e57567b835c37f0ccac6928",
+    "title": "POWER Tracker: DOE Section 202(c) Emergency Power Orders",
+    "summary": "Since May 2025, the U.S. Department of Energy (DOE) has issued 97 emergency orders and renewals under Section 202(c) of the Federal Power Act (FPA), according to its 2025 and 2026 order lists. Eleven were in effect as of Dec. 30, 2026. Two more are scheduled to take effect by Jan. 1, 2027. Most of […] The post POWER Tracker: DOE Section 202(c) Emergency…",
+    "url": "https://www.powermag.com/doe-section-202c-emergency-orders-tracker",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-30T16:45:50.000Z",
+    "tags": [
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "bab37d9938b011de62a2b899",
+    "title": "In 2027, Power Sector’s Constraint Shifts from Demand to Delivery",
+    "summary": "Load growth is no longer in question. What remains uncertain is who will pay for it, who can build it, and whether the capacity will be there on the coldest morning of the year. For much of the past two years The post In 2027, Power Sector’s Constraint Shifts from Demand to Delivery appeared first on POWER Magazine.",
+    "url": "https://www.powermag.com/in-2027-power-sectors-constraint-shifts-from-demand-to-delivery",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-30T15:05:30.000Z",
+    "tags": []
+  },
+  {
+    "id": "4266f1ae0883f1ed24652079",
+    "title": "DERs Shaping Future of Critical Grid Infrastructure",
+    "summary": "Distributed energy resources (DERs) are more than just a backup plan in today’s energy landscape, as solar, energy storage, and more become essential for a reliable and resilient power grid. The The post DERs Shaping Future of Critical Grid Infrastructure appeared first on POWER Magazine.",
+    "url": "https://www.powermag.com/ders-shaping-future-of-critical-grid-infrastructure",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-30T14:12:38.000Z",
+    "tags": [
+      "company:x-energy"
+    ]
+  },
+  {
+    "id": "9b9c55a851b613384525ee29",
+    "title": "AI Changing O&M for Operators of Generation Assets",
+    "summary": "The use of artificial intelligence (AI) is supporting new ways for power generators to identify problems and take a proactive approach to operations and maintenance (O&M). Technology upgrades in the power The post AI Changing O&M for Operators of Generation Assets appeared first on POWER Magazine.",
+    "url": "https://www.powermag.com/ai-changing-om-for-operators-of-generation-assets",
+    "source": "POWER Magazine",
+    "publishedAt": "2026-12-30T14:11:43.000Z",
     "tags": []
   },
   {
@@ -11744,76 +11807,6 @@
     "tags": [
       "country:China",
       "country:Korea,rep.of"
-    ]
-  },
-  {
-    "id": "868377c14b506bc4f36ba6cf",
-    "title": "AVEVA CEO: Sustainability Commitments Must Be Backed by Measurable Results",
-    "summary": "As artificial intelligence (AI)–driven data center demand strains grid infrastructure across the U.S. and beyond, operators are facing rising scrutiny from utilities, regulators, and the communities where they build. Caspar Herzberg, CEO of industrial software company AVEVA, argues that the industry’s response can’t stop at sustainability commitments—it…",
-    "url": "https://www.powermag.com/aveva-ceo-sustainability-commitments-must-be-backed-by-measurable-results",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-19T22:59:43.000Z",
-    "tags": []
-  },
-  {
-    "id": "3c39af7f1e076cccc4dec2eb",
-    "title": "Urenco breaks ground for new enrichment capacity",
-    "summary": "Urenco USA has celebrated the future expansion of the USA's only commercial uranium enrichment facility with a groundbreaking ceremony attended by US Secretary of Energy Chris Wright.",
-    "url": "https://www.world-nuclear-news.org/articles/urenco-breaks-ground-for-new-enrichment-capacity",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-19T17:00:52.000Z",
-    "tags": [
-      "company:x-energy"
-    ]
-  },
-  {
-    "id": "0b9aae82ae259912a32caa7b",
-    "title": "Immersive environment to accelerate UK nuclear decommissioning",
-    "summary": "A new immersive environment has been established at the Robotics and Artificial Intelligence Collaboration facility in West Cumbria, northwest England, giving nuclear specialists a powerful way to plan and deliver decommissioning work more safely.",
-    "url": "https://www.world-nuclear-news.org/articles/immersive-environment-to-accelerate-uk-nuclear-decommissioning",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-19T14:13:27.000Z",
-    "tags": [
-      "plant:NORTH ANNA-1",
-      "type:PWR",
-      "plant:NORTH ANNA-2"
-    ]
-  },
-  {
-    "id": "0e7fcd5de5fc6535dc86b788",
-    "title": "Passive safety module installed at Zhangzhou 4",
-    "summary": "The third and final module of the passive reactor cavity water injection tank has been installed in the reactor building of unit 4 of the Zhangzhou nuclear power plant in China's Fujian province, China National Nuclear Corporation announced.",
-    "url": "https://www.world-nuclear-news.org/articles/passive-safety-module-installed-at-zhangzhou-4",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-19T13:30:48.000Z",
-    "tags": [
-      "country:China",
-      "plant:ZHANGZHOU-1",
-      "type:PWR",
-      "plant:ZHANGZHOU-2",
-      "plant:ZHANGZHOU-3"
-    ]
-  },
-  {
-    "id": "bbf78ea22d77eaeef0e41ff3",
-    "title": "Regulatory approval for expansion of Chernobyl waste facility",
-    "summary": "The State Nuclear Regulatory Inspectorate of Ukraine has approved the construction of a new repository at the site of the Buriakivka facility for the disposal of low- and intermediate-level radioactive waste resulting from the clean-up of the Chernobyl nuclear accident.",
-    "url": "https://www.world-nuclear-news.org/articles/regulatory-approval-for-expansion-of-chernobyl-waste-facility",
-    "source": "World Nuclear News",
-    "publishedAt": "2026-08-19T11:52:30.000Z",
-    "tags": [
-      "country:Ukraine"
-    ]
-  },
-  {
-    "id": "54b27ab08e67dfa65669addd",
-    "title": "The New Economics of AI Infrastructure: Why Tax Strategy Is Now Part of Energy Strategy",
-    "summary": "The conversation around data center development has changed dramatically over the past few years. Earlier, when developers needed to evaluate a new facility, the questions were relatively straightforward. Is the market attractive? Can we secure the land? Can we obtain reliable power? Can we raise the necessary capital? All those questions still matter. But…",
-    "url": "https://www.powermag.com/the-new-economics-of-ai-infrastructure-why-tax-strategy-is-now-part-of-energy-strategy",
-    "source": "POWER Magazine",
-    "publishedAt": "2026-08-18T22:25:35.000Z",
-    "tags": [
-      "company:x-energy"
     ]
   }
 ]
